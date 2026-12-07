@@ -325,6 +325,10 @@
   @media (max-width: 420px) { #roundField, #divField { flex: 1 1 100%; } #roundSeg, #divSeg { width: 100%; } }
   label { white-space: nowrap; }
   .seg button.on { background: var(--ink); color: var(--paper); }
+  /* Difficulty is a multi-select: each button toggles independently. */
+  #diffSeg button { padding: 9px 8px; font-size: 12px; }
+  .field:has(> #diffSeg) { flex: 1 1 300px; min-width: 0; }
+  .field:has(> #topic) { flex: 1 1 130px; }
   select {
     width: 100%;
     font-family: var(--mono);
@@ -577,6 +581,8 @@
     .bubble { flex: 1 1 auto; }
     .hero h1 { font-size: 30px; }
     .seg button { font-size: 10.5px; padding: 8px 2px; }
+    #diffSeg button { white-space: normal; line-height: 1.15; padding: 3px 4px; font-size: 10.5px; }
+    .field:has(> #diffSeg) { flex: 1 1 100%; }
   }
 </style>
 </head>
@@ -691,13 +697,12 @@
           </select>
         </div>
         <div class="field">
-          <label>Difficulty</label>
-          <select id="diff">
-            <option value="mixed" selected>Mixed</option>
-            <option value="early">Early (#1–10)</option>
-            <option value="mid">Middle (#11–20)</option>
-            <option value="late">Late (#21–25)</option>
-          </select>
+          <label>Difficulty (pick any)</label>
+          <div class="seg multi" id="diffSeg" role="group" aria-label="Difficulty (select one or more)">
+            <button type="button" data-v="early" class="on" aria-pressed="true">Early #1–&#8288;10</button>
+            <button type="button" data-v="mid" class="on" aria-pressed="true">Middle #11–&#8288;20</button>
+            <button type="button" data-v="late" class="on" aria-pressed="true">Late #21–&#8288;25</button>
+          </div>
         </div>
         <div class="field" style="flex:0 0 auto;">
           <button class="go" id="goBtn">New Problem →</button>
@@ -852,7 +857,7 @@
     // Real topic/band of the problem shown, read from its bank id (level|round|topic|band#...).
     // Live-generated problems have no id, so the dropdown values are kept (may be Mixed).
     let topic = $('topic').value;
-    let band = $('diff').value;
+    let band = diffValue();
     try {
       if (current && typeof current.id === 'string') {
         const p = current.id.split('#')[0].split('|');
@@ -986,25 +991,43 @@
   // The three option *values* always stay early/mid/late — only the visible
   // text changes per contest, so the server's band param stays uniform.
   function updateDiffLabels(lvl) {
-    const d = $('diff');
-    if (lvl === 'AIME') {
-      d.options[1].text = 'Early (#1–5)';
-      d.options[2].text = 'Middle (#6–10)';
-      d.options[3].text = 'Late (#11–15)';
-    } else if (lvl === 'MOEMS') {
-      d.options[1].text = 'Warm-up';
-      d.options[2].text = 'Middle';
-      d.options[3].text = 'Challenge';
-    } else if (lvl === 'MATHCOUNTS') {
-      d.options[1].text = 'Chapter';
-      d.options[2].text = 'State';
-      d.options[3].text = 'National';
-    } else {
-      d.options[1].text = 'Early (#1–10)';
-      d.options[2].text = 'Middle (#11–20)';
-      d.options[3].text = 'Late (#21–25)';
-    }
+    const t = lvl === 'AIME' ? ['Early #1–5', 'Middle #6–10', 'Late #11–15']
+      : lvl === 'MOEMS' ? ['Warm-up', 'Middle', 'Challenge']
+      : lvl === 'MATHCOUNTS' ? ['Chapter', 'State', 'National']
+      : ['Early #1–10', 'Middle #11–20', 'Late #21–25'];
+    document.querySelectorAll('#diffSeg button').forEach((b, i) => { b.textContent = t[i].replace('–', '–\u2060'); });
   }
+  // ---------- difficulty multi-select ----------
+  // Any non-empty subset of early/mid/late. At least one stays on; all three on
+  // is the old "Mixed". diffValue() collapses to the single-band string the
+  // rest of the app (attempt logging, progress) still expects.
+  const DIFF_BANDS = ['early', 'mid', 'late'];
+  function selectedBands() {
+    const on = DIFF_BANDS.filter(v => document.querySelector('#diffSeg button[data-v="' + v + '"]').classList.contains('on'));
+    return on.length ? on : DIFF_BANDS.slice();
+  }
+  function diffValue() { const s = selectedBands(); return s.length === 1 ? s[0] : 'mixed'; }
+  function diffLabel() {
+    const s = selectedBands();
+    if (s.length === DIFF_BANDS.length) return 'Mixed';
+    return s.map(v => document.querySelector('#diffSeg button[data-v="' + v + '"]').textContent.replace(/\u2060/g, '')).join(' + ');
+  }
+  function setBands(arr) {
+    const want = (arr && arr.length) ? arr : DIFF_BANDS;
+    document.querySelectorAll('#diffSeg button').forEach(b => {
+      const on = want.indexOf(b.dataset.v) !== -1;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('#diffSeg button').forEach(b => {
+    b.addEventListener('click', () => {
+      const turningOff = b.classList.contains('on');
+      if (turningOff && selectedBands().length === 1) return; // keep at least one
+      b.classList.toggle('on', !turningOff);
+      b.setAttribute('aria-pressed', turningOff ? 'false' : 'true');
+    });
+  });
   // ---------- level segment ----------
   document.querySelectorAll('#levelSeg button').forEach(b => {
     b.addEventListener('click', () => {
@@ -1092,7 +1115,8 @@
       body: JSON.stringify({
         level: level,
         topic: $('topic').value,
-        band: $('diff').value,
+        band: diffValue(),
+        bands: selectedBands(),
         recent: recent,
         round: isTyped(level) ? round : null,
         seenIds: seenIds.slice(-200),
@@ -1141,7 +1165,7 @@
     selectedLetter = null;
     $('confirmRow').style.display = 'none';
     $('confirmBtn').disabled = true;
-    $('pTag').innerHTML = '<b>' + level + (level === 'MATHCOUNTS' ? ' · ' + round : (level === 'MOEMS' ? ' · Div ' + round : '')) + '</b> &nbsp;·&nbsp; ' + $('topic').value + ' &nbsp;·&nbsp; ' + $('diff').selectedOptions[0].text;
+    $('pTag').innerHTML = '<b>' + level + (level === 'MATHCOUNTS' ? ' · ' + round : (level === 'MOEMS' ? ' · Div ' + round : '')) + '</b> &nbsp;·&nbsp; ' + $('topic').value + ' &nbsp;·&nbsp; ' + diffLabel();
     $('pText').textContent = current.problem;
     const bubbles = $('bubbles');
     bubbles.innerHTML = '';
@@ -1322,9 +1346,9 @@
   function updateLikeBtn() {
     const btn = $('likeBtn');
     const cat = tpResolvedCategory();
-    const topicNow = $('topic').value, bandNow = $('diff').value;
+    const topicNow = $('topic').value, bandsNow = selectedBands();
     const bands = { early: 'Early', mid: 'Mid', late: 'Late' };
-    const changes = cat.topic !== 'Mixed' && bands[cat.band] && (topicNow !== cat.topic || bandNow !== cat.band);
+    const changes = cat.topic !== 'Mixed' && bands[cat.band] && (topicNow !== cat.topic || !(bandsNow.length === 1 && bandsNow[0] === cat.band));
     if (!changes) { btn.style.display = 'none'; return; }
     btn.textContent = 'More like this (' + cat.topic + ' · ' + bands[cat.band] + ')';
     btn.dataset.topic = cat.topic;
@@ -1335,7 +1359,7 @@
     const t = $('likeBtn').dataset.topic, b = $('likeBtn').dataset.band;
     if (!t || !b) return;
     $('topic').value = t;
-    $('diff').value = b;
+    setBands([b]);
     newProblem();
   });
   function finish(correct, answerLabel) {
@@ -1519,7 +1543,7 @@
     const btn = document.querySelector('#levelSeg button[data-v="' + lvl + '"]');
     if (btn) btn.click();
     $('topic').value = topic || 'Mixed';
-    $('diff').value = band || 'mixed';
+    setBands(band ? [band] : null);
     $('progressModal').style.display = 'none';
     newProblem();
   }
