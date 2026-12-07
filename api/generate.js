@@ -54,10 +54,20 @@ export default async function handler(req, res) {
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'POST only' });
   }
-  const { level, topic, band, recent, round, seenIds, clientId, src, recentProblems, recentTopics } = req.body || {};
-  if (!LEVELS.has(level) || !TOPICS.has(topic) || (band !== 'mixed' && !BANDS.has(band))) {
+  const { level, topic, band, bands, recent, round, seenIds, clientId, src, recentProblems, recentTopics } = req.body || {};
+  if (!LEVELS.has(level) || !TOPICS.has(topic) || (bands === undefined && band !== 'mixed' && !BANDS.has(band))) {
     return res.status(400).json({ error: 'Invalid parameters' });
   }
+  // `bands` (array, 1-3 distinct real bands) is the multi-select form; `band`
+  // stays accepted for older clients. Selecting all three equals "mixed".
+  let bandsToUse = band === 'mixed' ? [...BANDS] : [band];
+  if (bands !== undefined) {
+    const ok = Array.isArray(bands) && bands.length >= 1 && bands.length <= BANDS.size
+      && new Set(bands).size === bands.length && bands.every(b => BANDS.has(b));
+    if (!ok) return res.status(400).json({ error: 'Invalid bands' });
+    bandsToUse = [...BANDS].filter(b => bands.includes(b));
+  }
+  const bandLabel = bandsToUse.length === 1 ? bandsToUse[0] : 'mixed';
   if (level === 'MATHCOUNTS' && !ROUNDS.has(round)) {
     return res.status(400).json({ error: 'Invalid round' });
   }
@@ -81,7 +91,6 @@ export default async function handler(req, res) {
   //    (early/mid/late) — and the two combine freely, so Mixed topic +
   //    mixed band pools across every topic/band bucket at this level/round.
   const topicsToUse = topic === 'Mixed' ? [...TOPICS].filter(t => t !== 'Mixed') : [topic];
-  const bandsToUse = band === 'mixed' ? [...BANDS] : [band];
   // Group unseen candidates by topic. For Mixed, pick the TOPIC first (uniformly,
   // so a topic with a deeper bank doesn't dominate), and skip any topic the
   // student got in each of their last two problems so it can't run three in a row.
@@ -98,7 +107,7 @@ export default async function handler(req, res) {
     }
     const group = pool[Math.floor(Math.random() * pool.length)];
     const picked = group.list[Math.floor(Math.random() * group.list.length)];
-    await logRequest({ client_id: safeClientId, src: safeSrc, level, topic, band, source: 'bank' });
+    await logRequest({ client_id: safeClientId, src: safeSrc, level, topic, band: bandLabel, source: 'bank' });
     return res.status(200).json({ ...picked, topic: group.t, source: 'bank' });
   }
 
@@ -111,14 +120,14 @@ export default async function handler(req, res) {
   // Live generation needs one real band to build a calibrated prompt — a
   // "mixed" request resolves to a randomly-chosen real band for this single
   // problem, rather than asking the model for an undefined "any difficulty."
-  const liveBand = band === 'mixed' ? [...BANDS][Math.floor(Math.random() * BANDS.size)] : band;
+  const liveBand = bandsToUse[Math.floor(Math.random() * bandsToUse.length)];
   try {
     // Tell the model what this student (and the bank) already has so live
     // generation stops returning the same scenario over and over.
     const shown = Array.isArray(recentProblems) ? recentProblems.slice(-5).filter(t => typeof t === 'string').map(t => t.slice(0, 200)) : [];
     const banked = topicsToUse.flatMap(t => bank[bucketKey(level, round, t, liveBand)] || []).map(p => p.problem).slice(-4);
     const { problem } = await generateProblem({ level, topic, band: liveBand, round, recent: safeRecent, apiKey, avoid: [...banked, ...shown] });
-    await logRequest({ client_id: safeClientId, src: safeSrc, level, topic, band, source: 'live' });
+    await logRequest({ client_id: safeClientId, src: safeSrc, level, topic, band: bandLabel, source: 'live' });
     return res.status(200).json({ ...problem, source: 'live' });
   } catch (e) {
     return res.status(502).json({ error: e.message });
