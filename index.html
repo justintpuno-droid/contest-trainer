@@ -356,6 +356,7 @@
   .go:hover { transform: translate(-1px,-1px); box-shadow: 4px 4px 0 var(--ink); }
   .go:active { transform: translate(2px,2px); box-shadow: 1px 1px 0 var(--ink); }
   .go:disabled { opacity: .55; cursor: wait; transform: none; box-shadow: 3px 3px 0 var(--ink); }
+  .go.noband:disabled { opacity: .4; cursor: not-allowed; }
   .scorebar { display: flex; gap: 10px; margin: 16px 0; font-family: var(--mono); }
   .stat {
     flex: 1;
@@ -1004,12 +1005,22 @@
   const DIFF_BANDS = ['early', 'mid', 'late'];
   function selectedBands() {
     const on = DIFF_BANDS.filter(v => document.querySelector('#diffSeg button[data-v="' + v + '"]').classList.contains('on'));
-    return on.length ? on : DIFF_BANDS.slice();
+    return on;
+  }
+  // With none selected there is nothing to draw from: New/Next fade out.
+  function updateGoState() {
+    const none = selectedBands().length === 0;
+    [$('goBtn'), $('nextBtn')].forEach(b => {
+      b.classList.toggle('noband', none);
+      b.title = none ? 'Pick at least one difficulty' : '';
+      if (none) b.disabled = true; else if (!$('loadBox').classList.contains('show')) b.disabled = false;
+    });
   }
   function diffValue() { const s = selectedBands(); return s.length === 1 ? s[0] : 'mixed'; }
+  function bandsForRequest() { const s = selectedBands(); return s.length ? s : DIFF_BANDS.slice(); }
   function diffLabel() {
     const s = selectedBands();
-    if (s.length === DIFF_BANDS.length) return 'Mixed';
+    if (s.length === DIFF_BANDS.length || s.length === 0) return 'Mixed';
     return s.map(v => document.querySelector('#diffSeg button[data-v="' + v + '"]').textContent.replace(/\u2060/g, '')).join(' + ');
   }
   function setBands(arr) {
@@ -1019,13 +1030,14 @@
       b.classList.toggle('on', on);
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
+    updateGoState();
   }
   document.querySelectorAll('#diffSeg button').forEach(b => {
     b.addEventListener('click', () => {
       const turningOff = b.classList.contains('on');
-      if (turningOff && selectedBands().length === 1) return; // keep at least one
       b.classList.toggle('on', !turningOff);
       b.setAttribute('aria-pressed', turningOff ? 'false' : 'true');
+      updateGoState();
     });
   });
   // ---------- level segment ----------
@@ -1116,7 +1128,7 @@
         level: level,
         topic: $('topic').value,
         band: diffValue(),
-        bands: selectedBands(),
+        bands: bandsForRequest(),
         recent: recent,
         round: isTyped(level) ? round : null,
         seenIds: seenIds.slice(-200),
@@ -1132,6 +1144,7 @@
   }
   // ---------- flow ----------
   async function newProblem() {
+    if (selectedBands().length === 0) { updateGoState(); return; }
     $('goBtn').disabled = true;
     $('errBox').classList.remove('show');
     $('card').classList.remove('show');
@@ -1152,6 +1165,7 @@
     } finally {
       $('loadBox').classList.remove('show');
       $('goBtn').disabled = false;
+      updateGoState();
     }
   }
   function showProblem() {
@@ -1718,6 +1732,7 @@
   }
   $('skipBtn').addEventListener('click', () => {
     if (answered) return;
+    if (selectedBands().length === 0) { $('errBox').textContent = 'Pick at least one difficulty to get a new problem.'; $('errBox').classList.add('show'); return; }
     const b = $('skipBtn');
     if (!b.classList.contains('armed')) {
       b.classList.add('armed');
