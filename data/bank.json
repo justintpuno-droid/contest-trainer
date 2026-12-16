@@ -6684,7 +6684,7 @@
       "id": "MOEMS|E|Geometry|mid#1795228669391#6chk0c"
     },
     {
-      "problem": "Mrs. Nguyen is sewing a square quilt block. She starts with a large square of fabric and sews four identical right-triangle patches onto it, arranged pinwheel-style: going around the big square, each patch's longer leg lies along one full edge of the big square and its shorter leg lies along the next edge, so the patches cover the four corner regions and their four hypotenuses meet in the middle to outline a smaller square. Each right-triangle patch has legs measuring 3 inches and 4 inches. What is the area, in square inches, of the smaller square outlined in the middle?",
+      "problem": "Mrs. Nguyen is sewing a square quilt block whose sides are each 7 inches long. She sews a right-triangle patch into each of the four corners, arranged pinwheel-style: at every corner, the patch's 3-inch leg lies along one edge of the big square and its 4-inch leg lies along the other edge meeting at that corner, so each edge of the big square is split into a 3-inch piece and a 4-inch piece. The four hypotenuses meet in the middle to outline a smaller square. What is the area, in square inches, of the smaller square outlined in the middle?",
       "answer": "25",
       "solution": "Since each patch's two legs lie along two adjacent sides of the big square and together they span a full side, the big square's side length is $3+4=7$ inches, so its area is $7\\times7=49$ square inches. Each right-triangle patch has area $\\frac{1}{2}\\times3\\times4=6$ square inches, and there are four of them, covering $4\\times6=24$ square inches total. The small square in the middle is what's left after removing the four patches from the big square: $49-24=25$ square inches. So the area of the smaller square is $25$ square inches.",
       "id": "MOEMS|E|Geometry|mid#1795228696908#eall7e"
@@ -7318,7 +7318,7 @@
       "id": "MOEMS|M|Number Theory|early#1794973770282#d1yii7"
     },
     {
-      "problem": "At a science fair, three blinking lights are set up on a table. Light A blinks every $4$ seconds, Light B blinks every $6$ seconds, and Light C blinks every $10$ seconds. All three lights blink together at the exact moment the display is turned on. After that, how many more times within the next $120$ seconds will all three lights blink at exactly the same moment?",
+      "problem": "At a science fair, three blinking lights are set up on a table. Light A blinks every $4$ seconds, Light B blinks every $6$ seconds, and Light C blinks every $10$ seconds. All three lights blink together at the exact moment the display is turned on. After that, how many more times, up to and including the moment $120$ seconds after the start, will all three lights blink at exactly the same moment?",
       "answer": "2",
       "solution": "The lights blink together again whenever the elapsed time is a common multiple of $4$, $6$, and $10$. Finding the least common multiple: $4=2^2$, $6=2\\cdot 3$, $10=2\\cdot 5$, so $\\text{lcm}=2^2\\cdot 3\\cdot 5=60$. So all three blink together every $60$ seconds after the start. Within the next $120$ seconds, this happens at $60$ seconds and at $120$ seconds, giving $2$ more simultaneous blinks.",
       "id": "MOEMS|M|Number Theory|early#1795230030612#2hq9ki"
