@@ -90,6 +90,45 @@
       "answer": "D",
       "solution": "Let the cost of an eraser be $e$ dollars. Then a pencil costs $e+2$ dollars. The total cost equation is $3(e+2) + 2e = 21$. Expanding gives $3e + 6 + 2e = 21$, so $5e = 15$, meaning $e = 3$. Thus a pencil costs $e+2 = 5$ dollars.",
       "id": "AMC 8|-|Algebra|early#1788011637017#mjcchf"
+    },
+    {
+      "problem": "The sum of two numbers is $36$. One number is $3$ less than twice the other. What is the larger of the two numbers?",
+      "choices": {
+        "A": "$20$",
+        "B": "$18$",
+        "C": "$26$",
+        "D": "$13$",
+        "E": "$23$"
+      },
+      "answer": "E",
+      "solution": "Let the two numbers be $x$ and $y$, with $x$ being the larger number. We know $x+y=36$ and $x=2y-3$. Substituting the second equation into the first: $(2y-3)+y=36$, so $3y=39$ and $y=13$. Then $x=2(13)-3=23$. The larger number is $23$.",
+      "id": "AMC 8|-|Algebra|early#1797388904403#sdi6eo"
+    },
+    {
+      "problem": "Mia took three tests and her average score was $85$. On her fourth test, she scored high enough to raise her average to $88$. What was her score on the fourth test?",
+      "choices": {
+        "A": "100",
+        "B": "90",
+        "C": "97",
+        "D": "93",
+        "E": "95"
+      },
+      "answer": "C",
+      "solution": "The sum of Mia's first three test scores is $3 \\times 85 = 255$. After the fourth test, the sum of all four scores must be $4 \\times 88 = 352$. So her fourth test score is $352 - 255 = 97$.",
+      "id": "AMC 8|-|Algebra|early#1797388913311#av6jaa"
+    },
+    {
+      "problem": "The sum of three consecutive even integers is $72$. What is the product of the smallest and largest of these integers?",
+      "choices": {
+        "A": "528",
+        "B": "600",
+        "C": "572",
+        "D": "624",
+        "E": "550"
+      },
+      "answer": "C",
+      "solution": "Let the three consecutive even integers be $n-2$, $n$, and $n+2$. Their sum is $(n-2)+n+(n+2)=3n=72$, so $n=24$. The smallest integer is $22$ and the largest is $26$. Their product is $22 \\times 26 = 572$.",
+      "id": "AMC 8|-|Algebra|early#1797388923964#4pr8e3"
     }
   ],
   "AMC 8|-|Algebra|mid": [
@@ -196,6 +235,32 @@
       "answer": "E",
       "solution": "Pipe $A$ fills $\\frac{1}{12}$ of the tank per hour, pipe $B$ fills $\\frac{1}{15}$ per hour, and pipe $C$ drains $\\frac{1}{20}$ per hour. Using a common denominator of $60$: $\\frac{1}{12}=\\frac{5}{60}$, $\\frac{1}{15}=\\frac{4}{60}$, $\\frac{1}{20}=\\frac{3}{60}$. The combined rate is $\\frac{5}{60}+\\frac{4}{60}-\\frac{3}{60}=\\frac{6}{60}=\\frac{1}{10}$ of the tank per hour. Therefore the tank fills in $10$ hours.",
       "id": "AMC 8|-|Algebra|mid#1788011652553#rtz2ru"
+    },
+    {
+      "problem": "A community theater sells two types of tickets for its spring play: regular tickets and VIP tickets, which cost $\\$15$ more than regular tickets. On opening night, $200$ tickets were sold for a total of $\\$5000$. The number of VIP tickets sold was $40$ fewer than the number of regular tickets sold. What is the price of a VIP ticket?",
+      "choices": {
+        "A": "$\\$36$",
+        "B": "$\\$34$",
+        "C": "$\\$31$",
+        "D": "$\\$39$",
+        "E": "$\\$29$"
+      },
+      "answer": "B",
+      "solution": "Let $r$ be the number of regular tickets sold and $v$ be the number of VIP tickets sold, and let $x$ be the price of a regular ticket. From the ticket counts, $r+v=200$ and $v=r-40$, so $r+(r-40)=200$, giving $r=120$ and $v=80$. The VIP price is $x+15$, so the revenue equation is $120x+80(x+15)=5000$. Simplifying: $120x+80x+1200=5000$, so $200x=3800$ and $x=19$. The VIP ticket price is $x+15=34$, and checking: $120(19)+80(34)=2280+2720=5000$, which matches.",
+      "id": "AMC 8|-|Algebra|mid#1797388955684#qot5l3"
+    },
+    {
+      "problem": "A clothing store sells T-shirts in three sizes: small, medium, and large. A medium T-shirt costs $\\$4$ more than a small one, and a large T-shirt costs $\\$4$ more than a medium one. If one shirt of each size costs a total of $\\$54$, what is the total cost of buying $2$ small, $1$ medium, and $3$ large T-shirts?",
+      "choices": {
+        "A": "$\\$116$",
+        "B": "$\\$108$",
+        "C": "$\\$112$",
+        "D": "$\\$104$",
+        "E": "$\\$120$"
+      },
+      "answer": "C",
+      "solution": "Let the price of a small shirt be $s$. Then the medium shirt costs $s+4$ and the large shirt costs $s+8$. Since one of each costs $54$, we have $s+(s+4)+(s+8)=54$, so $3s+12=54$ and $s=14$. Thus the small, medium, and large shirts cost $\\$14$, $\\$18$, and $\\$22$ respectively. The total cost of $2$ small, $1$ medium, and $3$ large shirts is $2(14)+1(18)+3(22)=28+18+66=112$.",
+      "id": "AMC 8|-|Algebra|mid#1797388968413#ew298y"
     }
   ],
   "AMC 8|-|Algebra|late": [
@@ -302,6 +367,32 @@
       "answer": "C",
       "solution": "The numbers $a,b,c$ are roots of $t^3-15t^2+71t-105=0$; testing small factors of $105$ shows $t=3,5,7$ all work, so $\\{a,b,c\\}=\\{3,5,7\\}$. First compute $a^2+b^2+c^2=(a+b+c)^2-2(ab+bc+ca)=225-142=83$. Using the identity $a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$, we get $a^3+b^3+c^3-3(105)=15(83-71)=15\\cdot 12=180$. Thus $a^3+b^3+c^3=315+180=495$, which matches $3^3+5^3+7^3=27+125+343=495$.",
       "id": "AMC 8|-|Algebra|late#1788011679802#0ma2ud"
+    },
+    {
+      "problem": "A function $g$ is defined for all real numbers and satisfies $g(x)g(y) = g(x+y) + g(x-y)$ for all real numbers $x$ and $y$. If $g(1) = 3$, what is the value of $g(6)$?",
+      "choices": {
+        "A": "300",
+        "B": "319",
+        "C": "325",
+        "D": "287",
+        "E": "322"
+      },
+      "answer": "E",
+      "solution": "Setting $y=0$ gives $g(x)g(0) = 2g(x)$, so (since $g$ is not identically $0$, as $g(1)=3$) $g(0) = 2$. Setting $x=n$ and $y=1$ gives $g(n)g(1) = g(n+1)+g(n-1)$, so $g(n+1) = 3g(n) - g(n-1)$. Starting from $g(0)=2, g(1)=3$, compute: $g(2)=3(3)-2=7$, $g(3)=3(7)-3=18$, $g(4)=3(18)-7=47$, $g(5)=3(47)-18=123$, $g(6)=3(123)-47=322$. Thus $g(6) = 322$.",
+      "id": "AMC 8|-|Algebra|late#1797389022588#sotq99"
+    },
+    {
+      "problem": "Pump $X$ can fill a pool alone in $t$ hours. Pump $Y$ needs $5$ more hours than Pump $X$ to fill the same pool alone. Working together, Pumps $X$ and $Y$ fill the pool in $6$ hours. Pump $Z$ fills the same pool alone in exactly half the time Pump $Y$ needs. If all three pumps work together, the pool is filled in $\\frac{p}{q}$ hours, where $p$ and $q$ are relatively prime positive integers. What is $p+q$?",
+      "choices": {
+        "A": "7",
+        "B": "41",
+        "C": "13",
+        "D": "23",
+        "E": "11"
+      },
+      "answer": "C",
+      "solution": "Pump $X$'s rate is $\\frac{1}{t}$ and Pump $Y$'s rate is $\\frac{1}{t+5}$, so $\\frac{1}{t}+\\frac{1}{t+5}=\\frac{1}{6}$. Multiplying out gives $6(2t+5)=t(t+5)$, so $t^2-7t-30=0$, which factors as $(t-10)(t+3)=0$, giving $t=10$. Thus $X$ takes $10$ hours and $Y$ takes $15$ hours, so Pump $Z$ (half of $Y$'s time) takes $7.5$ hours, with rate $\\frac{2}{15}$. Adding all rates: $\\frac{1}{10}+\\frac{1}{15}+\\frac{2}{15}=\\frac{3}{30}+\\frac{2}{30}+\\frac{4}{30}=\\frac{9}{30}=\\frac{3}{10}$, so the combined time is $\\frac{10}{3}$ hours. Thus $p=10$, $q=3$, and $p+q=13$.",
+      "id": "AMC 8|-|Algebra|late#1797389112670#wou0z8"
     }
   ],
   "AMC 8|-|Geometry|early": [
@@ -408,6 +499,32 @@
       "answer": "A",
       "solution": "The area of the square garden is $10 \\times 10 = 100$ square meters. The flower bed is a right triangle with legs $6$ and $8$ meters (since they lie along the perpendicular sides of the square), so its area is $\\frac{1}{2} \\times 6 \\times 8 = 24$ square meters. The remaining garden area is $100 - 24 = 76$ square meters.",
       "id": "AMC 8|-|Geometry|early#1788011697406#q30zhw"
+    },
+    {
+      "problem": "A rectangular banner measures $16$ inches by $10$ inches. A semicircular piece is cut from the middle of one of the $16$-inch sides, with the diameter of the semicircle equal to the $10$-inch width of the banner and lying along that edge. What is the area, in square inches, of the remaining banner?",
+      "choices": {
+        "A": "$150-12.5\\pi$",
+        "B": "$160-25\\pi$",
+        "C": "$160-12.5\\pi$",
+        "D": "$80-12.5\\pi$",
+        "E": "$160-6.25\\pi$"
+      },
+      "answer": "C",
+      "solution": "The area of the full rectangular banner is $16\\times 10 = 160$ square inches. The semicircle cut out has a diameter of $10$ inches, so its radius is $5$ inches. The area of a full circle with radius $5$ is $\\pi(5)^2 = 25\\pi$, so the semicircle's area is $\\frac{25\\pi}{2} = 12.5\\pi$ square inches. Subtracting the removed semicircular region from the full rectangle gives $160 - 12.5\\pi$ square inches remaining.",
+      "id": "AMC 8|-|Geometry|early#1797389130288#5lbtqk"
+    },
+    {
+      "problem": "A park sign is shaped like a simple house: a square base with side length $6$ feet, topped by an isosceles triangular roof whose base coincides with the top side of the square and whose height is $4$ feet. What is the perimeter of the entire house-shaped sign (counting only the outer boundary, not the hidden edge between the square and the triangle)?",
+      "choices": {
+        "A": "30",
+        "B": "24",
+        "C": "28",
+        "D": "26",
+        "E": "27"
+      },
+      "answer": "C",
+      "solution": "Place the square with vertices $(0,0), (6,0), (6,6), (0,6)$, so the roof's apex is at $(3,10)$ since the roof has height $4$ above the top side. Each slanted roof side goes from a top corner of the square, say $(0,6)$, to the apex $(3,10)$, a horizontal run of $3$ and vertical rise of $4$, giving length $\\sqrt{3^2+4^2}=5$ by the Pythagorean theorem. The outer boundary consists of the bottom side ($6$), two vertical sides of the square ($6$ each), and the two slanted roof sides ($5$ each) — the top side of the square is internal and not counted. Adding these: $6+6+6+5+5=28$.",
+      "id": "AMC 8|-|Geometry|early#1797389160269#3v56fn"
     }
   ],
   "AMC 8|-|Geometry|mid": [
@@ -501,6 +618,45 @@
       "answer": "A",
       "solution": "Place $A=(0,0)$, $B=(1,0)$, $C=(0,1)$, so $[ABC]=\\frac12$. Since $BD:DC=1:2$, $D=B+\\frac13(C-B)=\\left(\\frac23,\\frac13\\right)$, and since $AE:EC=1:2$, $E=\\left(0,\\frac13\\right)$. Parametrize $\\overline{AD}$ as $s\\left(\\frac23,\\frac13\\right)$ and $\\overline{BE}$ as $(1-u,\\frac{u}{3})$; setting these equal gives $s=u=\\frac{3}{5}$, so $F=\\left(\\frac{2}{5},\\frac{1}{5}\\right)$. Then $[ABF]=\\frac12\\left|1\\cdot\\frac15-\\frac25\\cdot0\\right|=\\frac{1}{10}$. Since $[ABC]=\\frac12$, the ratio $\\frac{[ABF]}{[ABC]}=\\frac{1/10}{1/2}=\\frac{1}{5}$.",
       "id": "AMC 8|-|Geometry|mid#1787951350188#orcrd2"
+    },
+    {
+      "problem": "Regular hexagon $ABCDEF$ has side length $6$. Diagonal $\\overline{AC}$ and diagonal $\\overline{BF}$ intersect at point $G$. What is the area of $\\triangle ABG$?",
+      "choices": {
+        "A": "$3\\sqrt{3}$",
+        "B": "$\\frac{9\\sqrt{3}}{2}$",
+        "C": "$9$",
+        "D": "$2\\sqrt{3}$",
+        "E": "$6\\sqrt{3}$"
+      },
+      "answer": "A",
+      "solution": "Place the hexagon with center at the origin and $A=(6,0)$, $B=(3,3\\sqrt3)$, $C=(-3,3\\sqrt3)$, $F=(3,-3\\sqrt3)$, using the fact that a regular hexagon's vertex distance from center equals its side length. Line $BF$ is the vertical line $x=3$ since $B$ and $F$ share that $x$-coordinate. Parametrizing $\\overline{AC}$ as $(6-9t, 3\\sqrt3\\,t)$ and setting $6-9t=3$ gives $t=\\tfrac13$, so $G=(3,\\sqrt3)$. Using the shoelace formula on $A(6,0)$, $B(3,3\\sqrt3)$, $G(3,\\sqrt3)$ gives area $=\\tfrac12|12\\sqrt3+3\\sqrt3-9\\sqrt3|=\\tfrac12(6\\sqrt3)=3\\sqrt3$.",
+      "id": "AMC 8|-|Geometry|mid#1797389220321#cz8r3r"
+    },
+    {
+      "problem": "In right triangle $ABC$, the right angle is at $C$, with $AC = 9$ and $BC = 12$ (so $AB = 15$). A semicircle is drawn with diameter $\\overline{AB}$, curving toward $C$; since $\\angle ACB = 90^\\circ$, this semicircle passes exactly through vertex $C$. Two more semicircles are drawn with diameters $\\overline{AC}$ and $\\overline{BC}$, each curving away from the triangle (outward, on the opposite side of each leg from the triangle's interior). The parts of these two outer semicircles that stick out beyond the large semicircle on $\\overline{AB}$ form two crescent-shaped regions called lunes. What is the total area of the two lunes?",
+      "choices": {
+        "A": "54",
+        "B": "45",
+        "C": "63",
+        "D": "36",
+        "E": "72"
+      },
+      "answer": "A",
+      "solution": "Let $S(AB)$, $S(AC)$, $S(BC)$ denote the areas of the semicircles on those diameters. Since semicircle area is proportional to the square of its diameter, and $AC^2+BC^2=AB^2$ (Pythagorean theorem), we get $S(AC)+S(BC)=S(AB)$. Because $C$ lies on the semicircle on $AB$, that semicircle equals the triangle plus the two circular segments cut off by legs $AC$ and $BC$: $S(AB) = \\text{Area}(\\triangle ABC) + \\text{segments}$. Each lune equals its small semicircle minus the matching segment, so the total lune area is $S(AC)+S(BC) - \\text{segments} = S(AB) - \\text{segments} = \\text{Area}(\\triangle ABC)$. The triangle's area is $\\frac{1}{2}(9)(12) = 54$, so the total lune area is $54$.",
+      "id": "AMC 8|-|Geometry|mid#1797389282987#3ugud2"
+    },
+    {
+      "problem": "Square $ABCD$ has side length $12$, and a circle is inscribed in the square, tangent to all four sides. A smaller square is drawn with one vertex at $A$, with two of its sides lying along $\\overline{AB}$ and $\\overline{AD}$, so that the smaller square lies entirely outside the circle except for its vertex opposite $A$, which touches the circle. What is the side length of the smaller square?",
+      "choices": {
+        "A": "$3\\sqrt{3}-3$",
+        "B": "$6-3\\sqrt{2}$",
+        "C": "$4\\sqrt{2}-2$",
+        "D": "$3\\sqrt{2}-3$",
+        "E": "$12-6\\sqrt{2}$"
+      },
+      "answer": "B",
+      "solution": "Place $A=(0,0)$, $B=(12,0)$, $D=(0,12)$, so the inscribed circle has center $(6,6)$ and radius $6$. If the smaller square has side length $s$, its vertex opposite $A$ is at $(s,s)$, which must lie on the circle: $(s-6)^2+(s-6)^2=36$. This simplifies to $(6-s)^2=18$, so $6-s=3\\sqrt{2}$ (taking the positive root since $s<6$). Thus $s=6-3\\sqrt{2}$, which is the side length of the smaller square.",
+      "id": "AMC 8|-|Geometry|mid#1797389343479#z2b189"
     }
   ],
   "AMC 8|-|Geometry|late": [
@@ -607,6 +763,32 @@
       "answer": "A",
       "solution": "Place $A=(0,0)$, $B=(12,0)$, $D=(0,12)$; since $\\angle DAB$ is trisected, ray $AE$ makes $30^\\circ$ with $AB$ and ray $AF$ makes $30^\\circ$ with $AD$. Then $E=(12,\\,12\\tan30^\\circ)=(12,4\\sqrt3)$ on $BC$, and $F=(4\\sqrt3,12)$ on $CD$. The area of $\\triangle AEF$ (with vertex $A$ at the origin) is $\\tfrac12|12\\cdot12-4\\sqrt3\\cdot4\\sqrt3|=\\tfrac12(144-48)=48$.",
       "id": "AMC 8|-|Geometry|late#1788011934257#en6vry"
+    },
+    {
+      "problem": "Three circles with radii $3$, $4$, and $5$ lie in a plane so that each pair of circles is externally tangent to the other two (each pair touches at exactly one point, and no two circles overlap). Let $O_1$, $O_2$, and $O_3$ be the centers of the circles of radius $3$, $4$, and $5$, respectively. What is the area of triangle $O_1O_2O_3$?",
+      "choices": {
+        "A": "$6\\sqrt{35}$",
+        "B": "$10\\sqrt{5}$",
+        "C": "$12\\sqrt{5}$",
+        "D": "$36$",
+        "E": "$24$"
+      },
+      "answer": "C",
+      "solution": "When two circles are externally tangent, the distance between their centers equals the sum of their radii. So $O_1O_2 = 3+4 = 7$, $O_2O_3 = 4+5 = 9$, and $O_1O_3 = 3+5 = 8$. Using Heron's formula with semiperimeter $s = \\frac{7+9+8}{2} = 12$, the area is $\\sqrt{s(s-7)(s-9)(s-8)} = \\sqrt{12\\cdot 5\\cdot 3\\cdot 4} = \\sqrt{720}$. Simplifying, $\\sqrt{720} = \\sqrt{144\\cdot 5} = 12\\sqrt{5}$. Thus the area of triangle $O_1O_2O_3$ is $12\\sqrt{5}$.",
+      "id": "AMC 8|-|Geometry|late#1797389521401#mqrdrp"
+    },
+    {
+      "problem": "An equilateral triangle piece of paper $ABC$ has side length $12$. The triangle is folded so that vertex $A$ lands exactly on $M$, the midpoint of $\\overline{BC}$, creating a straight crease $\\overline{DE}$, where $D$ lies on $\\overline{AB}$ and $E$ lies on $\\overline{AC}$. What is the area of the region of the triangle that is now covered by two layers of paper?",
+      "choices": {
+        "A": "$9\\sqrt{3}$",
+        "B": "$12\\sqrt{3}$",
+        "C": "$27\\sqrt{3}$",
+        "D": "$6\\sqrt{3}$",
+        "E": "$18\\sqrt{3}$"
+      },
+      "answer": "A",
+      "solution": "Place $A=(0,6\\sqrt3)$, $B=(-6,0)$, $C=(6,0)$, so $M=(0,0)$ is the midpoint of $\\overline{BC}$. Since the fold sends $A$ to $M$, the crease $\\overline{DE}$ is the perpendicular bisector of $\\overline{AM}$, which is the horizontal line $y=3\\sqrt3$ — exactly the midline of the triangle, so $D$ and $E$ are the midpoints of $\\overline{AB}$ and $\\overline{AC}$. Thus $\\triangle ADE$ is similar to $\\triangle ABC$ with ratio $\\tfrac12$, so its area is $\\left(\\tfrac12\\right)^2\\cdot 36\\sqrt3 = 9\\sqrt3$, using $[\\triangle ABC]=\\tfrac{\\sqrt3}{4}(12)^2=36\\sqrt3$. Folding reflects $\\triangle ADE$ across $\\overline{DE}$ onto a congruent triangle with apex at $M$, which lies entirely inside trapezoid $BDEC$, so this reflected triangle is exactly the double-layer (overlap) region. Therefore the overlapping area equals $9\\sqrt3$.",
+      "id": "AMC 8|-|Geometry|late#1797389571134#4pmnrc"
     }
   ],
   "AMC 8|-|Number Theory|early": [
@@ -687,6 +869,58 @@
       "answer": "D",
       "solution": "A number is divisible by $9$ exactly when the sum of its digits is divisible by $9$. The digits of $3AA1$ sum to $3+A+A+1 = 4+2A$. We need $4+2A$ to be a multiple of $9$ with $A$ a digit from $0$ to $9$. Testing values, $4+2A=18$ gives $2A=14$, so $A=7$. Checking: the number is $3771$, and $3+7+7+1=18$, which is divisible by $9$, confirming $A=7$.",
       "id": "AMC 8|-|Number Theory|early#1787952019477#qqn94a"
+    },
+    {
+      "problem": "Three buses leave the downtown station together at 8:00 AM. Bus A returns to the station every 12 minutes, Bus B returns every 18 minutes, and Bus C returns every 20 minutes (each then leaves again right away). Not counting the initial 8:00 AM departure, how many times in the next 6 hours will all three buses be at the station at exactly the same time?",
+      "choices": {
+        "A": "3",
+        "B": "6",
+        "C": "1",
+        "D": "4",
+        "E": "2"
+      },
+      "answer": "E",
+      "solution": "All three buses meet again after a time that is a common multiple of $12$, $18$, and $20$ minutes. Factoring, $12=2^2\\cdot 3$, $18=2\\cdot 3^2$, and $20=2^2\\cdot 5$, so the least common multiple is $2^2\\cdot 3^2\\cdot 5=180$ minutes. Since $6$ hours equals $360$ minutes, the buses meet again at $t=180$ and $t=360$ minutes after 8:00 AM. That gives exactly $2$ times (at 11:00 AM and 2:00 PM) within the next 6 hours.",
+      "id": "AMC 8|-|Number Theory|early#1797389592071#s5z7e9"
+    },
+    {
+      "problem": "A two-digit positive integer is called \\emph{tidy} if it is divisible by the sum of its digits. For example, $24$ is tidy because $2+4=6$ and $24$ is divisible by $6$. How many two-digit positive integers are tidy?",
+      "choices": {
+        "A": "19",
+        "B": "26",
+        "C": "21",
+        "D": "22",
+        "E": "23"
+      },
+      "answer": "E",
+      "solution": "Write the two-digit number as $n=10a+b$ where $a\\in\\{1,\\dots,9\\}$ and $b\\in\\{0,\\dots,9\\}$, and let $s=a+b$ be its digit sum; we need $s \\mid n$. Checking each value of $a$ from $1$ to $9$ and testing all possible $b$, the tidy numbers found are: for $a=1$: $10,12,18$; for $a=2$: $20,21,24,27$; for $a=3$: $30,36$; for $a=4$: $40,42,45,48$; for $a=5$: $50,54$; for $a=6$: $60,63$; for $a=7$: $70,72$; for $a=8$: $80,81,84$; for $a=9$: $90$. Counting these gives $3+4+2+4+2+2+2+3+1=23$ tidy numbers. Thus the answer is $23$.",
+      "id": "AMC 8|-|Number Theory|early#1797389617978#wf1qtj"
+    },
+    {
+      "problem": "A positive integer is called a $\\textit{square-prime}$ if it has exactly $3$ positive divisors. How many square-primes are less than $200$?",
+      "choices": {
+        "A": "5",
+        "B": "6",
+        "C": "8",
+        "D": "4",
+        "E": "7"
+      },
+      "answer": "B",
+      "solution": "A number has exactly $3$ positive divisors only if it is the square of a prime, since the divisors of $p^2$ are $1, p, p^2$. We need primes $p$ with $p^2 < 200$, so $p < \\sqrt{200} \\approx 14.1$. The primes less than $14.1$ are $2, 3, 5, 7, 11, 13$, giving squares $4, 9, 25, 49, 121, 169$, all less than $200$. The next prime, $17$, gives $17^2 = 289$, which is too large. This yields $6$ square-primes.",
+      "id": "AMC 8|-|Number Theory|early#1797389632326#zye8kf"
+    },
+    {
+      "problem": "A farmer has a basket of eggs. When she divides the eggs into groups of $7$, she has $4$ eggs left over. When she divides the same eggs into groups of $9$, she has $6$ eggs left over. What is the smallest number of eggs greater than $100$ that she could have?",
+      "choices": {
+        "A": "128",
+        "B": "121",
+        "C": "116",
+        "D": "119",
+        "E": "123"
+      },
+      "answer": "E",
+      "solution": "Let $n$ be the number of eggs. We need $n \\equiv 4 \\pmod{7}$ and $n \\equiv 6 \\pmod{9}$. Writing $n = 7k+4$, the second condition gives $7k+4\\equiv 6 \\pmod 9$, so $7k \\equiv 2 \\pmod 9$. Since $7\\cdot 4 = 28 \\equiv 1 \\pmod 9$, multiplying both sides by $4$ gives $k \\equiv 8 \\pmod 9$. Thus $k = 9m+8$, so $n = 7(9m+8)+4 = 63m+60$, meaning $n \\equiv 60 \\pmod{63}$. The smallest such $n$ greater than $100$ is $60+63=123$, and checking confirms $123 = 7\\cdot 17 + 4$ and $123 = 9\\cdot 13 + 6$.",
+      "id": "AMC 8|-|Number Theory|early#1797389644507#3z2eeh"
     }
   ],
   "AMC 8|-|Number Theory|mid": [
@@ -754,6 +988,58 @@
       "answer": "C",
       "solution": "We need $n \\equiv 3 \\pmod{7}$ and $n \\equiv 5 \\pmod{9}$. Write $n = 7k+3$; substituting into the second condition gives $7k+3 \\equiv 5 \\pmod{9}$, so $7k \\equiv 2 \\pmod{9}$. Since $7 \\cdot 4 = 28 \\equiv 1 \\pmod{9}$, multiplying both sides by $4$ gives $k \\equiv 8 \\pmod{9}$, so $k = 9m+8$ and $n = 7(9m+8)+3 = 63m+59$. Thus $n \\equiv 59 \\pmod{63}$, and the valid values under $1000$ are $59, 122, \\ldots, 941$ (using $m=0,1,\\ldots,14$). This gives $15$ values, so the answer is $\\textbf{(C) } 15$.",
       "id": "AMC 8|-|Number Theory|mid#1788011976836#vk1g0q"
+    },
+    {
+      "problem": "The least common multiple of two positive integers $a$ and $b$ is $1260$, and their greatest common divisor is $12$. How many ordered pairs $(a,b)$ satisfy these conditions?",
+      "choices": {
+        "A": "10",
+        "B": "12",
+        "C": "4",
+        "D": "8",
+        "E": "6"
+      },
+      "answer": "D",
+      "solution": "Since $\\gcd(a,b)=12$ divides both $a$ and $b$, write $a=12x$ and $b=12y$ where $\\gcd(x,y)=1$. Then $\\text{lcm}(a,b)=12xy=1260$, so $xy=105=3\\cdot5\\cdot7$. Since $105$ is squarefree with $3$ distinct prime factors, each prime must go entirely to $x$ or entirely to $y$ to keep $\\gcd(x,y)=1$, giving $2^3=8$ ways to split the factors. Each such split gives a valid ordered pair $(x,y)$, hence a valid ordered pair $(a,b)=(12x,12y)$. Thus there are $8$ ordered pairs.",
+      "id": "AMC 8|-|Number Theory|mid#1797389715390#goo8kz"
+    },
+    {
+      "problem": "What is the exponent of the largest power of $7$ that divides $100!$ evenly? (That is, find the largest integer $k$ such that $7^k$ divides $100!$.)",
+      "choices": {
+        "A": "17",
+        "B": "15",
+        "C": "18",
+        "D": "16",
+        "E": "14"
+      },
+      "answer": "D",
+      "solution": "By Legendre's formula, the exponent of a prime $p$ in $n!$ is $\\left\\lfloor \\frac{n}{p} \\right\\rfloor + \\left\\lfloor \\frac{n}{p^2} \\right\\rfloor + \\left\\lfloor \\frac{n}{p^3} \\right\\rfloor + \\cdots$. Here $n=100$ and $p=7$, so we compute $\\left\\lfloor \\frac{100}{7} \\right\\rfloor = 14$, $\\left\\lfloor \\frac{100}{49} \\right\\rfloor = 2$, and $\\left\\lfloor \\frac{100}{343} \\right\\rfloor = 0$. Adding these gives $14+2+0=16$. Thus $7^{16}$ divides $100!$ but $7^{17}$ does not, so $k=16$.",
+      "id": "AMC 8|-|Number Theory|mid#1797389840507#dhnbfd"
+    },
+    {
+      "problem": "A three-digit positive integer is called balanced if its digits, read as hundreds, tens, and units, form an arithmetic sequence in that order (the common difference may be positive, negative, or zero), and if the sum of its digits is $15$. How many balanced three-digit positive integers are there?",
+      "choices": {
+        "A": "11",
+        "B": "10",
+        "C": "8",
+        "D": "7",
+        "E": "9"
+      },
+      "answer": "E",
+      "solution": "Let the digits be $a$ (hundreds), $b$ (tens), $c$ (units). The arithmetic sequence condition means $b-a=c-b$, so $2b=a+c$. We also need $a+b+c=15$. Substituting $a+c=2b$ into the sum gives $2b+b=15$, so $b=5$ and therefore $a+c=10$. Since $a$ ranges over $1,2,\\dots,9$ (it cannot be $0$) and $c=10-a$ automatically lies between $0$ and $9$ for every such $a$, all nine values $a=1,\\dots,9$ work. These give the numbers $159, 258, 357, 456, 555, 654, 753, 852, 951$, so there are $9$ balanced integers.",
+      "id": "AMC 8|-|Number Theory|mid#1797389883253#iqfcci"
+    },
+    {
+      "problem": "A positive integer is called a lucky number if it is divisible by the sum of its digits. For how many positive integers $n$ with $1 \\le n \\le 50$ is $n$ a lucky number?",
+      "choices": {
+        "A": "23",
+        "B": "25",
+        "C": "19",
+        "D": "22",
+        "E": "21"
+      },
+      "answer": "A",
+      "solution": "Every one-digit number from $1$ to $9$ is automatically divisible by itself (its digit sum), giving $9$ lucky numbers. Checking the remaining numbers from $10$ to $50$ by computing each digit sum and testing divisibility, the lucky numbers found are $10, 12, 18, 20, 21, 24, 27, 30, 36, 40, 42, 45, 48, 50$, which is $14$ more numbers. For example, $12$ has digit sum $3$ and $12/3=4$ works, while $11$ has digit sum $2$ and $11/2$ fails. Adding these together gives $9+14=23$ lucky numbers in total.",
+      "id": "AMC 8|-|Number Theory|mid#1797389940428#c8liqu"
     }
   ],
   "AMC 8|-|Number Theory|late": [
@@ -821,6 +1107,71 @@
       "answer": "C",
       "solution": "Since $n(n+1)$ is a product of consecutive integers, it is always even, so divisibility by $6$ depends only on whether it is divisible by $3$. This happens exactly when $n \\equiv 0, 2, 3,$ or $5 \\pmod 6$ (checking all residues mod $6$ shows these are the ones making $n$ or $n+1$ a multiple of $3$). Removing the case $n \\equiv 0 \\pmod 6$ (since $n$ must not be divisible by $6$), the valid residues are $n \\equiv 2, 3, 5 \\pmod 6$. Since $2023 = 6\\cdot337+1$, the numbers $1$ through $2022$ form exactly $337$ complete cycles mod $6$, and the leftover value $2023 \\equiv 1 \\pmod 6$ is not one of our residues. Thus each of the three valid residues occurs exactly $337$ times, giving $3 \\times 337 = 1011$.",
       "id": "AMC 8|-|Number Theory|late#1787952356479#6zl8tb"
+    },
+    {
+      "problem": "A vending machine sells juice boxes only in packs of $9$ or packs of $14$. A customer may buy any nonnegative number of each type of pack (for example, $0$ packs of $9$ and $3$ packs of $14$, or $2$ packs of $9$ and $5$ packs of $14$). For how many positive integers $g$ is it impossible to obtain exactly $g$ juice boxes using some combination of these two pack sizes?",
+      "choices": {
+        "A": "44",
+        "B": "48",
+        "C": "50",
+        "D": "52",
+        "E": "56"
+      },
+      "answer": "D",
+      "solution": "We need the count of positive integers $g$ that cannot be written as $g = 9a + 14b$ for nonnegative integers $a,b$. Since $\\gcd(9,14) = 1$, the Chicken McNugget (Frobenius) theorem applies: every integer larger than $9\\cdot14 - 9 - 14 = 103$ is representable, and exactly half of the integers from $1$ to $103$ fail to be representable. The theorem gives the exact count of non-representable positive integers as $\\frac{(9-1)(14-1)}{2} = \\frac{8 \\cdot 13}{2} = 52$. As a check, the largest non-representable value is $103$ itself, consistent with the formula $pq-p-q$. Thus there are $52$ values of $g$ that cannot be formed, so the answer is $\\text{(D)}$.",
+      "id": "AMC 8|-|Number Theory|late#1797389973447#08hpx5"
+    },
+    {
+      "problem": "How many sets of three distinct positive integers $\\{a,b,c\\}$ satisfy $\\text{lcm}(a,b,c) = 72$ and $\\gcd(a,b,c) = 1$?",
+      "choices": {
+        "A": "28",
+        "B": "32",
+        "C": "36",
+        "D": "30",
+        "E": "34"
+      },
+      "answer": "E",
+      "solution": "Since $\\text{lcm}(a,b,c)=72=2^3\\cdot3^2$, every one of $a,b,c$ divides $72$, so write each as $2^x3^y$ with $x\\in\\{0,1,2,3\\}$ and $y\\in\\{0,1,2\\}$, giving a $4\\times3$ grid of $12$ points (one per divisor). We need to choose $3$ distinct points so that the maximum $x$-value is $3$ and the minimum is $0$ (from the lcm and gcd on powers of $2$), and similarly the maximum $y$-value is $2$ and minimum is $0$ (for powers of $3$). There are $\\binom{12}{3}=220$ total triples of points; using inclusion-exclusion on the four 'bad' events (all $x\\le2$, all $x\\ge1$, all $y\\le1$, all $y\\ge1$) gives $280-104+10-0=186$ triples that fail at least one condition. Thus the number of valid triples is $220-186=34$.",
+      "id": "AMC 8|-|Number Theory|late#1797390029797#qlv6w9"
+    },
+    {
+      "problem": "Call a positive integer $n$ \\textit{tri-friendly} if $n$ has exactly three distinct prime factors, and the sum of those three primes divides $n$. For example, $n=60=2^2\\cdot3\\cdot5$ has distinct prime factors $2,3,5$ with sum $10$, and since $10\\mid 60$, $60$ is tri-friendly. How many tri-friendly integers are there less than $200$?",
+      "choices": {
+        "A": "10",
+        "B": "9",
+        "C": "8",
+        "D": "13",
+        "E": "11"
+      },
+      "answer": "E",
+      "solution": "Every number with exactly three distinct prime factors less than $200$ has the form $p^a q^b r^c$ for distinct primes $p<q<r$. The smallest prime triple is $\\{2,3,5\\}$, whose sum $10$ divides $30$; since every number of the form $2^a3^b5^c<200$ is a multiple of $30$ (hence of $10$), all six such numbers $30,60,90,120,150,180$ work automatically. Checking the next triples: $\\{2,3,7\\}$ (sum $12$) gives multiples $42,84,126,168$, and only $84$ and $168$ are divisible by $12$; $\\{2,5,7\\}$ (sum $14$) gives $70,140$, both divisible by $14$; $\\{3,5,7\\}$ (sum $15$) gives $105$, divisible by $15$. All other prime triples under $200$ (like $\\{2,3,11\\},\\{2,3,13\\},\\{2,5,11\\}$, etc.) fail the divisibility test. Adding these up: $6+2+2+1=11$ tri-friendly numbers.",
+      "id": "AMC 8|-|Number Theory|late#1797390138879#mzwfna"
+    },
+    {
+      "problem": "Define a positive integer $n$ to be \\textit{subset-perfect} if some subset of the proper divisors of $n$ (that is, divisors of $n$ other than $n$ itself) has a sum exactly equal to $n$. For example, $12$ is subset-perfect since $2+4+6=12$. For how many positive integers $n$ with $1 \\le n \\le 30$ is $n$ subset-perfect?",
+      "choices": {
+        "A": "5",
+        "B": "7",
+        "C": "8",
+        "D": "6",
+        "E": "9"
+      },
+      "answer": "B",
+      "solution": "A number can only be subset-perfect if the sum of all its proper divisors (its aliquot sum) is at least $n$, i.e. $n$ is perfect or abundant. Computing aliquot sums for $n \\le 30$ shows the perfect numbers are $6$ (since $1+2+3=6$) and $28$ (since $1+2+4+7+14=28$), and the abundant numbers are $12, 18, 20, 24, 30$. For each of these we can indeed find a subset summing to $n$: $2+4+6=12$, $3+6+9=18$, $1+4+5+10=20$, $4+8+12=24$, and $5+10+15=30$. All other $n \\le 30$ are deficient (aliquot sum less than $n$), so no subset of their proper divisors can reach $n$. This gives $2+5=7$ subset-perfect numbers.",
+      "id": "AMC 8|-|Number Theory|late#1797390185842#imlcye"
+    },
+    {
+      "problem": "For how many ordered pairs of positive integers $(a,b)$ with $a \\le b$ and $ab = 5040$ is $\\gcd(a,b)$ a perfect square?",
+      "choices": {
+        "A": "16",
+        "B": "10",
+        "C": "14",
+        "D": "12",
+        "E": "8"
+      },
+      "answer": "D",
+      "solution": "Write $5040 = 2^4\\cdot 3^2\\cdot 5\\cdot 7$. Let $g=\\gcd(a,b)$ and write $a=gx,\\ b=gy$ with $\\gcd(x,y)=1$, so $g^2xy=5040$, which forces $g^2\\mid 5040$; checking exponent limits gives $g\\in\\{1,2,3,4,6,12\\}$, and among these only $g=1$ and $g=4$ are perfect squares. For $g=1$: $xy=5040$ with $\\gcd(x,y)=1$; since $5040$ has $4$ distinct prime factors, there are $2^4=16$ ways to split the prime-power blocks between $x$ and $y$, giving $16/2=8$ unordered pairs $(a,b)$. For $g=4$: $xy=5040/16=315=3^2\\cdot5\\cdot7$ has $3$ distinct prime factors, giving $2^3=8$ splits, i.e. $4$ unordered pairs. Adding these cases, the total number of valid pairs is $8+4=12$.",
+      "id": "AMC 8|-|Number Theory|late#1797390233886#466hlp"
     }
   ],
   "AMC 8|-|Combinatorics|early": [
@@ -927,6 +1278,32 @@
       "answer": "C",
       "solution": "There are $5! = 120$ ways to arrange all $5$ books with no restriction. To count the arrangements where the mystery novel and comic book ARE adjacent, treat them as a single block, giving $4$ items to arrange in $4! = 24$ ways, and the two books within the block can swap in $2! = 2$ ways, for $24 \\times 2 = 48$ arrangements. Subtracting these from the total gives $120 - 48 = 72$ arrangements where the two books are not adjacent. Thus the answer is $72$.",
       "id": "AMC 8|-|Combinatorics|early#1788012068472#rvruaz"
+    },
+    {
+      "problem": "A standard deck of 52 cards has 4 suits (hearts, diamonds, clubs, spades), each with 13 different ranks. Two cards are drawn from the deck at the same time (so order does not matter). How many ways are there to draw two cards that have the same rank (for example, two 7s or two Kings)?",
+      "choices": {
+        "A": "26",
+        "B": "52",
+        "C": "104",
+        "D": "156",
+        "E": "78"
+      },
+      "answer": "E",
+      "solution": "There are $13$ ranks in the deck, and for each rank there are $4$ cards (one per suit). To form a pair of matching rank, we choose $2$ of those $4$ cards, which can be done in $\\binom{4}{2}=6$ ways. Since there are $13$ ranks to choose from, the total number of ways is $13 \\times 6 = 78$. Thus, the answer is $78$.",
+      "id": "AMC 8|-|Combinatorics|early#1797390243396#btkagq"
+    },
+    {
+      "problem": "At lunch, five students—Ana, Ben, Cara, Dan, and Ella—line up at the cafeteria counter in some order. Ana and Ben are rivals and refuse to stand next to each other in line. How many possible orders are there for the five students?",
+      "choices": {
+        "A": "84",
+        "B": "72",
+        "C": "48",
+        "D": "60",
+        "E": "96"
+      },
+      "answer": "B",
+      "solution": "The total number of ways to line up 5 students with no restriction is $5! = 120$. To count the arrangements where Ana and Ben *are* next to each other, treat them as a single block, giving $4!$ orderings of the block with the other 3 students, times $2$ for the two internal orders of Ana and Ben: $4! \\cdot 2 = 48$. Subtracting these unwanted arrangements from the total gives $120 - 48 = 72$. So there are $72$ valid orders where Ana and Ben are not adjacent.",
+      "id": "AMC 8|-|Combinatorics|early#1797390254974#g0ydr8"
     }
   ],
   "AMC 8|-|Combinatorics|mid": [
@@ -1033,6 +1410,32 @@
       "answer": "B",
       "solution": "Fix the color of square $1$ (3 ways); by symmetry we count colorings for one fixed first color and multiply by $3$ at the end. Let $m_i$ be the number of valid colorings of squares $1$ through $i$ where square $i$ matches square $1$'s color, and $n_i$ the number where it does not; then $m_1=1, n_1=0$, and since each new square must differ from the previous one, $m_{i+1}=n_i$ and $n_{i+1}=2m_i+n_i$. Computing $(m_i,n_i)$ for $i=1,\\dots,6$ gives $(1,0),(0,2),(2,2),(2,6),(6,10),(10,22)$. Thus $m_6=10$ valid colorings exist for each fixed first color, so the total is $3\\times 10 = 30$.",
       "id": "AMC 8|-|Combinatorics|mid#1788012124762#58263f"
+    },
+    {
+      "problem": "A carnival sells raffle tickets labeled with four-digit codes from $0000$ to $9999$ (leading zeros allowed, and digits may repeat). A ticket is called a winning ticket if the sum of its first two digits equals the sum of its last two digits. How many of the $10000$ tickets are winning tickets?",
+      "choices": {
+        "A": "630",
+        "B": "670",
+        "C": "650",
+        "D": "685",
+        "E": "700"
+      },
+      "answer": "B",
+      "solution": "For a sum $s$, let $N(s)$ be the number of ordered pairs of digits $(a,b)$ with $0\\le a,b\\le 9$ and $a+b=s$. For $s=0,1,\\dots,9$ we get $N(s)=1,2,\\dots,10$, and for $s=10,11,\\dots,18$ we get $N(s)=9,8,\\dots,1$ by symmetry. A ticket is winning exactly when its first-pair sum equals its last-pair sum, so the total count is $\\sum_s N(s)^2$, since each sum $s$ contributes $N(s)$ choices for the first pair times $N(s)$ choices for the last pair. Computing $\\sum_{k=1}^{10}k^2 + \\sum_{k=1}^{9}k^2 = 385+285=670$. Thus there are $670$ winning tickets.",
+      "id": "AMC 8|-|Combinatorics|mid#1797390272135#fgtlna"
+    },
+    {
+      "problem": "A school day has six periods, numbered $1$ through $6$. Six different classes—Math, Science, English, History, Art, and Music—must each be scheduled into exactly one period, with one class per period. A valid schedule must satisfy both of the following conditions: (1) Math is scheduled in an earlier period than Science, and (2) Art and Music are scheduled in two consecutive periods (in either order). How many valid schedules are possible?",
+      "choices": {
+        "A": "60",
+        "B": "90",
+        "C": "240",
+        "D": "120",
+        "E": "180"
+      },
+      "answer": "D",
+      "solution": "Since Art and Music must occupy consecutive periods, glue them into a single block that can be arranged internally in $2$ ways. This block together with the four remaining subjects (Math, Science, English, History) gives $5$ units total to place into the $6$ periods, which can be arranged in $5!$ ways. So the number of schedules satisfying the adjacency condition is $5! \\times 2 = 240$. Among these $240$ schedules, by symmetry exactly half have Math before Science and half have Science before Math (swapping their positions gives a bijection between the two groups). Thus the number of valid schedules is $240/2 = 120$.",
+      "id": "AMC 8|-|Combinatorics|mid#1797390295060#o5ojrt"
     }
   ],
   "AMC 8|-|Combinatorics|late": [
@@ -1126,6 +1529,45 @@
       "answer": "E",
       "solution": "Write the subset in increasing order $a_1<a_2<a_3<a_4$ with $a_{i+1}-a_i\\ge 2$. Let $b_i=a_i-(i-1)$; the no-consecutive condition forces $b_1<b_2<b_3<b_4$, giving a bijection with arbitrary $4$-subsets of $\\{1,2,\\dots,12\\}$. Since $\\sum a_i=\\sum b_i+(0+1+2+3)=\\sum b_i+6$, the sum of the $a_i$ is even exactly when the sum of the $b_i$ is even. Among $\\{1,\\dots,12\\}$ there are $6$ odd and $6$ even numbers, and a $4$-subset has even sum exactly when it uses an even number (0, 2, or 4) of odd elements: $\\binom{6}{4}\\binom{6}{0}+\\binom{6}{2}\\binom{6}{2}+\\binom{6}{4}\\binom{6}{0}=15+225+15=255$. Thus there are $255$ valid subsets.",
       "id": "AMC 8|-|Combinatorics|late#1788012146694#dihb7e"
+    },
+    {
+      "problem": "In a class election, 20 students each cast exactly one vote for one of three candidates: Amy, Ben, and Cara, running for class president. Every candidate receives at least one vote, no two candidates receive the same number of votes, and Amy receives strictly more votes than each of the other two candidates (so she wins the election). How many ordered triples $(a,b,c)$, giving the number of votes received by Amy, Ben, and Cara respectively, are possible?",
+      "choices": {
+        "A": "54",
+        "B": "48",
+        "C": "46",
+        "D": "42",
+        "E": "24"
+      },
+      "answer": "B",
+      "solution": "We need positive integers $a,b,c$ with $a+b+c=20$, all distinct, and $a$ the largest. First count unordered triples $\\{x,y,z\\}$ of distinct positive integers summing to $20$: writing $x<y<z$, checking each possible smallest value $x=1,2,\\dots,6$ gives $8,6,5,3,2,0$ valid choices for $y$ (with $z=20-x-y$ automatically larger), for a total of $8+6+5+3+2+0=24$ unordered triples. For each such triple, there are $3! = 6$ ways to assign the three values to Amy, Ben, Cara, but only $2$ of these (half) place the largest value with Amy, since the other two values can go to Ben and Cara in either order. Thus the number of valid ordered triples is $24 \\times 2 = 48$. So the answer is $48$.",
+      "id": "AMC 8|-|Combinatorics|late#1797390353876#hwqk2v"
+    },
+    {
+      "problem": "Kai rolls a standard six-sided die and spins two spinners: Spinner $A$, which has three equal sectors labeled $1$, $2$, $3$, and Spinner $B$, which has four equal sectors labeled $1$, $2$, $3$, $4$. Let $d$ be the number rolled on the die, $a$ be the number shown on Spinner $A$, and $b$ be the number shown on Spinner $B$. Among all $6 \\times 3 \\times 4 = 72$ equally likely outcomes $(d,a,b)$, for how many is $d+a+b$ a perfect square?",
+      "choices": {
+        "A": "16",
+        "B": "14",
+        "C": "12",
+        "D": "10",
+        "E": "18"
+      },
+      "answer": "B",
+      "solution": "The sum $d+a+b$ ranges from $1+1+1=3$ to $6+3+4=13$, so the only perfect squares possible are $4$ and $9$. For each value of $d$, count pairs $(a,b)$ with $a\\in\\{1,2,3\\}$, $b\\in\\{1,2,3,4\\}$ giving $a+b=S-d$: the number of such pairs for $a+b=2,3,4,5,6,7$ is $1,2,3,3,2,1$ respectively (and $0$ otherwise). For $S=4$: $d=1,2,3$ give $a+b=3,2,1$, contributing $2+1+0=3$ outcomes. For $S=9$: $d=1,\\dots,6$ give $a+b=8,7,6,5,4,3$, contributing $0+1+2+3+3+2=11$ outcomes. Adding these cases gives $3+11=14$ total outcomes, so the answer is $14$.",
+      "id": "AMC 8|-|Combinatorics|late#1797390447206#aqtebw"
+    },
+    {
+      "problem": "Ryan has an unlimited supply of pennies (1 cent), nickels (5 cents), dimes (10 cents), and quarters (25 cents). He wants to choose a collection of coins, using some number (possibly zero) of each type, so that the collection contains exactly $10$ coins total and has a total value of exactly $50$ cents. Two collections are considered the same if they contain the same number of each type of coin. How many different collections are possible?",
+      "choices": {
+        "A": "5",
+        "B": "2",
+        "C": "4",
+        "D": "1",
+        "E": "3"
+      },
+      "answer": "E",
+      "solution": "Let $p,n,d,q$ be the numbers of pennies, nickels, dimes, and quarters. We need $p+n+d+q=10$ and $p+5n+10d+25q=50$. Subtracting the first equation from the second gives $4n+9d+24q=40$. Since $24q\\le 40$, $q$ can only be $0$ or $1$. If $q=0$, then $4n+9d=40$; testing $d=0,1,2,3,4$ shows only $d=0,n=10$ and $d=4,n=1$ work. If $q=1$, then $4n+9d=16$; testing $d=0,1$ shows only $d=0,n=4$ works. Each case gives a valid nonnegative $p=10-n-d-q$, yielding exactly $3$ collections: $(p,n,d,q)=(0,10,0,0),(5,1,4,0),(5,4,0,1)$.",
+      "id": "AMC 8|-|Combinatorics|late#1797390478158#bcu5by"
     }
   ],
   "AMC 8|-|Probability|early": [
@@ -1193,6 +1635,71 @@
       "answer": "C",
       "solution": "There are $6 \\times 6 = 36$ equally likely outcomes for the two rolls. We need the sum to be $9$, $10$, $11$, or $12$. Sum $9$: $(3,6),(4,5),(5,4),(6,3)$ — 4 ways. Sum $10$: $(4,6),(5,5),(6,4)$ — 3 ways. Sum $11$: $(5,6),(6,5)$ — 2 ways. Sum $12$: $(6,6)$ — 1 way. Adding these gives $4+3+2+1=10$ favorable outcomes, so the probability is $\\frac{10}{36}=\\frac{5}{18}$.",
       "id": "AMC 8|-|Probability|early#1787980050914#d9q307"
+    },
+    {
+      "problem": "A spinner is divided into three sectors: one labeled $2$ that takes up half the spinner, one labeled $3$ that takes up a quarter of the spinner, and one labeled $5$ that takes up the remaining quarter. The spinner is spun once, and a fair six-sided die (faces $1$ through $6$) is rolled once. What is the probability that the product of the spinner result and the die result is divisible by $4$?",
+      "choices": {
+        "A": "$\\frac{1}{4}$",
+        "B": "$\\frac{5}{12}$",
+        "C": "$\\frac{1}{2}$",
+        "D": "$\\frac{7}{24}$",
+        "E": "$\\frac{1}{3}$"
+      },
+      "answer": "E",
+      "solution": "The spinner lands on $2$ with probability $\\frac{1}{2}$, on $3$ with probability $\\frac{1}{4}$, and on $5$ with probability $\\frac{1}{4}$. If the spinner shows $2$, the product $2\\times(\\text{die})$ is divisible by $4$ exactly when the die is even, which happens with probability $\\frac{3}{6}=\\frac{1}{2}$. If the spinner shows $3$ or $5$ (both odd), the product is divisible by $4$ only when the die itself is divisible by $4$, i.e. the die shows $4$, giving probability $\\frac{1}{6}$ in each case. Combining: $\\frac{1}{2}\\cdot\\frac{1}{2} + \\frac{1}{4}\\cdot\\frac{1}{6} + \\frac{1}{4}\\cdot\\frac{1}{6} = \\frac{1}{4}+\\frac{1}{24}+\\frac{1}{24} = \\frac{8}{24} = \\frac{1}{3}$. Thus the probability is $\\frac{1}{3}$.",
+      "id": "AMC 8|-|Probability|early#1797390494750#gbo6jx"
+    },
+    {
+      "problem": "The letters of the word $LITTLE$ are written on six cards, one letter per card: $L, I, T, T, L, E$. The six cards are shuffled and arranged in a random order to form a row. What is the probability that the two cards showing $L$ end up next to each other?",
+      "choices": {
+        "A": "$\\frac{1}{6}$",
+        "B": "$\\frac{1}{4}$",
+        "C": "$\\frac{1}{2}$",
+        "D": "$\\frac{2}{5}$",
+        "E": "$\\frac{1}{3}$"
+      },
+      "answer": "E",
+      "solution": "The word $LITTLE$ has letters $L, I, T, T, L, E$, with $L$ and $T$ each repeated twice. The total number of distinct arrangements of these six letters is $\\frac{6!}{2!\\,2!} = \\frac{720}{4} = 180$. To count arrangements where the two $L$'s are adjacent, glue them into a single block, giving $5$ units: $[LL], I, T, T, E$, where $T$ still repeats twice. These arrange in $\\frac{5!}{2!} = \\frac{120}{2} = 60$ ways. The probability is therefore $\\frac{60}{180} = \\frac{1}{3}$.",
+      "id": "AMC 8|-|Probability|early#1797390514697#uu1p37"
+    },
+    {
+      "problem": "Oak Middle School's Monday schedule has six class periods: Math, Science, English, History, Art, and Gym. The order in which these six classes are taught is determined completely at random. What is the probability that Math and Science are taught in two consecutive periods?",
+      "choices": {
+        "A": "$\\frac{1}{4}$",
+        "B": "$\\frac{1}{3}$",
+        "C": "$\\frac{1}{2}$",
+        "D": "$\\frac{1}{5}$",
+        "E": "$\\frac{1}{6}$"
+      },
+      "answer": "B",
+      "solution": "Only the positions assigned to Math and Science matter, so consider the $\\binom{6}{2}=15$ equally likely ways to choose which two of the six periods host these two classes. Among the six periods numbered $1$ through $6$, the consecutive pairs of periods are $(1,2),(2,3),(3,4),(4,5),(5,6)$, giving $5$ favorable pairs. The probability that Math and Science land in consecutive periods is therefore $\\frac{5}{15}=\\frac{1}{3}$.",
+      "id": "AMC 8|-|Probability|early#1797390529673#vuzif2"
+    },
+    {
+      "problem": "Five classmates—Ana, Ben, Cara, Dan, and Ella—line up in a random order to go through the lunch line. What is the probability that Ana and Ben end up standing at the two ends of the line (in either order)?",
+      "choices": {
+        "A": "$\\frac{1}{12}$",
+        "B": "$\\frac{1}{10}$",
+        "C": "$\\frac{1}{20}$",
+        "D": "$\\frac{1}{5}$",
+        "E": "$\\frac{1}{4}$"
+      },
+      "answer": "B",
+      "solution": "There are $5! = 120$ total ways to arrange the five classmates in line. For the favorable outcomes, Ana and Ben must occupy the first and last positions, which can happen in $2$ ways (Ana first and Ben last, or Ben first and Ana last). The remaining three classmates can fill the middle three spots in $3! = 6$ ways. This gives $2 \\times 6 = 12$ favorable arrangements. The probability is $\\frac{12}{120} = \\frac{1}{10}$.",
+      "id": "AMC 8|-|Probability|early#1797390540426#du76o7"
+    },
+    {
+      "problem": "At Lincoln Middle School, the probability that Ms. Chen gives a pop quiz in Math class on any given school day is $\\frac{1}{5}$. Independently, the probability that a fire drill occurs at school that same day is $\\frac{2}{3}$. What is the probability that at least one of these two events (a pop quiz or a fire drill) occurs on a randomly chosen school day?",
+      "choices": {
+        "A": "$\\frac{11}{15}$",
+        "B": "$\\frac{7}{15}$",
+        "C": "$\\frac{4}{15}$",
+        "D": "$\\frac{14}{15}$",
+        "E": "$\\frac{1}{15}$"
+      },
+      "answer": "A",
+      "solution": "Since the events are independent, first find the probability that neither event happens. The probability of no pop quiz is $1-\\frac{1}{5}=\\frac{4}{5}$, and the probability of no fire drill is $1-\\frac{2}{3}=\\frac{1}{3}$. So the probability neither occurs is $\\frac{4}{5}\\cdot\\frac{1}{3}=\\frac{4}{15}$. Thus the probability that at least one event occurs is $1-\\frac{4}{15}=\\frac{11}{15}$.",
+      "id": "AMC 8|-|Probability|early#1797390570423#hzdh9v"
     }
   ],
   "AMC 8|-|Probability|mid": [
@@ -1260,6 +1767,71 @@
       "answer": "A",
       "solution": "There are $\\binom{10}{2}=45$ ways to choose 2 balls from the box. The pairs of the same color number $\\binom{4}{2}+\\binom{6}{2}=6+15=21$, so $P(\\text{same color})=\\frac{21}{45}=\\frac{7}{15}$, and $P(\\text{different colors})=\\frac{24}{45}=\\frac{8}{15}$. If the colors match, the coin is flipped, giving heads with probability $\\frac12$; if they differ, the die is rolled, giving a 6 with probability $\\frac16$. The total probability is $\\frac{7}{15}\\cdot\\frac12+\\frac{8}{15}\\cdot\\frac16=\\frac{7}{30}+\\frac{4}{45}=\\frac{21}{90}+\\frac{8}{90}=\\frac{29}{90}$.",
       "id": "AMC 8|-|Probability|mid#1787952893471#2x9hdo"
+    },
+    {
+      "problem": "A digital lock has four dials, each independently and uniformly set to a random digit from $0$ to $9$ (repeats allowed). A code $d_1d_2d_3d_4$ is called $\\textit{valid}$ if all four digits are different from one another and the resulting 4-digit number is divisible by $5$. What is the probability that a randomly set code is valid?",
+      "choices": {
+        "A": "$\\dfrac{49}{500}$",
+        "B": "$\\dfrac{9}{100}$",
+        "C": "$\\dfrac{7}{100}$",
+        "D": "$\\dfrac{63}{625}$",
+        "E": "$\\dfrac{21}{250}$"
+      },
+      "answer": "D",
+      "solution": "The total number of possible codes is $10^4 = 10000$, since each dial is independent and uniform. A number is divisible by $5$ exactly when its last digit $d_4$ is $0$ or $5$, so we split into two cases. If $d_4 = 0$, the other three digits $d_1,d_2,d_3$ must be distinct values chosen from the remaining $9$ digits in order, giving $9\\cdot 8\\cdot 7 = 504$ codes. By the same reasoning, $d_4 = 5$ also gives $504$ codes. Adding these, there are $504+504 = 1008$ valid codes. The probability is $\\dfrac{1008}{10000} = \\dfrac{63}{625}$.",
+      "id": "AMC 8|-|Probability|mid#1797390594108#3qix0k"
+    },
+    {
+      "problem": "A fair spinner is divided into $5$ equal sectors numbered $1$ through $5$. A fair six-sided die is rolled once, and the spinner is spun once, independently. You win the game if the spinner's number equals the die's number, or if the sum of the two numbers is $7$. What is the probability of winning?",
+      "choices": {
+        "A": "$\\frac{1}{2}$",
+        "B": "$\\frac{1}{5}$",
+        "C": "$\\frac{2}{5}$",
+        "D": "$\\frac{1}{3}$",
+        "E": "$\\frac{7}{30}$"
+      },
+      "answer": "D",
+      "solution": "There are $5\\times 6 = 30$ equally likely outcomes for the pair (spinner, die). The spinner can only show $1$ through $5$, and for each such value $s$, the die can equal $s$ since $1\\le s\\le 5\\le 6$; this gives $5$ winning outcomes with spinner $=$ die. For the sum-to-$7$ condition, we need $d=7-s$ for $s=1,\\dots,5$, giving $d=6,5,4,3,2$, all valid die values, so $5$ more winning outcomes. Checking overlap: $s=d$ and $s+d=7$ would require $2s=7$, impossible, so no outcomes are double counted. Thus there are $5+5=10$ winning outcomes out of $30$, giving probability $\\frac{10}{30}=\\frac{1}{3}$.",
+      "id": "AMC 8|-|Probability|mid#1797390611889#k9ffq1"
+    },
+    {
+      "problem": "The 6 members of the Westfield Middle School student council are having their executive board chosen at random. Their names are placed in a hat, and names are drawn one at a time without replacement: the first name drawn becomes President, the second becomes Secretary, and the third becomes Treasurer. (The remaining 3 students serve on no board.) Two of the council members, Mia and Noah, are best friends. What is the probability that both Mia and Noah are chosen for the executive board, and moreover that they are drawn in immediately consecutive draws (that is, they fill the President/Secretary draws or the Secretary/Treasurer draws, in either order)?",
+      "choices": {
+        "A": "$\\frac{4}{15}$",
+        "B": "$\\frac{2}{15}$",
+        "C": "$\\frac{1}{5}$",
+        "D": "$\\frac{1}{15}$",
+        "E": "$\\frac{1}{6}$"
+      },
+      "answer": "B",
+      "solution": "The ordered selection of the first 3 names from 6 people has $6\\cdot5\\cdot4=120$ equally likely outcomes. We want Mia and Noah to occupy consecutive draw slots among the first three: either draws (1st,2nd) or (2nd,3rd). For each of these 2 slot-pairs, Mia and Noah can be arranged in $2$ orders, and the remaining slot can be filled by any of the other $4$ students, giving $2\\cdot2\\cdot4=16$ favorable outcomes. Thus the probability is $\\frac{16}{120}=\\frac{2}{15}$.",
+      "id": "AMC 8|-|Probability|mid#1797390638106#vqckua"
+    },
+    {
+      "problem": "A $2 \\times 3$ grid of square tiles (2 rows, 3 columns) is colored so that each tile is independently colored red or blue, each with probability $\\frac{1}{2}$. What is the probability that no two tiles sharing an edge (horizontally or vertically) are the same color?",
+      "choices": {
+        "A": "$\\frac{1}{16}$",
+        "B": "$\\frac{1}{8}$",
+        "C": "$\\frac{3}{32}$",
+        "D": "$\\frac{1}{32}$",
+        "E": "$\\frac{1}{64}$"
+      },
+      "answer": "D",
+      "solution": "Label the tiles by row $i \\in \\{1,2\\}$ and column $j \\in \\{1,2,3\\}$; two tiles sharing an edge always have different parities of $i+j$. So a valid coloring must assign one color to all tiles with $i+j$ even and the other color to all tiles with $i+j$ odd, like a checkerboard. Once we pick the color of tile $(1,1)$, every other tile's color is forced to satisfy this rule, giving exactly $2$ valid colorings (swap the two colors). Since there are $2^6 = 64$ total equally likely colorings of the grid, the probability is $\\frac{2}{64} = \\frac{1}{32}$.",
+      "id": "AMC 8|-|Probability|mid#1797390667428#v7bsgg"
+    },
+    {
+      "problem": "Mia has four coins in her pocket: a penny (worth $1$ cent), a nickel (worth $5$ cents), a dime (worth $10$ cents), and a quarter (worth $25$ cents). She tosses all four coins at the same time. What is the probability that the total value of the coins that land heads-up is at least $16$ cents?",
+      "choices": {
+        "A": "$\\frac{7}{16}$",
+        "B": "$\\frac{1}{2}$",
+        "C": "$\\frac{5}{8}$",
+        "D": "$\\frac{3}{4}$",
+        "E": "$\\frac{9}{16}$"
+      },
+      "answer": "E",
+      "solution": "Each of the $4$ coins independently lands heads or tails, giving $2^4=16$ equally likely outcomes for which coins show heads, each determining a sum of values. If the quarter is heads, the total is at least $25$ cents no matter what the other three coins do, giving $2^3=8$ outcomes that all satisfy the condition. If the quarter is tails, the possible heads-totals come only from the penny, nickel, and dime: the subset sums are $0,1,5,6,10,11,15,16$, and only the full sum $1+5+10=16$ meets the requirement, giving $1$ more outcome. In total $8+1=9$ outcomes out of $16$ work, so the probability is $\\frac{9}{16}$.",
+      "id": "AMC 8|-|Probability|mid#1797390685867#ol8bb6"
     }
   ],
   "AMC 8|-|Probability|late": [
@@ -1366,6 +1938,32 @@
       "answer": "B",
       "solution": "Let $p_n$ be the probability the frog's position is ever exactly $n$. Clearly $p_0=1$, and $p_1=\\frac12$ since only a first jump of $1$ reaches position $1$. For $n\\ge 2$, the frog can reach $n$ only by jumping from $n-1$ (a jump of $1$) or from $n-2$ (a jump of $2$), and these are mutually exclusive last steps, so $p_n=\\frac12p_{n-1}+\\frac12p_{n-2}$. Computing successively: $p_2=\\frac34,\\ p_3=\\frac58,\\ p_4=\\frac{11}{16},\\ p_5=\\frac{21}{32},\\ p_6=\\frac{43}{64},\\ p_7=\\frac{85}{128},\\ p_8=\\frac{171}{256},\\ p_9=\\frac{341}{512},\\ p_{10}=\\frac{683}{1024}$. Thus the probability the frog is ever at position $10$ is $\\frac{683}{1024}$.",
       "id": "AMC 8|-|Probability|late#1788012302310#rrtuhg"
+    },
+    {
+      "problem": "A certain digital lock opens with a 3-digit code, where each digit is chosen independently and uniformly at random from $1$ to $9$ (repetition is allowed). The lock opens if the three digits of the code can be rearranged into an arithmetic sequence $a, a+d, a+2d$ for some constant $d \\ge 0$ (note that $d=0$ is allowed, corresponding to three equal digits). What is the probability that a randomly generated code opens the lock?",
+      "choices": {
+        "A": "$\\frac{17}{243}$",
+        "B": "$\\frac{1}{9}$",
+        "C": "$\\frac{32}{243}$",
+        "D": "$\\frac{35}{243}$",
+        "E": "$\\frac{25}{729}$"
+      },
+      "answer": "D",
+      "solution": "There are $9^3 = 729$ equally likely codes. First count codes with all three digits equal: there are $9$ such codes, and these trivially form an arithmetic sequence with $d=0$. Next count codes whose digits are distinct and form a 3-term arithmetic progression $a, a+d, a+2d$ with $d \\ge 1$: for each $d$, $a$ can range from $1$ to $9-2d$, giving $7+5+3+1 = 16$ such sets for $d=1,2,3,4$. Each of these $16$ sets has $3! = 6$ orderings, contributing $96$ codes, so the total favorable count is $9 + 96 = 105$. The probability is $\\frac{105}{729} = \\frac{35}{243}$.",
+      "id": "AMC 8|-|Probability|late#1797390750372#gdu5b0"
+    },
+    {
+      "problem": "The six letters of the word $\\text{ORANGE}$ (namely $O, R, A, N, G, E$) are rearranged into a random sequence, with each of the $6!$ possible orderings equally likely. Given that the resulting sequence begins with a consonant, what is the probability that no two vowels in the sequence are adjacent to each other?",
+      "choices": {
+        "A": "$\\frac{1}{5}$",
+        "B": "$\\frac{3}{10}$",
+        "C": "$\\frac{1}{10}$",
+        "D": "$\\frac{1}{6}$",
+        "E": "$\\frac{1}{4}$"
+      },
+      "answer": "C",
+      "solution": "There are $720$ total orderings, and those beginning with a consonant ($R$, $N$, or $G$) number $3\\cdot 5! = 360$; these are the equally likely outcomes we condition on. To count orderings with no two vowels adjacent, arrange the $3$ consonants in $3!$ ways, which creates $4$ gaps (before, between, and after them), then place the $3$ vowels into $3$ of these $4$ gaps in $\\binom{4}{3}\\cdot 3!$ ways, giving $3!\\cdot 4\\cdot 3! = 144$ total such orderings. Among the $4$ gap-choices, only choosing the three gaps *after* each consonant (leaving the very first gap empty) makes the sequence start with a consonant, which is $1$ of the $4$ choices, giving $3!\\cdot 1\\cdot 3! = 36$ favorable orderings. Thus the conditional probability is $\\frac{36}{360} = \\frac{1}{10}$.",
+      "id": "AMC 8|-|Probability|late#1797390814778#azt1u9"
     }
   ],
   "AMC 10|-|Algebra|early": [
@@ -1459,6 +2057,46 @@
       "answer": "C",
       "solution": "Machine $A$'s rate is $\\frac{1}{6}$ job per hour, so in $1$ hour it completes $\\frac{1}{6}$ of the job, leaving $\\frac{5}{6}$ remaining. Working together, the combined rate is $\\frac{1}{6}+\\frac{1}{4}=\\frac{2}{12}+\\frac{3}{12}=\\frac{5}{12}$ job per hour. The time to finish the remaining $\\frac{5}{6}$ of the job together is $\\frac{5/6}{5/12}=2$ hours. Adding the initial $1$ hour, the total time is $1+2=3$ hours.",
       "id": "AMC 10|-|Algebra|early#1788012320218#c7dzij"
+    },
+    {
+      "problem": "A rectangular garden has a perimeter of $50$ meters and an area of $150$ square meters. What is the positive difference between its length and width?",
+      "choices": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "6",
+        "E": "4"
+      },
+      "answer": "B",
+      "solution": "Let the length and width be $l$ and $w$. The perimeter gives $2(l+w)=50$, so $l+w=25$. The area gives $lw=150$. Using the identity $(l-w)^2=(l+w)^2-4lw$, we get $(l-w)^2=25^2-4(150)=625-600=25$. Taking the square root, $l-w=5$.",
+      "topic": "Algebra",
+      "id": "AMC 10|-|Algebra|early#1797390842961#t7gtbj"
+    },
+    {
+      "problem": "A chemist has a $20\\%$ acid solution and a $50\\%$ acid solution. She wants to mix them to create $30$ liters of a $30\\%$ acid solution. How many liters of the $50\\%$ solution should she use?",
+      "choices": {
+        "A": "$8$",
+        "B": "$5$",
+        "C": "$15$",
+        "D": "$10$",
+        "E": "$12$"
+      },
+      "answer": "D",
+      "solution": "Let $x$ be the liters of the $20\\%$ solution and $y$ be the liters of the $50\\%$ solution. Since the total volume is $30$ liters, $x+y=30$. The total acid content must equal $30\\%$ of $30$ liters, so $0.2x+0.5y=9$. Substituting $x=30-y$ gives $0.2(30-y)+0.5y=9$, so $6+0.3y=9$, giving $y=10$. Thus the chemist needs $10$ liters of the $50\\%$ solution.",
+      "id": "AMC 10|-|Algebra|early#1797390858363#idcpd5"
+    },
+    {
+      "problem": "A movie theater sells adult tickets for $12 each and child tickets for $7 each. On a certain evening, the theater sold $150$ tickets in total and collected $1480$ dollars in revenue. How many child tickets were sold?",
+      "choices": {
+        "A": "70",
+        "B": "50",
+        "C": "64",
+        "D": "86",
+        "E": "60"
+      },
+      "answer": "C",
+      "solution": "Let $a$ be the number of adult tickets and $c$ be the number of child tickets. We have $a+c=150$ and $12a+7c=1480$. Substituting $a=150-c$ gives $12(150-c)+7c=1480$, so $1800-12c+7c=1480$. This simplifies to $1800-5c=1480$, so $5c=320$ and $c=64$. Checking: $a=86$ adult tickets give revenue $12(86)+7(64)=1032+448=1480$, which matches, confirming $c=64$.",
+      "id": "AMC 10|-|Algebra|early#1797390865309#gy2pj9"
     }
   ],
   "AMC 10|-|Algebra|mid": [
@@ -1645,6 +2283,45 @@
       "answer": "D",
       "solution": "Since $a_{n+1}-1 = a_n(a_n-1)$, we have $\\frac{1}{a_n} = \\frac{1}{a_n-1} - \\frac{1}{a_{n+1}-1}$, so the sum telescopes: $\\sum_{n=1}^{N} \\frac{1}{a_n} = \\frac{1}{a_1-1} - \\frac{1}{a_{N+1}-1}$. Since $a_1=4$ and the sequence increases without bound (as $a_{n+1}=a_n^2-a_n+1$ grows quadratically), letting $N\\to\\infty$ gives $\\frac{1}{a_1-1} = \\frac{1}{3}$.",
       "id": "AMC 10|-|Algebra|late#1787953572561#gcyp2x"
+    },
+    {
+      "problem": "A sequence of real numbers is defined by $a_1 = 2$ and $a_{n+1} = \\dfrac{a_n - 1}{a_n + 1}$ for all $n \\ge 1$. What is the value of $a_1 a_2 a_3 \\cdots a_{2024}$?",
+      "choices": {
+        "A": "$-\\frac{1}{3}$",
+        "B": "$0$",
+        "C": "$2024$",
+        "D": "$1$",
+        "E": "$-3$"
+      },
+      "answer": "D",
+      "solution": "Compute the first few terms: $a_1=2$, $a_2=\\frac{2-1}{2+1}=\\frac13$, $a_3=\\frac{\\frac13-1}{\\frac13+1}=-\\frac12$, $a_4=\\frac{-\\frac12-1}{-\\frac12+1}=-3$, and then $a_5=\\frac{-3-1}{-3+1}=2=a_1$, so the sequence is periodic with period $4$. Multiplying one full period gives $a_1a_2a_3a_4 = 2\\cdot\\frac13\\cdot\\left(-\\frac12\\right)\\cdot(-3)=1$. In fact for any starting value this telescopes: writing $a_2=\\frac{a_1-1}{a_1+1}$, $a_3=-\\frac{1}{a_1}$, $a_4=-\\frac{a_1+1}{a_1-1}$, the product $a_1a_2a_3a_4$ always simplifies to $1$. Since $2024 = 4\\cdot 506$, the full product splits into $506$ blocks each equal to $1$, so $a_1a_2\\cdots a_{2024} = 1^{506} = 1$.",
+      "id": "AMC 10|-|Algebra|late#1797391276367#pv2c5u"
+    },
+    {
+      "problem": "Let $\\omega$ be a nonreal complex number such that $\\omega^5 = 1$. Compute $$\\frac{1}{1+\\omega} + \\frac{1}{1+\\omega^2} + \\frac{1}{1+\\omega^3} + \\frac{1}{1+\\omega^4}.$$",
+      "choices": {
+        "A": "\\frac{3}{2}",
+        "B": "\\frac{5}{2}",
+        "C": "1",
+        "D": "2",
+        "E": "3"
+      },
+      "answer": "D",
+      "solution": "Since $5$ is prime and $\\omega \\neq 1$, $\\omega$ is a primitive $5$th root of unity, so $\\omega,\\omega^2,\\omega^3,\\omega^4$ are exactly the four roots of $P(x)=x^4+x^3+x^2+x+1$. Thus the desired sum is $\\sum_{r} \\frac{1}{1+r}$ over all roots $r$ of $P$. For $P(x)=\\prod (x-r_i)$, we have $\\frac{P'(x)}{P(x)} = \\sum \\frac{1}{x-r_i}$, so at $x=-1$: $\\sum \\frac{1}{1+r_i} = -\\frac{P'(-1)}{P(-1)}$. Computing, $P(-1)=1-1+1-1+1=1$ and $P'(x)=4x^3+3x^2+2x+1$ gives $P'(-1)=-4+3-2+1=-2$. Therefore the sum equals $-\\frac{-2}{1}=2$.",
+      "id": "AMC 10|-|Algebra|late#1797391315344#jfy8ng"
+    },
+    {
+      "problem": "Let $x$, $y$, and $z$ be positive real numbers such that $x+y+z=12$ and $xy+yz+zx=45$. What is the maximum possible value of $xyz$?",
+      "choices": {
+        "A": "56",
+        "B": "54",
+        "C": "48",
+        "D": "50",
+        "E": "52"
+      },
+      "answer": "B",
+      "solution": "Treat $x,y,z$ as roots of $t^3-12t^2+45t-q=0$ where $q=xyz$. For three real roots to exist with the given sum and pairwise-sum, the extreme values of $q$ occur when two roots coincide, say roots $a,a,b$. Then $2a+b=12$ and $a^2+2ab=45$; substituting $b=12-2a$ gives $a^2-8a+15=0$, so $a=3$ or $a=5$. These give $(a,b)=(3,6)$ with $q=3\\cdot3\\cdot6=54$, or $(a,b)=(5,2)$ with $q=5\\cdot5\\cdot2=50$. Checking $q=52$ (between these values) in $t^3-12t^2+45t-52=0$ factors as $(t-4)(t^2-8t+13)=0$, giving three positive real roots, confirming $q$ ranges over $[50,54]$. Thus the maximum possible value of $xyz$ is $54$, attained at $(x,y,z)=(3,3,6)$.",
+      "id": "AMC 10|-|Algebra|late#1797391391697#7qdqw5"
     }
   ],
   "AMC 10|-|Geometry|early": [
@@ -1751,6 +2428,32 @@
       "answer": "C",
       "solution": "Place $A=(0,0)$, $B=(12,0)$, $C=(12,5)$, $D=(0,5)$, so $E=(3,0)$ and $F=(9,0)$. Line $CE$ through $(12,5)$ and $(3,0)$ has slope $\\frac{5}{9}$, giving $y=\\frac{5}{9}(x-3)$. Line $DF$ through $(0,5)$ and $(9,0)$ has slope $-\\frac{5}{9}$, giving $y=5-\\frac{5}{9}x$. Setting these equal: $\\frac{5}{9}(x-3)=5-\\frac{5}{9}x$ leads to $x=6$, and then $y=\\frac{5}{3}$, so $P=(6,\\tfrac{5}{3})$. Since $\\overline{DC}$ is horizontal with length $12$ at height $5$, the distance from $P$ to line $DC$ is $5-\\frac{5}{3}=\\frac{10}{3}$. Thus the area of $\\triangle DPC$ is $\\frac{1}{2}(12)\\left(\\frac{10}{3}\\right)=20$.",
       "id": "AMC 10|-|Geometry|early#1788012418223#qkyb9x"
+    },
+    {
+      "problem": "Point $P$ lies inside rectangle $ABCD$. The distances from $P$ to three of the vertices are $PA=3$, $PB=4$, and $PC=5$. What is $PD$?",
+      "choices": {
+        "A": "$2\\sqrt{5}$",
+        "B": "$3\\sqrt{2}$",
+        "C": "$4$",
+        "D": "$2\\sqrt{3}$",
+        "E": "$5$"
+      },
+      "answer": "B",
+      "solution": "Place the rectangle with $A=(0,0)$, $B=(a,0)$, $C=(a,b)$, $D=(0,b)$, and let $P=(x,y)$. Then $PA^2=x^2+y^2$, $PB^2=(x-a)^2+y^2$, $PC^2=(x-a)^2+(y-b)^2$, and $PD^2=x^2+(y-b)^2$. Notice that $PA^2+PC^2 = x^2+y^2+(x-a)^2+(y-b)^2$ equals $PB^2+PD^2=(x-a)^2+y^2+x^2+(y-b)^2$, since both sums contain the same four terms. So $PA^2+PC^2=PB^2+PD^2$, giving $9+25=16+PD^2$, so $PD^2=18$. Thus $PD=\\sqrt{18}=3\\sqrt{2}$.",
+      "id": "AMC 10|-|Geometry|early#1797391776959#2ove7q"
+    },
+    {
+      "problem": "Square $ABCD$ has side length $10$. A circle whose center lies inside the square is tangent to sides $\\overline{AB}$ and $\\overline{AD}$ and passes through vertex $C$. What is the radius of the circle?",
+      "choices": {
+        "A": "$20-10\\sqrt{2}$",
+        "B": "$10-5\\sqrt{2}$",
+        "C": "$10\\sqrt{2}-10$",
+        "D": "$5\\sqrt{2}$",
+        "E": "$15-5\\sqrt{2}$"
+      },
+      "answer": "A",
+      "solution": "Place $A=(0,0)$, $B=(10,0)$, $D=(0,10)$, $C=(10,10)$; since the circle is tangent to $AB$ and $AD$, its center is $(r,r)$ with radius $r$. The distance from $(r,r)$ to $C=(10,10)$ must equal $r$: $\\sqrt{2}(10-r)=r$. Solving gives $r=\\dfrac{10\\sqrt{2}}{1+\\sqrt{2}}=20-10\\sqrt{2}$.",
+      "id": "AMC 10|-|Geometry|early#1797392358763#agzwwt"
     }
   ],
   "AMC 10|-|Geometry|mid": [
@@ -1857,6 +2560,32 @@
       "answer": "B",
       "solution": "Place $A=(0,0)$, $B=(4,0)$, $C=(4,3)$, $D=(0,3)$. Since the fold maps $A$ to $C$, every point on the crease is equidistant from $A$ and $C$, so $PA = PC$ and $QA = QC$. Writing $P=(p,0)$, the condition $PA=PC$ gives $p^2 = (4-p)^2+9$, which solves to $p = \\tfrac{25}{8}$. Writing $Q=(q,3)$, the condition $QA=QC$ gives $q^2+9=(4-q)^2$, which solves to $q=\\tfrac{7}{8}$. Then $PQ = \\sqrt{(p-q)^2+3^2} = \\sqrt{\\left(\\tfrac{18}{8}\\right)^2+9} = \\sqrt{\\tfrac{225}{16}} = \\tfrac{15}{4}$.",
       "id": "AMC 10|-|Geometry|mid#1788012464461#7cx6hk"
+    },
+    {
+      "problem": "A right circular cone has base radius $6$ and height $8$. A sphere is inscribed in the cone so that it is tangent to the base of the cone and to the lateral (slanted) surface. What is the radius of the sphere?",
+      "choices": {
+        "A": "2.5",
+        "B": "3",
+        "C": "4",
+        "D": "3.5",
+        "E": "2"
+      },
+      "answer": "B",
+      "solution": "Consider the axial cross-section of the cone through its apex and the center of the base: this is an isosceles triangle with base $2(6)=12$ and height $8$. The slant height (equal legs) is $\\sqrt{6^2+8^2}=10$. The inscribed sphere's great circle in this cross-section is exactly the incircle of this triangle, since both are tangent to the base and the two slanted sides. The triangle's area is $\\frac{1}{2}(12)(8)=48$, and its semiperimeter is $\\frac{12+10+10}{2}=16$. Thus the inradius is $r=\\frac{48}{16}=3$, which is the sphere's radius.",
+      "id": "AMC 10|-|Geometry|mid#1797392637511#9116sn"
+    },
+    {
+      "problem": "Regular hexagon $ABCDEF$ has side length $6$. The six diagonals $\\overline{AC}, \\overline{BD}, \\overline{CE}, \\overline{DF}, \\overline{EA}, \\overline{FB}$ are drawn. These diagonals cross one another and enclose a smaller regular hexagon in the interior of $ABCDEF$. What is the area of this smaller hexagon?",
+      "choices": {
+        "A": "$16\\sqrt{3}$",
+        "B": "$12\\sqrt{3}$",
+        "C": "$18\\sqrt{3}$",
+        "D": "$20\\sqrt{3}$",
+        "E": "$24\\sqrt{3}$"
+      },
+      "answer": "C",
+      "solution": "Place the hexagon with center $O$ at the origin and circumradius $6$, so $A=(6,0)$, $B=(3,3\\sqrt3)$, $C=(-3,3\\sqrt3)$, etc. The diagonals $AC$ and $BD$ meet at a point whose distance from $O$ can be computed from their line equations, giving distance $\\dfrac{6}{\\sqrt3}=2\\sqrt3$ (compare with the outer circumradius $6$). Thus every vertex of the small hexagon is at distance $2\\sqrt3$ from $O$, so the small hexagon is similar to the original with ratio $\\dfrac{2\\sqrt3}{6}=\\dfrac{1}{\\sqrt3}$, giving an area ratio of $\\left(\\frac{1}{\\sqrt3}\\right)^2=\\frac13$. The area of the original hexagon is $\\frac{3\\sqrt3}{2}(6)^2 = 54\\sqrt3$, so the inner hexagon has area $\\frac13(54\\sqrt3) = 18\\sqrt3$.",
+      "id": "AMC 10|-|Geometry|mid#1797392805468#1rzrpp"
     }
   ],
   "AMC 10|-|Geometry|late": [
@@ -1963,6 +2692,32 @@
       "answer": "A",
       "solution": "By the Law of Cosines, $\\cos A = \\frac{b^2+c^2-a^2}{2bc} = \\frac{15^2+13^2-14^2}{2\\cdot 15\\cdot 13} = \\frac{198}{390} = \\frac{33}{65}$, where $a=BC=14$, $b=CA=15$, $c=AB=13$. Since $D$ is the foot of the perpendicular from $C$ to $AB$, right triangle $ACD$ gives $AD = AC\\cos A = 15\\cdot\\frac{33}{65}=\\frac{99}{13}$; similarly $AE = AB\\cos A = 13\\cdot\\frac{33}{65}=\\frac{33}{5}$. Since $\\frac{AD}{AC}=\\frac{AE}{AB}=\\cos A$ and $\\angle DAE = \\angle CAB$, triangles $ADE$ and $ACB$ are similar (SAS) with ratio $\\cos A$, so $DE = BC\\cdot\\cos A = 14\\cdot\\frac{33}{65} = \\frac{462}{65}$. This can be confirmed by placing $A=(0,0)$, $B=(13,0)$, solving for $C=(99/13,168/13)$, and computing the projections directly to get the same distance. Thus $DE = \\frac{462}{65}$.",
       "id": "AMC 10|-|Geometry|late#1788012566335#y3xztf"
+    },
+    {
+      "problem": "In triangle $ABC$, $\\angle BAC = 60^\\circ$, $AB = 10$, and $AC = 16$. The bisector of $\\angle BAC$ meets side $\\overline{BC}$ at $D$ and meets the circumcircle of $\\triangle ABC$ again at $E$ (with $E \\neq A$). What is $DE$?",
+      "choices": {
+        "A": "$\\frac{98\\sqrt{3}}{39}$",
+        "B": "$\\frac{49\\sqrt{3}}{39}$",
+        "C": "$\\frac{70\\sqrt{3}}{39}$",
+        "D": "$\\frac{196\\sqrt{3}}{39}$",
+        "E": "$\\frac{98\\sqrt{3}}{13}$"
+      },
+      "answer": "A",
+      "solution": "By the Law of Cosines, $BC^2 = 10^2+16^2-2\\cdot10\\cdot16\\cos60^\\circ = 356-160=196$, so $BC=14$. Since $AD$ bisects $\\angle A$, $BD/DC = AB/AC = 10/16=5/8$, giving $BD=\\frac{70}{13}$ and $DC=\\frac{112}{13}$. By Stewart's Theorem, $AD^2 = AB\\cdot AC - BD\\cdot DC = 160-\\frac{7840}{169}=\\frac{19200}{169}$, so $AD=\\frac{80\\sqrt3}{13}$. Since chords $BC$ and $AE$ intersect at $D$, the Power of a Point gives $AD\\cdot DE = BD\\cdot DC=\\frac{7840}{169}$, so $DE = \\frac{7840/169}{80\\sqrt3/13} = \\frac{98\\sqrt3}{39}$.",
+      "id": "AMC 10|-|Geometry|late#1797392840888#q1c66i"
+    },
+    {
+      "problem": "A right circular cone has base radius $6$ and height $8$. A sphere is inscribed in the cone, tangent to the base and to the lateral surface. A plane parallel to the base is tangent to the sphere at its topmost point, cutting off a smaller cone from the top of the original cone. What is the ratio of the volume of the smaller cone to the volume of the sphere?",
+      "choices": {
+        "A": "$\\frac{1}{32}$",
+        "B": "$\\frac{1}{16}$",
+        "C": "$\\frac{1}{64}$",
+        "D": "$\\frac{1}{48}$",
+        "E": "$\\frac{1}{24}$"
+      },
+      "answer": "E",
+      "solution": "The slant height is $\\sqrt{6^2+8^2}=10$, so the axial cross-section is an isosceles triangle with sides $10,10,12$, area $\\tfrac12(12)(8)=48$, and semiperimeter $16$; thus the inscribed circle (sphere) radius is $r=48/16=3$. The sphere's center sits at height $3$ above the base, so its topmost point, where the cutting plane is tangent, is at height $6$. This plane creates a smaller cone similar to the original with scale factor $k=\\frac{8-6}{8}=\\frac14$, so its volume is $k^3$ times the original cone's volume $\\frac13\\pi(6)^2(8)=96\\pi$, giving $\\left(\\tfrac14\\right)^3(96\\pi)=\\tfrac{3\\pi}{2}$. The sphere's volume is $\\tfrac43\\pi(3)^3=36\\pi$, so the ratio is $\\dfrac{3\\pi/2}{36\\pi}=\\dfrac{1}{24}$.",
+      "id": "AMC 10|-|Geometry|late#1797392882030#x8rer6"
     }
   ],
   "AMC 10|-|Number Theory|early": [
@@ -2056,6 +2811,32 @@
       "answer": "B",
       "solution": "To find $N$, take the least common multiple of $1$ through $10$ by using the highest power of each prime that appears: $2^3=8$ (from $8$), $3^2=9$ (from $9$), $5$ (from $5$ or $10$), and $7$ (from $7$). Thus $N = 8 \\cdot 9 \\cdot 5 \\cdot 7 = 2520$. Checking, $2520$ is divisible by each of $1,2,\\dots,10$, and no smaller number works since it must include factors $8, 9, 5, 7$. The digits of $2520$ are $2, 5, 2, 0$, and their sum is $2+5+2+0=9$.",
       "id": "AMC 10|-|Number Theory|early#1787966484958#bk2mh9"
+    },
+    {
+      "problem": "How many positive integers less than or equal to $100$ are relatively prime to $24$?",
+      "choices": {
+        "A": "16",
+        "B": "50",
+        "C": "40",
+        "D": "24",
+        "E": "33"
+      },
+      "answer": "E",
+      "solution": "A number is relatively prime to $24 = 2^3\\cdot 3$ exactly when it is divisible by neither $2$ nor $3$. Among the integers from $1$ to $100$, there are $50$ multiples of $2$, $33$ multiples of $3$, and $16$ multiples of $6$ (divisible by both). By inclusion-exclusion, the count divisible by $2$ or $3$ is $50+33-16=67$. Thus the number relatively prime to $24$ is $100-67=33$.",
+      "id": "AMC 10|-|Number Theory|early#1797393178162#ub1ef4"
+    },
+    {
+      "problem": "What is the remainder when the product of the first $10$ prime numbers is divided by $1000$?",
+      "choices": {
+        "A": "690",
+        "B": "30",
+        "C": "870",
+        "D": "230",
+        "E": "130"
+      },
+      "answer": "D",
+      "solution": "The first $10$ primes are $2,3,5,7,11,13,17,19,23,29$. Multiply them together while reducing modulo $1000$ at each step to keep numbers small: $2\\cdot3\\cdot5\\cdot7=210$. Then $210\\cdot 11=2310\\equiv 310$, $310\\cdot13=4030\\equiv 30$, $30\\cdot17=510$, $510\\cdot19=9690\\equiv690$, $690\\cdot23=15870\\equiv870$, and finally $870\\cdot29=25230\\equiv230 \\pmod{1000}$. So the remainder is $230$. (Indeed the full product is $6469693230$, whose last three digits are $230$.)",
+      "id": "AMC 10|-|Number Theory|early#1797393200694#b3bwbu"
     }
   ],
   "AMC 10|-|Number Theory|mid": [
@@ -2136,6 +2917,58 @@
       "answer": "E",
       "solution": "Set $n^2-21n+126=k^2$ for some nonnegative integer $k$. Multiplying by $4$ and completing the square gives $(2n-21)^2+63=4k^2$, so with $m=2n-21$ we get $(2k-m)(2k+m)=63$. Since $63=1\\cdot 63=3\\cdot 21=7\\cdot 9$, solving each factor pair for $k$ and $m$ (and their sign reversals) gives $m=\\pm1,\\pm9,\\pm31$. Using $n=(m+21)/2$, these yield $n=11,10,15,6,26,-5$. Discarding the non-positive value $n=-5$, the remaining positive integers are $6,10,11,15,26$, whose sum is $68$.",
       "id": "AMC 10|-|Number Theory|mid#1787954226682#75ggp4"
+    },
+    {
+      "problem": "For how many positive integers $n$ with $1 \\le n \\le 2023$ is $n^4+4$ a composite number?",
+      "choices": {
+        "A": "2022",
+        "B": "2023",
+        "C": "2021",
+        "D": "2020",
+        "E": "2024"
+      },
+      "answer": "A",
+      "solution": "Use the Sophie Germain identity: $n^4+4 = (n^2-2n+2)(n^2+2n+2) = \\big((n-1)^2+1\\big)\\big((n+1)^2+1\\big)$. For $n=1$, this gives $1\\cdot 5 = 5$, which is prime, so $n=1$ fails. For any $n \\ge 2$, we have $(n-1)^2+1 \\ge 2$ and $(n+1)^2+1 \\ge 10$, so $n^4+4$ is a product of two integers each at least $2$, making it composite. Thus every integer from $2$ to $2023$ works, giving $2023 - 1 = 2022$ values of $n$. The answer is $2022$.",
+      "id": "AMC 10|-|Number Theory|mid#1797393278935#uhun47"
+    },
+    {
+      "problem": "For how many positive integers $n$ with $1 \\le n \\le 1000$ is $n^2 \\equiv 1 \\pmod{24}$?",
+      "choices": {
+        "A": "341",
+        "B": "325",
+        "C": "350",
+        "D": "333",
+        "E": "316"
+      },
+      "answer": "D",
+      "solution": "Since $24 = 8 \\cdot 3$, we need $n^2 \\equiv 1 \\pmod 8$ and $n^2 \\equiv 1 \\pmod 3$. For any odd $n$, $n^2-1=(n-1)(n+1)$ is a product of two consecutive even numbers, so it is divisible by $8$; even $n$ gives $n^2 \\equiv 0$ or $4 \\pmod 8$, so $n$ must be odd. For mod $3$, $n^2 \\equiv 1 \\pmod 3$ exactly when $n$ is not divisible by $3$. Thus the condition is equivalent to $\\gcd(n,6)=1$. Counting such $n$ in $1$ to $1000$ by inclusion-exclusion: multiples of $2$ give $500$, multiples of $3$ give $333$, multiples of $6$ give $166$, so numbers divisible by $2$ or $3$ number $500+333-166=667$. Hence the count coprime to $6$ is $1000-667=333$.",
+      "id": "AMC 10|-|Number Theory|mid#1797393311454#1cuoy2"
+    },
+    {
+      "problem": "For how many positive integers $n$ with $1 \\le n \\le 1000$ does $\\varphi(n) = \\dfrac{n}{2}$, where $\\varphi$ denotes Euler's totient function?",
+      "choices": {
+        "A": "11",
+        "B": "9",
+        "C": "10",
+        "D": "8",
+        "E": "7"
+      },
+      "answer": "B",
+      "solution": "Write $n = 2^{a} m$ with $m$ odd and $a \\ge 1$ (since $n$ must be even for $n/2$ to be a potential value of $\\varphi(n)$). Since $\\varphi$ is multiplicative, $\\varphi(n) = \\varphi(2^a)\\varphi(m) = 2^{a-1}\\varphi(m)$. Setting this equal to $n/2 = 2^{a-1}m$ gives $\\varphi(m) = m$, which holds only when $m=1$ (any $m>1$ has a prime factor, making $\\varphi(m)<m$). Thus $n$ must be a power of $2$, namely $n = 2^k$ for $k \\ge 1$, and indeed $\\varphi(2^k)=2^{k-1}=2^k/2$ always works. The powers of $2$ from $2^1=2$ up to $2^9=512$ are at most $1000$ (since $2^{10}=1024>1000$), giving $9$ values of $n$.",
+      "id": "AMC 10|-|Number Theory|mid#1797393431110#ifwege"
+    },
+    {
+      "problem": "The expression $n^2+n+41$ is a famous example of a polynomial that produces many prime values. For how many positive integers $n$ with $1 \\le n \\le 41$ is $n^2+n+41$ composite?",
+      "choices": {
+        "A": "3",
+        "B": "2",
+        "C": "0",
+        "D": "4",
+        "E": "1"
+      },
+      "answer": "B",
+      "solution": "Write $n^2+n+41 = n(n+1)+41$. It is a classical fact that this expression is prime for every $n=0,1,\\dots,39$ (Euler's prime-generating polynomial, related to the class number of $\\mathbb{Q}(\\sqrt{-163})$). At $n=40$: $40\\cdot41+41=41\\cdot41=1681$, composite; at $n=41$: $41\\cdot42+41=41\\cdot43=1763$, composite. Thus exactly $2$ values of $n$ in $1\\le n\\le41$ give a composite result.",
+      "id": "AMC 10|-|Number Theory|mid#1797393558264#rl2rqu"
     }
   ],
   "AMC 10|-|Number Theory|late": [
@@ -2203,6 +3036,71 @@
       "answer": "B",
       "solution": "Multiply both sides by $xy \\cdot 2023$ and rearrange to get $(x-2023)(y-2023) = 2023^2$. Since $2023 = 7 \\cdot 17^2$, we have $2023^2 = 7^2 \\cdot 17^4$, which has $(2+1)(4+1) = 15$ positive divisors. Each positive divisor $d$ of $2023^2$ gives a solution $x = 2023+d$, $y = 2023 + \\frac{2023^2}{d}$, so there are $15$ ordered pairs $(x,y)$ of positive integers total. Exactly one of these has $x=y$ (when $d = 2023$, giving $x=y=4046$), so the remaining $14$ solutions pair up into $(x,y)$ and $(y,x)$ swaps. Thus there are $14/2 = 7$ pairs with $x < y$.",
       "id": "AMC 10|-|Number Theory|late#1788012702934#h16cdi"
+    },
+    {
+      "problem": "Determine the number of ordered pairs of positive integers $(a,b)$ satisfying $\\text{lcm}(a,b) - \\gcd(a,b) = 343$.",
+      "choices": {
+        "A": "16",
+        "B": "12",
+        "C": "10",
+        "D": "8",
+        "E": "14"
+      },
+      "answer": "B",
+      "solution": "Let $d=\\gcd(a,b)$ and write $a=dx, b=dy$ with $\\gcd(x,y)=1$; then $\\text{lcm}(a,b)=dxy$, so the equation becomes $d(xy-1)=343=7^3$. Thus $d$ must be a divisor of $343$: $d\\in\\{1,7,49,343\\}$, giving $xy = 343/d+1 \\in \\{344,50,8,2\\}$ respectively. For each value $M=xy$, since $\\gcd(x,y)=1$, every prime power in $M$'s factorization must go entirely to $x$ or to $y$, giving $2^{\\omega(M)}$ ordered pairs $(x,y)$, where $\\omega(M)$ is the number of distinct prime factors of $M$. Computing: $344=2^3\\cdot43$ gives $2^2=4$ pairs; $50=2\\cdot5^2$ gives $2^2=4$ pairs; $8=2^3$ gives $2^1=2$ pairs; $2=2^1$ gives $2^1=2$ pairs. Summing over all $d$: $4+4+2+2=12$ ordered pairs $(a,b)$.",
+      "id": "AMC 10|-|Number Theory|late#1797393602699#abrz7m"
+    },
+    {
+      "problem": "How many ordered pairs of positive integers $(a,b)$ with $1 \\le a, b \\le 2024$ satisfy $a^2 \\equiv b^2 \\pmod{2024}$?",
+      "choices": {
+        "A": "23184",
+        "B": "20240",
+        "C": "24288",
+        "D": "22680",
+        "E": "21120"
+      },
+      "answer": "D",
+      "solution": "Since $2024 = 2^3 \\cdot 11 \\cdot 23$ and the range $1$ to $2024$ gives exactly one representative of each residue class mod $2024$, we count pairs $(x,y)$ in $\\mathbb{Z}_{2024}^2$ with $x^2\\equiv y^2$, then use CRT to combine counts mod $8$, $11$, $23$. For an odd prime $p$, $x^2\\equiv y^2 \\pmod p$ forces $x\\equiv \\pm y$, giving $1$ solution for $y=0$ and $2$ for each of the $p-1$ nonzero $y$, so there are $2p-1$ pairs: $21$ for $p=11$ and $45$ for $p=23$. For modulus $8$, squaring $0,\\dots,7$ gives value $0$ from $\\{0,4\\}$, value $1$ from $\\{1,3,5,7\\}$, and value $4$ from $\\{2,6\\}$, so the number of pairs with equal squares is $2^2+4^2+2^2=24$. Multiplying these independent counts by CRT gives $24 \\cdot 21 \\cdot 45 = 22680$.",
+      "id": "AMC 10|-|Number Theory|late#1797393657145#beocsl"
+    },
+    {
+      "problem": "How many positive integers $n$ with $1 \\le n \\le 10000$ have the property that $\\lfloor \\sqrt{n} \\rfloor$ divides $n$?",
+      "choices": {
+        "A": "300",
+        "B": "298",
+        "C": "297",
+        "D": "299",
+        "E": "296"
+      },
+      "answer": "B",
+      "solution": "For a fixed integer $k \\ge 1$, the integers $n$ with $\\lfloor \\sqrt{n} \\rfloor = k$ are exactly $n = k^2 + j$ for $j = 0, 1, \\dots, 2k$ (since $k^2 \\le n < (k+1)^2$). Since $k \\mid k^2$, we need $k \\mid j$, and among $j = 0, 1, \\dots, 2k$ the multiples of $k$ are $j = 0, k, 2k$, giving exactly $3$ valid values of $n$ for each such $k$. For $k = 1, 2, \\dots, 99$, the largest resulting $n$ is $k^2+2k \\le 99^2+198 = 9999 \\le 10000$, so all these ranges fit completely, contributing $99 \\times 3 = 297$ values. For $k = 100$, the range would be $n = 10000, \\dots, 10200$, but only $n = 10000$ satisfies $n \\le 10000$, and indeed $100 \\mid 10000$, contributing $1$ more value. Thus the total count is $297 + 1 = 298$.",
+      "id": "AMC 10|-|Number Theory|late#1797393697413#qfkslr"
+    },
+    {
+      "problem": "A positive integer $n$ is called \\emph{rich} if $\\sigma(n)$, the sum of all positive divisors of $n$, is odd. How many rich numbers $n$ satisfy $1 \\le n \\le 3000$?",
+      "choices": {
+        "A": "93",
+        "B": "92",
+        "C": "91",
+        "D": "108",
+        "E": "54"
+      },
+      "answer": "B",
+      "solution": "Since $\\sigma$ is multiplicative, write $n = 2^a \\cdot \\prod p_i^{e_i}$ for odd primes $p_i$. For $p=2$, $\\sigma(2^a) = 2^{a+1}-1$ is always odd. For an odd prime $p$, $\\sigma(p^{e}) = 1+p+\\cdots+p^{e}$ is a sum of $e+1$ odd numbers, which is odd exactly when $e$ is even. So $\\sigma(n)$ is odd iff every odd prime divides $n$ to an even power, i.e. $n = 2^a \\cdot m^2$ with $m$ odd. If $a$ is even, $n$ is a perfect square; if $a$ is odd, $n$ is twice a perfect square — and these two families are disjoint since $\\sqrt2$ is irrational. Counting squares up to 3000: $\\lfloor\\sqrt{3000}\\rfloor = 54$ (since $54^2=2916$, $55^2=3025$). Counting numbers $2j^2 \\le 3000$: need $j^2 \\le 1500$, giving $\\lfloor\\sqrt{1500}\\rfloor = 38$ (since $38^2=1444$, $39^2=1521$). The total is $54+38 = 92$.",
+      "id": "AMC 10|-|Number Theory|late#1797394628353#prha50"
+    },
+    {
+      "problem": "For a positive integer $a$ with $\\gcd(a,2025)=1$, let $\\text{ord}_{2025}(a)$ denote the smallest positive integer $k$ such that $a^k \\equiv 1 \\pmod{2025}$. Let $M$ be the largest value that $\\text{ord}_{2025}(a)$ can achieve over all integers $a$ with $1 \\le a \\le 2024$. How many integers $a$ with $1 \\le a \\le 2024$ satisfy $\\text{ord}_{2025}(a) = M$?",
+      "choices": {
+        "A": "540",
+        "B": "216",
+        "C": "288",
+        "D": "144",
+        "E": "432"
+      },
+      "answer": "C",
+      "solution": "Since $2025 = 3^4 \\cdot 5^2$, by CRT $(\\mathbb{Z}/2025\\mathbb{Z})^* \\cong (\\mathbb{Z}/81\\mathbb{Z})^* \\times (\\mathbb{Z}/25\\mathbb{Z})^* \\cong \\mathbb{Z}_{54} \\times \\mathbb{Z}_{20}$, since $\\varphi(81)=54$ and $\\varphi(25)=20$. The order of an element $(x,y)$ is $\\text{lcm}(\\text{ord}(x),\\text{ord}(y))$, and since $54=2\\cdot3^3$, $20=2^2\\cdot5$, the maximum possible lcm is $M=\\text{lcm}(54,20)=2^2\\cdot3^3\\cdot5=540$. To achieve this, we need the $2^2$ part to come from $y$ (so $\\text{ord}(y)=20$ exactly), the $5$ part also forces $\\text{ord}(y)=20$, and the $3^3$ part must come from $x$, so $\\text{ord}(x) \\in \\{27,54\\}$ (the $2$-part of $x$'s order doesn't matter since $y$ already supplies $2^2$). The number of elements of order $20$ in $\\mathbb{Z}_{20}$ is $\\varphi(20)=8$, and the number of elements of order $27$ or $54$ in $\\mathbb{Z}_{54}$ is $\\varphi(27)+\\varphi(54)=18+18=36$. Thus the total count is $36 \\times 8 = 288$.",
+      "id": "AMC 10|-|Number Theory|late#1797394725803#b0ttiv"
     }
   ],
   "AMC 10|-|Combinatorics|early": [
@@ -2309,6 +3207,32 @@
       "answer": "D",
       "solution": "Since no two selected people can be a married couple, at most one person can be chosen from each couple, so exactly 4 of the 5 couples must each contribute one person. There are $\\binom{5}{4}=5$ ways to choose which couples contribute, and for each chosen couple there are $2$ ways to pick which spouse joins the committee, giving $2^4=16$ ways. Thus the total is $5\\times16=80$.",
       "id": "AMC 10|-|Combinatorics|early#1788012717331#wpt2j7"
+    },
+    {
+      "problem": "Eight students, including triplets Ava, Bella, and Cora, line up in a single row to go through the lunch line. In how many ways can the 8 students be arranged so that the three triplets are NOT all standing next to one another (that is, they do not occupy three consecutive positions in the line)?",
+      "choices": {
+        "A": "$20160$",
+        "B": "$30240$",
+        "C": "$36000$",
+        "D": "$40320$",
+        "E": "$4320$"
+      },
+      "answer": "C",
+      "solution": "The total number of ways to arrange all 8 students in a row is $8! = 40320$. Now count the arrangements where the triplets ARE all together: treat Ava, Bella, and Cora as a single block, giving $6$ units (the block plus the other $5$ students) that can be arranged in $6! = 720$ ways, and within the block the triplets can be ordered in $3! = 6$ ways, for $720 \\times 6 = 4320$ such arrangements. Subtracting these unwanted arrangements from the total gives $40320 - 4320 = 36000$. Thus the number of valid lunch-line arrangements is $36000$.",
+      "id": "AMC 10|-|Combinatorics|early#1797394740199#0d6iqw"
+    },
+    {
+      "problem": "A vending machine has $8$ buttons arranged in a single row, one for each of $8$ different snacks. One day the machine glitches and randomly lights up $3$ of the buttons, dispensing those snacks for free. However, the machine's internal wiring prevents two adjacent buttons from ever lighting up at the same time. How many different sets of $3$ buttons could light up?",
+      "choices": {
+        "A": "10",
+        "B": "20",
+        "C": "35",
+        "D": "56",
+        "E": "15"
+      },
+      "answer": "B",
+      "solution": "We must count the number of ways to choose $3$ positions from $1$ to $8$ so that no two are adjacent. Suppose the chosen positions are $a<b<c$ with $b\\ge a+2$ and $c\\ge b+2$. Let $a'=a,\\ b'=b-1,\\ c'=c-2$; then $a'<b'<c'$ are three distinct values from $\\{1,2,\\dots ,6\\}$, and this substitution is a bijection between valid selections and ordinary $3$-element subsets of a $6$-element set. Thus the count is $\\binom{6}{3}=20$. (Choice $56=\\binom{8}{3}$ ignores the adjacency restriction, so it's a common mistake.)",
+      "id": "AMC 10|-|Combinatorics|early#1797394759770#aw2fob"
     }
   ],
   "AMC 10|-|Combinatorics|mid": [
@@ -2415,6 +3339,32 @@
       "answer": "A",
       "solution": "First choose which 4 of the 10 chairs will be occupied so that no two chosen chairs are adjacent. Using the standard non-adjacent selection formula, the number of ways to choose $k$ non-adjacent chairs from $n$ in a row is $\\binom{n-k+1}{k}$. Here $n=10, k=4$, giving $\\binom{7}{4}=35$ valid sets of chairs. Since the 4 people are distinct, each chosen set of chairs can be filled in $4! = 24$ ways. Multiplying gives $35 \\times 24 = 840$ total arrangements.",
       "id": "AMC 10|-|Combinatorics|mid#1788012739142#akw0xe"
+    },
+    {
+      "problem": "Twelve raffle tickets, numbered $1$ through $12$, are arranged in order around the rim of a circular prize wheel, so that ticket $12$ is adjacent to ticket $1$. The organizer must select $4$ of these tickets as winners, but no two winning tickets may be numbered consecutively around the wheel (tickets $12$ and $1$ count as consecutive). In how many ways can the $4$ winning tickets be chosen?",
+      "choices": {
+        "A": "105",
+        "B": "126",
+        "C": "70",
+        "D": "168",
+        "E": "90"
+      },
+      "answer": "A",
+      "solution": "Split into cases based on whether ticket $1$ wins. If ticket $1$ is NOT a winner, we must choose $4$ non-adjacent tickets from the remaining $11$ tickets arranged in a line (positions $2$ through $12$); the number of ways to choose $k$ non-adjacent items from $m$ in a row is $\\binom{m-k+1}{k}$, giving $\\binom{8}{4}=70$. If ticket $1$ IS a winner, then tickets $2$ and $12$ are excluded, and we must choose $3$ more non-adjacent winners from the line of $9$ tickets (positions $3$ through $11$), giving $\\binom{7}{3}=35$. Adding the two cases gives $70+35=105$. Thus the answer is $105$.",
+      "id": "AMC 10|-|Combinatorics|mid#1797394798289#b4ihwm"
+    },
+    {
+      "problem": "In a board game, a token starts on square $0$ of a track with squares numbered $0$ through $12$. On each turn, a spinner lands on $1$, $2$, or $3$, and the token advances that many squares. Square $7$ is a \"Trap\": if a sequence of moves would ever place the token exactly on square $7$, that sequence is invalid and does not count. A player wins by moving the token to land exactly on square $12$. How many distinct sequences of spins (each spin equal to $1$, $2$, or $3$) move the token from square $0$ to square $12$ without the token ever landing exactly on square $7$?",
+      "choices": {
+        "A": "349",
+        "B": "361",
+        "C": "373",
+        "D": "337",
+        "E": "355"
+      },
+      "answer": "E",
+      "solution": "Let $a(n)$ be the number of valid spin-sequences (avoiding square $7$) that land the token exactly on square $n$, with $a(0)=1$ and $a(n)=0$ for $n<0$. For $n\\neq 7$, the last spin was $1$, $2$, or $3$, so $a(n)=a(n-1)+a(n-2)+a(n-3)$; since landing on $7$ is forbidden, we set $a(7)=0$. Computing step by step: $a(1)=1,\\ a(2)=2,\\ a(3)=4,\\ a(4)=7,\\ a(5)=13,\\ a(6)=24,\\ a(7)=0$. Continuing, $a(8)=0+24+13=37$, $a(9)=37+0+24=61$, $a(10)=61+37+0=98$, $a(11)=98+61+37=196$, and finally $a(12)=196+98+61=355$. Thus there are $355$ valid sequences.",
+      "id": "AMC 10|-|Combinatorics|mid#1797394856574#57ct81"
     }
   ],
   "AMC 10|-|Combinatorics|late": [
@@ -2521,6 +3471,32 @@
       "answer": "D",
       "solution": "Let $a_n(x)=\\sum x^{\\text{sum}(S)}$ over subsets $S$ of $\\{1,\\dots,n\\}$ with no two consecutive elements; splitting on whether $n\\in S$ gives $a_n(x)=a_{n-1}(x)+x^n a_{n-2}(x)$, with $a_0=a_{-1}=1$. Tracking coefficients only by their exponent mod $3$ (a vector $(c_0,c_1,c_2)$ counting subsets whose sum is $\\equiv 0,1,2 \\pmod 3$), each step just adds $v_{n-1}$ to a cyclic shift of $v_{n-2}$ by $n\\bmod 3$ positions. Carrying this recursion from $n=0$ to $n=15$ yields $v_{15}=(536,533,528)$, and as a check $536+533+528=1597=F_{17}$, the correct total number of independent subsets of a $15$-element path (matching the known Fibonacci count). Thus the number of subsets with sum divisible by $3$ is $536$.",
       "id": "AMC 10|-|Combinatorics|late#1788012804467#kbl60t"
+    },
+    {
+      "problem": "A high school is creating a schedule for a single school day consisting of six periods, numbered $1$ through $6$. Six different subjects -- Math, Science, English, History, Art, and Music -- must each be assigned to exactly one period, one subject per period, so that: (1) Math occurs in an earlier period than Science; (2) Art occurs in a later period than Music; (3) English and History are not taught in two consecutive periods. How many such schedules are possible?",
+      "choices": {
+        "A": "90",
+        "B": "100",
+        "C": "120",
+        "D": "150",
+        "E": "160"
+      },
+      "answer": "C",
+      "solution": "There are $6! = 720$ total ways to assign the six subjects to the six periods with no restrictions. First count schedules where English (E) and History (H) are NOT adjacent: treating E and H as a glued block gives $2 \\cdot 5! = 240$ schedules where they ARE adjacent, so $720 - 240 = 480$ schedules satisfy condition (3). Among these $480$ schedules, swapping the periods of Math and Science is a bijection that preserves the adjacency status of E and H but flips whether Math comes before Science, so exactly half, $240$, also satisfy Math before Science. Among those $240$, swapping Art and Music similarly preserves both previous conditions while flipping the Art/Music order, so exactly half, $120$, satisfy all three conditions. Thus the answer is $120$.",
+      "id": "AMC 10|-|Combinatorics|late#1797394923155#aorguw"
+    },
+    {
+      "problem": "Twelve students stand in a single lunch line, each wearing either a red shirt or a blue shirt. A supervisor observes that no three consecutive students in the line wear the same shirt color, and that the first and last students in the line wear different colors. How many such color arrangements of the twelve shirts are possible?",
+      "choices": {
+        "A": "236",
+        "B": "234",
+        "C": "230",
+        "D": "228",
+        "E": "232"
+      },
+      "answer": "B",
+      "solution": "Any valid coloring is an alternating sequence of color-runs of length 1 or 2 that sum to 12; the starting color can be chosen in 2 ways, and the first and last students differ in color exactly when the number of runs $k$ is even. The number of such run-compositions with $k$ parts is $\\binom{k}{12-k}$, so summing over even $k=6,8,10,12$ gives $\\binom{6}{6}+\\binom{8}{4}+\\binom{10}{2}+\\binom{12}{0}=1+70+45+1=117$. Doubling for the 2 choices of starting color gives $2\\times117=234$.",
+      "id": "AMC 10|-|Combinatorics|late#1797395069155#0edquf"
     }
   ],
   "AMC 10|-|Probability|early": [
@@ -2588,6 +3564,71 @@
       "answer": "B",
       "solution": "There are $6 \\times 6 = 36$ equally likely outcomes for the two rolls. The sums divisible by $3$ range from $3$ to $12$: namely $3, 6, 9, 12$. Counting outcomes: sum $=3$ gives $2$ pairs, sum $=6$ gives $5$ pairs, sum $=9$ gives $4$ pairs, and sum $=12$ gives $1$ pair, for a total of $2+5+4+1=12$ favorable outcomes. Thus the probability is $\\frac{12}{36} = \\frac{1}{3}$.",
       "id": "AMC 10|-|Probability|early#1788012834512#wgzh6q"
+    },
+    {
+      "problem": "The six letters of the word $BANANA$ are written on six identical cards, one letter per card. Two cards are selected at random without replacement. What is the probability that both cards show the same letter?",
+      "choices": {
+        "A": "$\\frac{1}{5}$",
+        "B": "$\\frac{4}{15}$",
+        "C": "$\\frac{2}{15}$",
+        "D": "$\\frac{1}{3}$",
+        "E": "$\\frac{7}{15}$"
+      },
+      "answer": "B",
+      "solution": "The word $BANANA$ has $6$ letters: $A$ appears $3$ times, $N$ appears $2$ times, and $B$ appears $1$ time. The total number of ways to choose $2$ cards from $6$ is $\\binom{6}{2}=15$. To get two cards with the same letter, we need both from the $A$'s or both from the $N$'s: $\\binom{3}{2}+\\binom{2}{2}=3+1=4$. Thus the probability is $\\frac{4}{15}$.",
+      "id": "AMC 10|-|Probability|early#1797395079321#b9n10g"
+    },
+    {
+      "problem": "The letters of the word $GEOMETRY$ are arranged in a random order to form a sequence of 8 letters. What is the probability that the two letters $E$ end up adjacent to each other?",
+      "choices": {
+        "A": "$\\frac{1}{8}$",
+        "B": "$\\frac{1}{4}$",
+        "C": "$\\frac{1}{2}$",
+        "D": "$\\frac{1}{7}$",
+        "E": "$\\frac{1}{3}$"
+      },
+      "answer": "B",
+      "solution": "The word $GEOMETRY$ has 8 letters with the letter $E$ repeated twice, so the total number of distinct arrangements is $\\frac{8!}{2!}=20160$. To count arrangements where the two $E$'s are adjacent, glue them into a single block, giving $7$ units to arrange, which can be done in $7!=5040$ ways. The probability is $\\frac{5040}{20160}=\\frac{1}{4}$.",
+      "id": "AMC 10|-|Probability|early#1797395090398#dfzs2o"
+    },
+    {
+      "problem": "A digital safe uses a 4-digit code, where each digit is from $0$ to $9$. Mia knows that the first digit of the code is even and the last digit is odd, but she has no other information about the code. She tries $3$ different codes at random, each one satisfying the known constraints and no code being tried twice, and gives up if none of them work. What is the probability that one of her $3$ guesses is the correct code?",
+      "choices": {
+        "A": "$\\frac{1}{834}$",
+        "B": "$\\frac{1}{625}$",
+        "C": "$\\frac{3}{2500}$",
+        "D": "$\\frac{3}{1000}$",
+        "E": "$\\frac{1}{2500}$"
+      },
+      "answer": "C",
+      "solution": "First count all codes consistent with Mia's information: the first digit can be any of the $5$ even digits $\\{0,2,4,6,8\\}$, the last digit can be any of the $5$ odd digits $\\{1,3,5,7,9\\}$, and the two middle digits can each be any of the $10$ digits. This gives $5 \\cdot 10 \\cdot 10 \\cdot 5 = 2500$ valid codes, one of which is correct. Since Mia selects $3$ distinct codes uniformly at random from these $2500$, the probability that the correct code is among her $3$ guesses equals $\\frac{\\binom{2499}{2}}{\\binom{2500}{3}} = \\frac{3}{2500}$. This matches choosing $3$ codes out of $2500$ at random and asking the chance a specific one is included. Thus the probability is $\\frac{3}{2500}$.",
+      "id": "AMC 10|-|Probability|early#1797395135717#jfv4zk"
+    },
+    {
+      "problem": "A class has $12$ students: $7$ girls and $5$ boys. Three different students are randomly selected, one at a time without replacement, to serve as class president, vice president, and secretary, respectively. What is the probability that the president and secretary are both girls while the vice president is a boy?",
+      "choices": {
+        "A": "$\\dfrac{1}{12}$",
+        "B": "$\\dfrac{7}{44}$",
+        "C": "$\\dfrac{5}{44}$",
+        "D": "$\\dfrac{35}{132}$",
+        "E": "$\\dfrac{7}{22}$"
+      },
+      "answer": "B",
+      "solution": "There are $12 \\times 11 \\times 10 = 1320$ ways to assign the three distinct offices to three different students. For the favorable outcomes: the president must be a girl ($7$ choices), the vice president must be a boy ($5$ choices), and the secretary must be one of the remaining girls ($6$ choices), giving $7 \\times 5 \\times 6 = 210$ favorable outcomes. The probability is $\\dfrac{210}{1320} = \\dfrac{7}{44}$. This matches choice $\\textbf{(B)}$.",
+      "id": "AMC 10|-|Probability|early#1797395149867#w41wa6"
+    },
+    {
+      "problem": "A $2\\times 2$ grid of tiles is colored by independently assigning each tile one of two colors, red or blue, with equal probability. What is the probability that the grid contains at least one row or at least one column in which both tiles are the same color?",
+      "choices": {
+        "A": "$\\frac{3}{4}$",
+        "B": "$\\frac{1}{2}$",
+        "C": "$\\frac{7}{8}$",
+        "D": "$\\frac{1}{8}$",
+        "E": "$\\frac{1}{4}$"
+      },
+      "answer": "C",
+      "solution": "There are $2^4=16$ equally likely colorings of the four tiles. We count colorings where NO row and NO column is monochromatic. For each row to have both colors, each row must be either $RB$ or $BR$. If the top row is $RB$, the columns force the bottom row to be $BR$ (otherwise a column would match); if the top row is $BR$, the bottom row must be $RB$. This gives exactly $2$ valid colorings (the two checkerboard patterns) out of $16$, so the probability of avoiding any monochromatic row or column is $\\frac{2}{16}=\\frac{1}{8}$. Thus the probability of having at least one monochromatic row or column is $1-\\frac{1}{8}=\\frac{7}{8}$.",
+      "id": "AMC 10|-|Probability|early#1797395174817#yazzn3"
     }
   ],
   "AMC 10|-|Probability|mid": [
@@ -2694,6 +3735,32 @@
       "answer": "A",
       "solution": "There are $6^4 = 1296$ total equally likely outcomes for the four rolls. A non-decreasing sequence of length 4 using values from $\\{1,2,3,4,5,6\\}$ corresponds to choosing a multiset of size 4 from 6 values, since once the multiset is chosen there is exactly one way to arrange it in non-decreasing order. The number of such multisets is $\\binom{6+4-1}{4} = \\binom{9}{4} = 126$. Thus the probability is $\\frac{126}{1296}$, which simplifies by dividing numerator and denominator by 18 to give $\\frac{7}{72}$.",
       "id": "AMC 10|-|Probability|mid#1788012908584#xt8lrz"
+    },
+    {
+      "problem": "The eight letters of the word $FRACTION$ (all distinct) are arranged in a random order to form a sequence of length $8$. What is the probability that the three vowels $A$, $I$, and $O$ occupy three consecutive positions in the sequence, in that exact left-to-right order (that is, the block $AIO$ appears somewhere in the arrangement)?",
+      "choices": {
+        "A": "$\\frac{1}{56}$",
+        "B": "$\\frac{1}{6}$",
+        "C": "$\\frac{3}{28}$",
+        "D": "$\\frac{1}{336}$",
+        "E": "$\\frac{1}{8}$"
+      },
+      "answer": "A",
+      "solution": "There are $8!=40320$ equally likely arrangements of the $8$ distinct letters. For the favorable outcomes, glue the letters $A$, $I$, $O$ together into a single block in the fixed order $AIO$; this block together with the $5$ remaining consonants $F,R,C,T,N$ gives $6$ objects to arrange. These $6$ objects can be arranged in $6!=720$ ways, and since the order within the block is fixed, each such arrangement gives exactly one favorable sequence. The probability is $\\frac{720}{40320}=\\frac{1}{56}$.",
+      "id": "AMC 10|-|Probability|mid#1797395198638#xxpla2"
+    },
+    {
+      "problem": "A food truck's menu lists 4 appetizers costing $\\$4$, $\\$5$, $\\$6$, and $\\$7$, 5 main dishes costing $\\$10$, $\\$11$, $\\$12$, $\\$13$, and $\\$14$, and 3 desserts costing $\\$3$, $\\$4$, and $\\$5$. A customer orders one appetizer, one main dish, and one dessert, each chosen independently and uniformly at random. What is the probability that the total cost of the meal is a multiple of $\\$5$?",
+      "choices": {
+        "A": "$\\frac{1}{5}$",
+        "B": "$\\frac{1}{3}$",
+        "C": "$\\frac{1}{4}$",
+        "D": "$\\frac{3}{20}$",
+        "E": "$\\frac{1}{6}$"
+      },
+      "answer": "A",
+      "solution": "Reduce every price modulo $5$: the appetizers give residues $4,0,1,2$; the main dishes give residues $0,1,2,3,4$ (each residue exactly once); and the desserts give residues $3,4,0$. For any fixed choice of appetizer and dessert, their residues sum to some fixed value $s$, and since the five main dishes realize every residue class mod $5$ exactly once, there is exactly one main dish whose residue makes the total sum $\\equiv 0 \\pmod 5$. Thus for each of the $4\\times 3 = 12$ appetizer-dessert pairs, exactly $1$ of the $5$ mains completes a multiple of $5$, giving $12$ favorable outcomes. Since there are $4\\times 5\\times 3 = 60$ total equally likely meals, the probability is $\\frac{12}{60} = \\frac{1}{5}$.",
+      "id": "AMC 10|-|Probability|mid#1797395226162#8i3zzj"
     }
   ],
   "AMC 10|-|Probability|late": [
@@ -2787,6 +3854,32 @@
       "answer": "C",
       "solution": "Sort $1,\\ldots,10$ by residue mod $3$: three numbers $\\equiv 0$ ($3,6,9$), four numbers $\\equiv 1$ ($1,4,7,10$), and three numbers $\\equiv 2$ ($2,5,8$). The generating function for subset sums mod $3$ is $f(x)=(1+1)^3(1+x)^4(1+x^2)^3$. By the roots-of-unity filter with $\\omega=e^{2\\pi i/3}$, the count $N_0$ of subsets whose sum is divisible by $3$ satisfies $N_0=\\frac{1}{3}[f(1)+f(\\omega)+f(\\omega^2)]$. Here $f(1)=2^{10}=1024$, and using $1+\\omega=-\\omega^2$, $1+\\omega^2=-\\omega$, we get $f(\\omega)=8(-\\omega^2)^4(-\\omega)^3=8\\omega^2(-1)=-8\\omega^2$, and similarly $f(\\omega^2)=-8\\omega$. Thus $N_0=\\frac{1}{3}[1024-8(\\omega+\\omega^2)]=\\frac{1}{3}[1024+8]=344$, so the probability is $344/1024=\\frac{43}{128}$.",
       "id": "AMC 10|-|Probability|late#1788012944660#g9d94m"
+    },
+    {
+      "problem": "In a board game, a token starts on space $0$ of a track with spaces numbered $0,1,2,3,4,5,6$. On each turn, a player rolls a fair six-sided die and moves the token forward by the number rolled. However, if this move would take the token past space $6$, the token does not move at all that turn (the turn is simply forfeited). The game ends the instant the token lands exactly on space $6$. What is the probability that the game ends on the token's 4th roll (that is, the token first lands exactly on space $6$ on the 4th roll, not earlier)?",
+      "choices": {
+        "A": "$\\frac{125}{1296}$",
+        "B": "$\\frac{5}{36}$",
+        "C": "$\\frac{1}{1296}$",
+        "D": "$\\frac{625}{1296}$",
+        "E": "$\\frac{25}{216}$"
+      },
+      "answer": "A",
+      "solution": "If the token is at position $p \\in \\{0,1,2,3,4,5\\}$ before a roll, it wins exactly when the die shows $6-p$, which is always a single valid face value, so the probability of winning on any given roll (given the game hasn't ended yet) is always exactly $\\frac{1}{6}$, regardless of position. Thus the number of rolls until the game ends is a geometric random variable with success probability $\\frac{1}{6}$. The probability the game ends exactly on the 4th roll is $\\left(\\frac{5}{6}\\right)^3\\cdot\\frac{1}{6} = \\frac{125}{1296}$.",
+      "id": "AMC 10|-|Probability|late#1797395554031#p3do87"
+    },
+    {
+      "problem": "A raffle drum contains tickets numbered $1$ through $100$. Three tickets are drawn at random without replacement to award three identical grand prizes. What is the probability that the sum of the three winning ticket numbers is divisible by $3$?",
+      "choices": {
+        "A": "\\frac{1}{3}",
+        "B": "\\frac{33}{100}",
+        "C": "\\frac{409}{1225}",
+        "D": "\\frac{817}{2450}",
+        "E": "\\frac{277}{833}"
+      },
+      "answer": "D",
+      "solution": "Among $1$ to $100$, there are $33$ numbers $\\equiv 0$, $34$ numbers $\\equiv 1$, and $33$ numbers $\\equiv 2 \\pmod 3$; the sum is divisible by $3$ exactly when all three chosen numbers share the same residue or all three residues differ. The favorable count is $\\binom{33}{3}+\\binom{34}{3}+\\binom{33}{3}+33\\cdot34\\cdot33 = 5456+5984+5456+37026 = 53922$, out of $\\binom{100}{3}=161700$ total triples. Simplifying, $\\frac{53922}{161700}=\\frac{817}{2450}$.",
+      "id": "AMC 10|-|Probability|late#1797398669530#v9f0wk"
     }
   ],
   "AMC 12|-|Algebra|early": [
@@ -2880,6 +3973,45 @@
       "answer": "E",
       "solution": "Let $n$ be the cost of a notebook and $p$ the cost of a pen. We have $3n+2p=7.40$ and $2n+3p=6.85$. Multiply the first equation by $3$ and the second by $2$: $9n+6p=22.20$ and $4n+6p=13.70$. Subtracting gives $5n=8.50$, so $n=1.70$. Substituting back, $3(1.70)+2p=7.40$ gives $2p=2.30$, so $p=1.15$. Thus $n+p=1.70+1.15=2.85$.",
       "id": "AMC 12|-|Algebra|early#1788012958272#teuden"
+    },
+    {
+      "problem": "A rectangular garden has a perimeter of $46$ meters and a diagonal of length $17$ meters. What is the area of the garden, in square meters?",
+      "choices": {
+        "A": "120",
+        "B": "100",
+        "C": "115",
+        "D": "110",
+        "E": "130"
+      },
+      "answer": "A",
+      "solution": "Let the side lengths be $x$ and $y$. The perimeter gives $2(x+y)=46$, so $x+y=23$. The diagonal gives $x^2+y^2=17^2=289$. Using $(x+y)^2 = x^2+y^2+2xy$, we get $23^2 = 289 + 2xy$, so $529 = 289 + 2xy$. Solving, $2xy = 240$, so the area $xy = 120$.",
+      "id": "AMC 12|-|Algebra|early#1797398679961#3s3g2a"
+    },
+    {
+      "problem": "The sum of the first $n$ terms of a certain sequence is given by $S_n = 3n^2 + 5n$ for every positive integer $n$. What is the value of the tenth term of the sequence?",
+      "choices": {
+        "A": "62",
+        "B": "59",
+        "C": "65",
+        "D": "57",
+        "E": "60"
+      },
+      "answer": "A",
+      "solution": "The $n$th term of the sequence is $a_n = S_n - S_{n-1}$ for $n \\geq 2$. Compute $S_n - S_{n-1} = \\left(3n^2+5n\\right) - \\left(3(n-1)^2+5(n-1)\\right) = 3(2n-1) + 5 = 6n+2$. Check consistency: $a_1 = S_1 = 3(1)^2+5(1) = 8$, and the formula gives $6(1)+2=8$, so it holds for all $n\\geq 1$. Thus $a_{10} = 6(10)+2 = 62$.",
+      "id": "AMC 12|-|Algebra|early#1797398745346#zyeezh"
+    },
+    {
+      "problem": "A chemist has two acid solutions: one is $30\\%$ acid and the other is $60\\%$ acid. She wants to mix them to create $10$ liters of a solution that is $42\\%$ acid. How many liters of the $60\\%$ solution should she use?",
+      "choices": {
+        "A": "5",
+        "B": "2",
+        "C": "4",
+        "D": "3",
+        "E": "6"
+      },
+      "answer": "C",
+      "solution": "Let $x$ be the number of liters of the $60\\%$ solution, so $10-x$ liters of the $30\\%$ solution are used. The total acid content gives the equation $0.6x + 0.3(10-x) = 0.42(10)$. Expanding: $0.6x + 3 - 0.3x = 4.2$, so $0.3x = 1.2$, giving $x = 4$. Checking: $4$ liters of $60\\%$ acid gives $2.4$ liters of acid, and $6$ liters of $30\\%$ acid gives $1.8$ liters, totaling $4.2$ liters of acid in $10$ liters, which is $42\\%$. Thus, the answer is $4$.",
+      "id": "AMC 12|-|Algebra|early#1797398777085#vg660q"
     }
   ],
   "AMC 12|-|Algebra|mid": [
@@ -2986,6 +4118,32 @@
       "answer": "E",
       "solution": "Since the equation is palindromic and $x=0$ is not a root, divide by $x^2$ to get $\\left(x^2+\\frac{1}{x^2}\\right)-8\\left(x+\\frac{1}{x}\\right)+k=0$. Letting $y=x+\\frac{1}{x}$, we have $x^2+\\frac{1}{x^2}=y^2-2$, so the equation becomes $y^2-8y+(k-2)=0$. For $x>0$, the substitution $y=x+\\frac{1}{x}$ satisfies $y\\ge 2$, and every $y\\ge 2$ corresponds to two positive real $x$ values (from $x^2-yx+1=0$, which has positive product and sum). Thus we need both roots of $y^2-8y+(k-2)=0$ to be real and at least $2$; since their sum is $8$, the smaller root is $y_1=4-\\sqrt{18-k}$, and requiring $y_1\\ge 2$ and $18-k\\ge0$ gives $14\\le k\\le 18$. This yields the integers $k=14,15,16,17,18$, so there are $5$ valid values.",
       "id": "AMC 12|-|Algebra|mid#1788012999722#0ip0up"
+    },
+    {
+      "problem": "Real numbers $x$, $y$, and $z$ satisfy the system \\[x+\\frac{1}{y}=3, \\qquad y+\\frac{1}{z}=2, \\qquad z+\\frac{1}{x}=\\frac{5}{3}.\\] This system has exactly two triples of real solutions $(x,y,z)$, giving two possible values of the product $xyz$. What is the sum of these two possible values?",
+      "choices": {
+        "A": "$3$",
+        "B": "$\\frac{11}{3}$",
+        "C": "$\\frac{10}{3}$",
+        "D": "$4$",
+        "E": "$\\frac{5}{3}$"
+      },
+      "answer": "C",
+      "solution": "Let $A=x+\\frac1y=3$, $B=y+\\frac1z=2$, $C=z+\\frac1x=\\frac53$. Expanding the product gives $ABC = xyz+\\frac{1}{xyz}+(x+y+z)+\\left(\\frac1x+\\frac1y+\\frac1z\\right)$, and the last two groups sum exactly to $A+B+C$. So if $t=xyz$, then $t+\\frac1t = ABC-(A+B+C) = 10-\\frac{20}{3}=\\frac{10}{3}$. This means $3t^2-10t+3=0$, whose two roots (by Vieta's formulas) sum to $\\frac{10}{3}$; direct substitution confirms both roots $t=3$ and $t=\\frac13$ correspond to genuine real solutions of the system. Thus the sum of the two possible values of $xyz$ is $\\frac{10}{3}$.",
+      "id": "AMC 12|-|Algebra|mid#1797399095514#0puzsj"
+    },
+    {
+      "problem": "Four positive real numbers $r_1 < r_2 < r_3 < r_4$ form an arithmetic progression. If $r_1+r_2+r_3+r_4=16$ and $r_1^2+r_2^2+r_3^2+r_4^2=84$, what is $r_1r_2r_3r_4$?",
+      "choices": {
+        "A": "120",
+        "B": "96",
+        "C": "105",
+        "D": "86",
+        "E": "48"
+      },
+      "answer": "C",
+      "solution": "Write the terms as $m-3d, m-d, m+d, m+3d$ for some $d>0$, so their sum is $4m=16$, giving $m=4$. The sum of squares is $(m-3d)^2+(m-d)^2+(m+d)^2+(m+3d)^2 = 4m^2+20d^2 = 84$. Substituting $m=4$ gives $64+20d^2=84$, so $d^2=1$ and $d=1$. The four terms are $1,3,5,7$, so $r_1r_2r_3r_4 = 1\\cdot3\\cdot5\\cdot7 = 105$.",
+      "id": "AMC 12|-|Algebra|mid#1797399138146#45juf9"
     }
   ],
   "AMC 12|-|Algebra|late": [
@@ -3092,6 +4250,32 @@
       "answer": "D",
       "solution": "Let $z = x+iy$. Expanding $z^3 = (x+iy)^3 = (x^3-3xy^2) + i(3x^2y-y^3)$, the given equations show $z^3 = 10+5i$. Taking magnitudes, $|z|^3 = |z^3| = |10+5i| = \\sqrt{10^2+5^2} = \\sqrt{125} = 5^{3/2}$. Thus $|z| = 5^{1/2}$, so $x^2+y^2 = |z|^2 = 5$.",
       "id": "AMC 12|-|Algebra|late#1788013077536#kbj4ju"
+    },
+    {
+      "problem": "Let $\\omega$ range over all eight complex numbers satisfying $\\omega^9 = 1$ and $\\omega \\neq 1$. What is $\\displaystyle\\sum \\frac{1}{1+\\omega}$, where the sum is taken over all eight such values of $\\omega$?",
+      "choices": {
+        "A": "$8$",
+        "B": "$4$",
+        "C": "$\\frac{7}{2}$",
+        "D": "$\\frac{9}{2}$",
+        "E": "$5$"
+      },
+      "answer": "B",
+      "solution": "Let $f(x) = x^9 - 1 = \\prod_{k=0}^{8} (x - \\omega_k)$, where $\\omega_0 = 1, \\omega_1, \\dots, \\omega_8$ are the 9th roots of unity. Taking the logarithmic derivative gives $\\frac{f'(x)}{f(x)} = \\sum_{k=0}^{8} \\frac{1}{x-\\omega_k}$. Evaluating at $x=-1$: $f(-1) = (-1)^9 - 1 = -2$ and $f'(-1) = 9(-1)^8 = 9$, so $\\sum_{k=0}^{8} \\frac{1}{-1-\\omega_k} = \\frac{9}{-2}$, meaning $\\sum_{k=0}^{8} \\frac{1}{1+\\omega_k} = \\frac{9}{2}$. Removing the $k=0$ term, where $\\omega_0=1$ contributes $\\frac{1}{2}$, leaves $\\sum_{\\omega \\neq 1} \\frac{1}{1+\\omega} = \\frac{9}{2} - \\frac{1}{2} = 4$. Thus the answer is $4$.",
+      "id": "AMC 12|-|Algebra|late#1797399423085#u27rip"
+    },
+    {
+      "problem": "Let $a,b,c,d$ be complex numbers satisfying \\[a+b+c+d=6,\\] \\[ab+ac+ad+bc+bd+cd=11,\\] \\[abc+abd+acd+bcd=6,\\] \\[abcd=1.\\] What is $a^4+b^4+c^4+d^4$?",
+      "choices": {
+        "A": "94",
+        "B": "98",
+        "C": "90",
+        "D": "86",
+        "E": "102"
+      },
+      "answer": "A",
+      "solution": "The given values are the elementary symmetric sums $e_1=6,e_2=11,e_3=6,e_4=1$ of $a,b,c,d$, so these are exactly the roots of $x^4-6x^3+11x^2-6x+1=0$. Using Newton's identities: $p_1=e_1=6$; $p_2=e_1p_1-2e_2=36-22=14$; $p_3=e_1p_2-e_2p_1+3e_3=84-66+18=36$; $p_4=e_1p_3-e_2p_2+e_3p_1-4e_4=216-154+36-4=94$. Thus $a^4+b^4+c^4+d^4=94$. (One can check this is consistent: the quartic is palindromic, reducing via $y=x+1/x$ to $(y-3)^2=0$, giving a double root pair from $x^2-3x+1=0$ whose fourth powers sum to $47$ each contributing twice, confirming $94$.)",
+      "id": "AMC 12|-|Algebra|late#1797399446445#tazrii"
     }
   ],
   "AMC 12|-|Geometry|early": [
@@ -3198,6 +4382,32 @@
       "answer": "E",
       "solution": "Place the square so that $A=(0,0)$, $B=(10,0)$, $C=(10,10)$, $D=(0,10)$; then $E=(10,4)$ and $F=(7,10)$. The area of triangle $AEF$ equals the area of the square minus the areas of the three right triangles $ABE$, $ECF$, and $FDA$. Triangle $ABE$ has legs $AB=10$ and $BE=4$, giving area $\\frac{1}{2}(10)(4)=20$. Triangle $ECF$ has legs $EC=10-4=6$ and $CF=3$, giving area $\\frac{1}{2}(6)(3)=9$. Triangle $FDA$ has legs $FD=10-3=7$ and $DA=10$, giving area $\\frac{1}{2}(7)(10)=35$. Thus the area of triangle $AEF$ is $100-20-9-35=36$.",
       "id": "AMC 12|-|Geometry|early#1788013094214#rblgtb"
+    },
+    {
+      "problem": "Point $P$ lies inside rectangle $ABCD$ such that $PA=3$, $PB=4$, and $PC=5$. What is $PD$?",
+      "choices": {
+        "A": "2\\sqrt{5}",
+        "B": "5",
+        "C": "3\\sqrt{2}",
+        "D": "4",
+        "E": "4\\sqrt{2}"
+      },
+      "answer": "C",
+      "solution": "By the British Flag Theorem, for any point $P$ inside rectangle $ABCD$, $PA^2+PC^2=PB^2+PD^2$. Substituting the known values gives $3^2+5^2=4^2+PD^2$, so $9+25=16+PD^2$. This simplifies to $PD^2=18$, so $PD=\\sqrt{18}=3\\sqrt{2}$.",
+      "id": "AMC 12|-|Geometry|early#1797399570582#c4adgb"
+    },
+    {
+      "problem": "Three circles with radii $2$, $3$, and $4$ are mutually externally tangent to one another. What is the area of the triangle formed by joining the centers of the three circles?",
+      "choices": {
+        "A": "$18$",
+        "B": "$6\\sqrt{5}$",
+        "C": "$6\\sqrt{6}$",
+        "D": "$12\\sqrt{3}$",
+        "E": "$6\\sqrt{7}$"
+      },
+      "answer": "C",
+      "solution": "Since the circles are mutually externally tangent, the distance between any two centers equals the sum of their radii. So the triangle formed by the centers has side lengths $2+3=5$, $2+4=6$, and $3+4=7$. Using Heron's formula with $s=\\frac{5+6+7}{2}=9$, the area is $\\sqrt{9(9-5)(9-6)(9-7)}=\\sqrt{9\\cdot4\\cdot3\\cdot2}=\\sqrt{216}$. Simplifying, $\\sqrt{216}=6\\sqrt{6}$. Thus the area of the triangle is $6\\sqrt{6}$.",
+      "id": "AMC 12|-|Geometry|early#1797399594452#e9wkl6"
     }
   ],
   "AMC 12|-|Geometry|mid": [
@@ -3304,6 +4514,32 @@
       "answer": "A",
       "solution": "Place $A=(0,0)$, $B=(12,0)$, $D=(0,12)$, $C=(12,12)$. Since $\\angle BAE=30^\\circ$, ray $AE$ has slope $\\tan 30^\\circ=\\tfrac{1}{\\sqrt3}$, and meeting $BC$ (where $x=12$) gives $E=(12,4\\sqrt3)$. Since $\\angle FAD=30^\\circ$, ray $AF$ makes a $60^\\circ$ angle with $AB$, and meeting $CD$ (where $y=12$) gives $F=(4\\sqrt3,12)$. Then $AE=AF=\\sqrt{144+48}=8\\sqrt3$, and the angle between them is $\\angle EAF=30^\\circ$. The area is $\\tfrac12\\cdot AE\\cdot AF\\cdot\\sin30^\\circ=\\tfrac12\\cdot192\\cdot\\tfrac12=48$.",
       "id": "AMC 12|-|Geometry|mid#1788013115060#kvvedy"
+    },
+    {
+      "problem": "A right circular cone has base radius $5$ and height $12$. A sphere is inscribed inside the cone so that it is tangent to the base of the cone and tangent to the lateral surface of the cone. What is the radius of the sphere?",
+      "choices": {
+        "A": "$\\frac{10}{3}$",
+        "B": "$3$",
+        "C": "$\\frac{13}{4}$",
+        "D": "$\\frac{60}{13}$",
+        "E": "$\\frac{5}{2}$"
+      },
+      "answer": "A",
+      "solution": "Slice the cone with a plane through its axis. This cross-section is an isosceles triangle with base $2(5)=10$ and two equal slant sides of length $\\sqrt{5^2+12^2}=13$, and the inscribed sphere intersects this plane exactly in the incircle of that triangle (the base and the two slant sides correspond to the base plane and lateral surface of the cone). The triangle's semiperimeter is $s=\\frac{10+13+13}{2}=18$ and its area is $\\frac{1}{2}(10)(12)=60$. The inradius, which equals the sphere's radius, is $r=\\frac{\\text{Area}}{s}=\\frac{60}{18}=\\frac{10}{3}$. Thus the sphere's radius is $\\frac{10}{3}$.",
+      "id": "AMC 12|-|Geometry|mid#1797399988295#27bui5"
+    },
+    {
+      "problem": "Chords $\\overline{AC}$ and $\\overline{BD}$ of circle $\\omega$ intersect at point $P$ inside the circle, where $A$, $B$, $C$, $D$ lie on $\\omega$ in that order. Suppose $AP = 4$, $PC = 9$, $BP = 6$, and $\\angle APB = 60^\\circ$. What is the area of quadrilateral $ABCD$?",
+      "choices": {
+        "A": "40\\sqrt{3}",
+        "B": "39\\sqrt{3}",
+        "C": "38\\sqrt{3}",
+        "D": "36\\sqrt{3}",
+        "E": "42\\sqrt{3}"
+      },
+      "answer": "B",
+      "solution": "By the intersecting chords (power of a point) theorem, $AP\\cdot PC = BP\\cdot PD$, so $4\\cdot 9 = 6\\cdot PD$, giving $PD = 6$. Since $\\angle APB = 60^\\circ$, the angles around $P$ are $\\angle BPC = 120^\\circ$, $\\angle CPD = 60^\\circ$, and $\\angle DPA = 120^\\circ$ (adjacent angles are supplementary). Split the quadrilateral into triangles $APB$, $BPC$, $CPD$, $DPA$ and use area $=\\tfrac12 ab\\sin\\theta$ for each: areas are $\\tfrac12(4)(6)\\sin60^\\circ = 6\\sqrt3$, $\\tfrac12(6)(9)\\sin120^\\circ = 13.5\\sqrt3$, $\\tfrac12(9)(6)\\sin60^\\circ = 13.5\\sqrt3$, and $\\tfrac12(6)(4)\\sin120^\\circ = 6\\sqrt3$. Summing these areas gives $6\\sqrt3+13.5\\sqrt3+13.5\\sqrt3+6\\sqrt3 = 39\\sqrt3$.",
+      "id": "AMC 12|-|Geometry|mid#1797400032055#vnroei"
     }
   ],
   "AMC 12|-|Geometry|late": [
@@ -3410,6 +4646,32 @@
       "answer": "E",
       "solution": "Since $20^2+21^2=29^2$, triangle $ABC$ has a right angle at $A$, and the altitude to the hypotenuse gives $AD=\\frac{20\\cdot21}{29}=\\frac{420}{29}$, $BD=\\frac{20^2}{29}=\\frac{400}{29}$, $CD=\\frac{21^2}{29}=\\frac{441}{29}$. Triangles $ABD$ and $ACD$ are right triangles with right angles at $D$, so their inradii are $r_1=\\frac{BD+AD-AB}{2}=\\frac{120}{29}$ and $r_2=\\frac{CD+AD-AC}{2}=\\frac{126}{29}$. Placing $D=(0,0)$, $A=(0,\\tfrac{420}{29})$, $B=(-\\tfrac{400}{29},0)$, $C=(\\tfrac{441}{29},0)$, the incenters (each a distance $r_i$ from both legs at the right angle) are $I_1=(-\\tfrac{120}{29},\\tfrac{120}{29})$ and $I_2=(\\tfrac{126}{29},\\tfrac{126}{29})$. Then $I_1I_2=\\sqrt{\\left(\\tfrac{246}{29}\\right)^2+\\left(\\tfrac{6}{29}\\right)^2}=\\frac{1}{29}\\sqrt{60552}=\\frac{174\\sqrt{2}}{29}=6\\sqrt{2}$.",
       "id": "AMC 12|-|Geometry|late#1788013141477#fql7n6"
+    },
+    {
+      "problem": "A tetrahedron $ABCD$ satisfies $AB=CD=13$, $AC=BD=14$, and $AD=BC=15$. Find the volume of the tetrahedron.",
+      "choices": {
+        "A": "$42\\sqrt{11}$",
+        "B": "$70\\sqrt{55}$",
+        "C": "$84\\sqrt{55}$",
+        "D": "$42\\sqrt{55}$",
+        "E": "$21\\sqrt{55}$"
+      },
+      "answer": "D",
+      "solution": "Since opposite edges are equal, $ABCD$ can be inscribed in a rectangular box with edge lengths $x,y,z$ satisfying $x^2+y^2=13^2$, $y^2+z^2=14^2$, $z^2+x^2=15^2$, giving $x^2=99$, $y^2=70$, $z^2=126$. The tetrahedron's volume equals $\\tfrac13$ of the box's volume: $V=\\tfrac{1}{3}\\sqrt{99\\cdot70\\cdot126}=\\tfrac13\\cdot126\\sqrt{55}=42\\sqrt{55}$.",
+      "id": "AMC 12|-|Geometry|late#1797400195947#a0pflv"
+    },
+    {
+      "problem": "Rectangle $ABCD$ has $AB = 12$ and $BC = 9$. Let $\\gamma$ be the arc of the circle centered at $C$ with radius $13$ that lies inside rectangle $ABCD$; this arc meets side $AB$ at one point and side $AD$ at another point, dividing the rectangle into two regions. Let $\\omega$ be the circle lying in the region that contains vertex $A$, tangent to sides $AB$ and $AD$, and tangent to arc $\\gamma$. Find the radius of $\\omega$.",
+      "choices": {
+        "A": "$8-2\\sqrt{2}$",
+        "B": "$20-6\\sqrt{11}$",
+        "C": "$34-10\\sqrt{11}$",
+        "D": "$17-5\\sqrt{11}$",
+        "E": "$10\\sqrt{11}-34$"
+      },
+      "answer": "C",
+      "solution": "Place $A=(0,0)$, $B=(12,0)$, $C=(12,9)$, $D=(0,9)$; since $\\omega$ is tangent to $AB$ and $AD$, its center is $(r,r)$ with radius $r$. Since $AC=15>13$, vertex $A$ lies outside the circle of radius $13$ centered at $C$, so $\\omega$ (nested near $A$) is externally tangent to that circle: $\\sqrt{(12-r)^2+(9-r)^2}=13+r$. Squaring gives $r^2-68r+56=0$, so $r=34\\pm10\\sqrt{11}$, and taking the root less than $9$ gives $r=34-10\\sqrt{11}$.",
+      "id": "AMC 12|-|Geometry|late#1797401139387#9cwcz0"
     }
   ],
   "AMC 12|-|Number Theory|early": [
@@ -3516,6 +4778,32 @@
       "answer": "C",
       "solution": "Since $n$ is divisible by $10=2\\cdot5$, $n$ must include the primes $2$ and $5$ each to at least the first power. If $n=p_1^{e_1}p_2^{e_2}\\cdots$, the number of divisors is $(e_1+1)(e_2+1)\\cdots=12$. To minimize $n$ we want few prime factors with small primes raised to larger powers. Using three primes with exponent pattern $(2,1,1)$ gives $(2+1)(1+1)(1+1)=12$ divisors; assigning the largest exponent to the smallest prime gives $n=2^2\\cdot3^1\\cdot5^1=60$, which is divisible by $10$. Checking other factorizations of $12$ (such as $(3,2)$ giving $2^3\\cdot5^2=200$, or $(5,1)$ giving $2^5\\cdot5=160$) all yield larger values, so $60$ is indeed the smallest such $n$.",
       "id": "AMC 12|-|Number Theory|early#1788013163868#d5qo7l"
+    },
+    {
+      "problem": "What is the number of integers $d>1$ for which dividing each of $50$, $80$, and $140$ by $d$ leaves the same positive remainder?",
+      "choices": {
+        "A": "4",
+        "B": "2",
+        "C": "6",
+        "D": "3",
+        "E": "5"
+      },
+      "answer": "A",
+      "solution": "If $d$ gives the same remainder for all three numbers, then $d$ must divide every pairwise difference: $80-50=30$, $140-80=60$, and $140-50=90$. Thus $d$ divides $\\gcd(30,60,90)=30$, so $d\\in\\{2,3,5,6,10,15,30\\}$ (excluding $1$). The remainder is positive only when $d$ does NOT divide $50$ evenly; checking each: $50\\bmod 2=0$, $50\\bmod 5=0$, $50\\bmod 10=0$ give remainder $0$ and are excluded, while $50\\bmod 3=2$, $50\\bmod 6=2$, $50\\bmod 15=5$, $50\\bmod 30=20$ are all positive. This leaves $d=3,6,15,30$, giving $4$ values.",
+      "id": "AMC 12|-|Number Theory|early#1797401163317#mb2i9c"
+    },
+    {
+      "problem": "For how many integers $n$ with $1 \\le n \\le 300$ is $n^2+n$ divisible by $6$?",
+      "choices": {
+        "A": "200",
+        "B": "300",
+        "C": "100",
+        "D": "250",
+        "E": "150"
+      },
+      "answer": "A",
+      "solution": "Factor $n^2+n = n(n+1)$. Since $n$ and $n+1$ are consecutive integers, one of them is always even, so $n(n+1)$ is always divisible by $2$. For divisibility by $6$, we additionally need divisibility by $3$, which happens unless $n \\equiv 1 \\pmod{3}$ (since then $n$ and $n+1$ are both $\\equiv 1,2 \\pmod 3$, neither a multiple of $3$). Among $n=1,\\dots,300$, exactly $100$ values satisfy $n\\equiv 1\\pmod3$, leaving $300-100=200$ values where $n(n+1)$ is divisible by $6$. Thus the answer is $200$.",
+      "id": "AMC 12|-|Number Theory|early#1797401193051#e35204"
     }
   ],
   "AMC 12|-|Number Theory|mid": [
@@ -3622,6 +4910,19 @@
       "answer": "B",
       "solution": "Since $n \\equiv -7 \\pmod{n+7}$, we have $n^2+2023 \\equiv (-7)^2+2023 = 2072 \\pmod{n+7}$. So $n+7$ must divide $2072 = 2^3\\cdot 7\\cdot 37$, which has $(3+1)(1+1)(1+1)=16$ positive divisors. Since $n\\ge 1$, we need $n+7\\ge 8$, so we exclude the divisors $1,2,4,7$ which are less than $8$. That leaves $16-4=12$ valid divisors for $n+7$, each giving a distinct positive integer $n$. Thus there are $\\boxed{12}$ such values of $n$.",
       "id": "AMC 12|-|Number Theory|mid#1788013234842#0tv1oz"
+    },
+    {
+      "problem": "Since $101$ is prime, the nonzero residues modulo $101$ form a cyclic group of order $100$ under multiplication. How many integers $a$ with $1 \\le a \\le 100$ satisfy $a^{20} \\equiv 1 \\pmod{101}$ but $a^{10} \\not\\equiv 1 \\pmod{101}$?",
+      "choices": {
+        "A": "10",
+        "B": "12",
+        "C": "20",
+        "D": "5",
+        "E": "8"
+      },
+      "answer": "A",
+      "solution": "Since $101$ is prime, the multiplicative group $(\\mathbb{Z}/101\\mathbb{Z})^*$ is cyclic of order $100$, generated by some primitive root $g$. In a cyclic group of order $n$, the equation $x^k \\equiv 1$ has exactly $\\gcd(k,n)$ solutions. Thus $a^{20}\\equiv 1$ has $\\gcd(20,100)=20$ solutions, and $a^{10}\\equiv 1$ has $\\gcd(10,100)=10$ solutions. Since $10 \\mid 20$, every solution of $a^{10}\\equiv 1$ is also a solution of $a^{20}\\equiv 1$, so the number of $a$ satisfying the first congruence but not the second is $20 - 10 = 10$.",
+      "id": "AMC 12|-|Number Theory|mid#1797403347685#6fnplp"
     }
   ],
   "AMC 12|-|Number Theory|late": [
@@ -3715,6 +5016,45 @@
       "solution": "Write $n = 2^a m$ with $m$ odd having $k$ distinct prime factors. By CRT, the number of square roots of $1$ mod $n$ is $2^k$ if $a=0,1$; $2^{k+1}$ if $a=2$; and $2^{k+2}$ if $a\\ge 3$ (each odd prime power factor contributes a factor of $2$, and powers of $2$ contribute $1,1,2,4$ solutions for $a=0,1,2,\\ge3$). We need this product to equal $4$, giving three cases: (i) $a=0$ or $1$ with $k=2$, (ii) $a=2$ with $k=1$, (iii) $a\\ge 3$ with $k=0$. Counting odd numbers $\\le 100$ with exactly two prime factors gives $20$ values of $n=m$ (case $a=0$), and those with $m\\le 50$ give $6$ more values $n=2m$ (case $a=1$), totaling $26$. For case (ii), odd prime powers $m\\le 25$ give $10$ values $n=4m$, and for case (iii), $n=8,16,32,64$ give $4$ values. Adding $26+10+4=40$, so the answer is $\\textbf{(D) } 40$.",
       "answer": "D",
       "id": "AMC 12|-|Number Theory|late#1788013300143#gh7ac3"
+    },
+    {
+      "problem": "What is the largest integer $k$ such that $2024!$ is divisible by $12^k$?",
+      "choices": {
+        "A": "1004",
+        "B": "1006",
+        "C": "1005",
+        "D": "1008",
+        "E": "1007"
+      },
+      "answer": "B",
+      "solution": "Since $12 = 2^2 \\cdot 3$, if $2024!$'s prime factorization has $2^{a}3^{b}\\cdots$, then the largest $k$ with $12^k \\mid 2024!$ is $k=\\min\\left(\\lfloor a/2\\rfloor, b\\right)$. By Legendre's formula, $a=\\sum_{i\\ge1}\\lfloor 2024/2^i\\rfloor = 1012+506+253+126+63+31+15+7+3+1=2017$. Similarly $b=\\sum_{i\\ge1}\\lfloor 2024/3^i\\rfloor = 674+224+74+24+8+2=1006$. Then $\\lfloor a/2\\rfloor = \\lfloor 2017/2\\rfloor = 1008$, so $k=\\min(1008,1006)=1006$.",
+      "id": "AMC 12|-|Number Theory|late#1797405433758#bh10qu"
+    },
+    {
+      "problem": "What is the multiplicative order of $2$ modulo $2025$? That is, find the smallest positive integer $m$ such that $2^m \\equiv 1 \\pmod{2025}$.",
+      "choices": {
+        "A": "108",
+        "B": "180",
+        "C": "270",
+        "D": "540",
+        "E": "1080"
+      },
+      "answer": "D",
+      "solution": "Factor $2025 = 3^4\\cdot5^2 = 81\\cdot25$, and find the order of $2$ modulo each prime power, then combine via CRT using the lcm. Modulo $81$: the order mod $3$ is $2$, mod $9$ is $6$ (since $2^2,2^3\\not\\equiv1$), mod $27$ is $18$ (since $2^6\\equiv10\\pmod{27}$), and mod $81$ is $54$ (since $2^{18}\\equiv28\\pmod{81}$), so $\\text{ord}_{81}(2)=54$. Modulo $25$: the order mod $5$ is $4$, and since $2^4=16\\not\\equiv1\\pmod{25}$, the order mod $25$ is $4\\cdot5=20$. By CRT, the order mod $2025$ is $\\text{lcm}(54,20)$; since $54=2\\cdot3^3$ and $20=2^2\\cdot5$, this lcm is $2^2\\cdot3^3\\cdot5=540$. Thus the smallest such $m$ is $\\boxed{540}$, choice (D).",
+      "id": "AMC 12|-|Number Theory|late#1797405837076#1ncxp4"
+    },
+    {
+      "problem": "Let $p = 2027$, which can be verified to be prime. For how many integers $a$ with $1 \\le a \\le 2024$ does there exist an integer $x$ such that $x^2 \\equiv a \\pmod{2027}$?",
+      "choices": {
+        "A": "1012",
+        "B": "1010",
+        "C": "1014",
+        "D": "1011",
+        "E": "1013"
+      },
+      "answer": "A",
+      "solution": "Since $p=2027\\equiv 3\\pmod 4$, $-1$ is a quadratic nonresidue, so $2026\\equiv -1$ is a nonresidue; since $p\\equiv 3\\pmod 8$, $2$ is a nonresidue, so $(-2/p)=(-1)(-1)=1$, making $2025\\equiv -2$ a residue. There are $(p-1)/2=1013$ quadratic residues among $1,\\dots,2026$, and exactly one of the excluded values $2025,2026$ (namely $2025$) is among them. Thus the number of residues in $1,\\dots,2024$ is $1013-1=1012$.",
+      "id": "AMC 12|-|Number Theory|late#1797407255400#r3myu2"
     }
   ],
   "AMC 12|-|Combinatorics|early": [
@@ -3821,6 +5161,32 @@
       "answer": "D",
       "solution": "Since no committee can contain both members of a couple, each couple contributes at most one member, so a 5-person committee must draw exactly one member from each of 5 of the 6 couples. First choose which 5 of the 6 couples are represented: $\\binom{6}{5}=6$ ways. Then, for each chosen couple, pick one of its 2 members: $2^5=32$ ways. Multiplying gives $6\\cdot 32 = 192$ possible committees.",
       "id": "AMC 12|-|Combinatorics|early#1788013309317#ebixkp"
+    },
+    {
+      "problem": "A school counselor is building a one-day schedule for a student who takes six different classes—Math, Science, English, History, Art, and Music—one class per period, for periods 1 through 6. The schedule must satisfy two requirements: the Math period must come before the Science period, and the Art and Music periods must not be scheduled in two consecutive periods. How many valid schedules are possible?",
+      "choices": {
+        "A": "216",
+        "B": "180",
+        "C": "300",
+        "D": "240",
+        "E": "200"
+      },
+      "answer": "D",
+      "solution": "There are $6! = 720$ total orderings of the six subjects. Exactly half have Math before Science, giving $360$ orderings. Among orderings where Art and Music are adjacent, treat them as a single block: this gives $5! \\cdot 2 = 240$ orderings, and since swapping Math and Science doesn't affect the Art-Music block, exactly half of these, $120$, also have Math before Science. Subtracting, the number of orderings with Math before Science and Art not adjacent to Music is $360 - 120 = 240$.",
+      "id": "AMC 12|-|Combinatorics|early#1797409688042#lsnq77"
+    },
+    {
+      "problem": "A sign maker arranges square tiles in a grid with $2$ rows and $3$ columns, for a total of $6$ tiles. Each tile is painted red, white, or blue, and any two tiles that share an edge must be painted different colors. How many such colorings of the grid are possible?",
+      "choices": {
+        "A": "60",
+        "B": "36",
+        "C": "72",
+        "D": "54",
+        "E": "48"
+      },
+      "answer": "D",
+      "solution": "Consider the grid column by column, where each column has a top and bottom tile that must differ in color: there are $3\\cdot 2 = 6$ ways to color the first column. For each subsequent column, if the previous column is colored $(a,b)$ with $a\\neq b$, the new column $(c,d)$ must satisfy $c\\neq a$, $d\\neq b$, and $c\\neq d$. Checking cases (e.g. if $a=$ red, $b=$ white, the valid $(c,d)$ pairs are (white, red), (white, blue), (blue, red)) shows there are always exactly $3$ valid choices for the next column, regardless of the previous coloring. Thus the total number of colorings is $6 \\times 3 \\times 3 = 54$.",
+      "id": "AMC 12|-|Combinatorics|early#1797409738163#5yluac"
     }
   ],
   "AMC 12|-|Combinatorics|mid": [
@@ -3927,6 +5293,32 @@
       "answer": "D",
       "solution": "Since no three consecutive flips can match, every valid string breaks into consecutive blocks of the same letter, each of length $1$ or $2$, and consecutive blocks must use different letters (H then T then H, etc.). So a valid sequence is determined by choosing the starting letter ($2$ ways) and a composition of $10$ into parts of size $1$ and $2$ (which forces the alternating letters). Let $C(n)$ be the number of such compositions of $n$; then $C(n)=C(n-1)+C(n-2)$ with $C(1)=1, C(2)=2$, giving the Fibonacci-like sequence $1,2,3,5,8,13,21,34,55,89$ for $n=1,\\dots,10$, so $C(10)=89$. Thus the total number of valid strings is $2\\cdot 89 = 178$.",
       "id": "AMC 12|-|Combinatorics|mid#1788013343603#7dluh1"
+    },
+    {
+      "problem": "A digital lock requires a 4-digit code $d_1d_2d_3d_4$, where each digit $d_i$ is chosen from $1$ to $9$ (the digit $0$ is never used on this lock). The code is called \\emph{balanced} if $d_1+d_2=d_3+d_4$. How many balanced codes are possible?",
+      "choices": {
+        "A": "512",
+        "B": "483",
+        "C": "441",
+        "D": "489",
+        "E": "468"
+      },
+      "answer": "D",
+      "solution": "For each possible sum $s$ from $2$ to $18$, let $f(s)$ be the number of ordered pairs $(a,b)$ with $a,b\\in\\{1,\\dots,9\\}$ and $a+b=s$; a balanced code corresponds to choosing $(d_1,d_2)$ and $(d_3,d_4)$ with the same sum $s$, so the total count is $\\sum_{s=2}^{18} f(s)^2$. Here $f(s)=s-1$ for $2\\le s\\le 10$ and $f(s)=19-s$ for $10\\le s\\le 18$, i.e. $f(s)=9-|s-10|$, which is symmetric: for $k=1,\\dots,8$ the value $k$ occurs twice (once below $10$, once above) and $k=9$ occurs once at $s=10$. Thus $\\sum f(s)^2 = 2\\sum_{k=1}^{8}k^2 + 9^2$. Since $\\sum_{k=1}^{8}k^2 = \\frac{8\\cdot9\\cdot17}{6}=204$, the total is $2(204)+81 = 408+81 = 489$. So there are $489$ balanced codes.",
+      "id": "AMC 12|-|Combinatorics|mid#1797409764029#7log44"
+    },
+    {
+      "problem": "A $5$-card hand is dealt from a standard $52$-card deck (which has $4$ suits of $13$ ranks each). How many $5$-card hands contain cards from exactly three of the four suits (that is, exactly one suit is completely missing from the hand)?",
+      "choices": {
+        "A": "$2{,}598{,}960$",
+        "B": "$685{,}464$",
+        "C": "$379{,}236$",
+        "D": "$1{,}529{,}112$",
+        "E": "$1{,}913{,}496$"
+      },
+      "answer": "D",
+      "solution": "First choose which $3$ suits appear: $\\binom{4}{3}=4$ ways, leaving $39$ cards to draw from. By inclusion-exclusion, the number of $5$-card hands from these $39$ cards that use all three chosen suits is $\\binom{39}{5}-3\\binom{26}{5}+3\\binom{13}{5}$, since we must subtract hands missing at least one of the three suits and add back hands missing two. Computing, $\\binom{39}{5}=575{,}757$, $\\binom{26}{5}=65{,}780$, and $\\binom{13}{5}=1287$, so the count for one triple of suits is $575{,}757-3(65{,}780)+3(1287)=382{,}278$. Multiplying by the $4$ choices of suit-triple gives $4\\times 382{,}278 = 1{,}529{,}112$. As a check, this value plus the counts for exactly $1$, $2$, and $4$ suits ($5148$, $379{,}236$, $685{,}464$) sums to $\\binom{52}{5}=2{,}598{,}960$, confirming the answer.",
+      "id": "AMC 12|-|Combinatorics|mid#1797409821358#p75ta0"
     }
   ],
   "AMC 12|-|Combinatorics|late": [
@@ -4033,6 +5425,32 @@
       "answer": "C",
       "solution": "First count $|S|$: if $a_1<a_2<a_3<a_4$ have no two consecutive, setting $b_i = a_i-(i-1)$ gives a strictly increasing sequence in $\\{1,\\ldots,7\\}$, so $|S| = \\binom{7}{4} = 35$. Next consider the map $g(x) = 11-x$ on $\\{1,\\ldots,10\\}$: since $g$ is an involution reversing order, it sends any set with no two consecutive elements to another such set, so $g$ permutes the subsets in $S$. For any $A=\\{a_1,a_2,a_3,a_4\\}\\in S$, $g(A) = \\{11-a_1,\\ldots,11-a_4\\}\\in S$ and $f(A)+f(g(A)) = \\sum (a_i) + \\sum(11-a_i) = 4\\cdot 11 = 44$. Pairing each subset with its image under $g$ (allowing possible fixed points where $f(A)=22$, consistent with the sum being $44$), the total sum over all $35$ subsets is $35 \\cdot \\frac{44}{2} = 35 \\cdot 22 = 770$.",
       "id": "AMC 12|-|Combinatorics|late#1788013372033#2j2s6i"
+    },
+    {
+      "problem": "A vending machine sells five different snacks, priced $\\$1, \\$2, \\$3, \\$4,$ and $\\$5$ respectively, each available in unlimited supply. A customer wants to spend exactly $\\$10$ by pressing a sequence of buttons, one press per snack purchased, in the order the snacks are dispensed, so that the prices of the snacks pressed sum to exactly $10$. Due to a mechanical safeguard, the machine will not allow the same snack button to be pressed twice in a row. How many distinct sequences of button presses are possible?",
+      "choices": {
+        "A": "91",
+        "B": "93",
+        "C": "95",
+        "D": "97",
+        "E": "99"
+      },
+      "answer": "C",
+      "solution": "Let $a_n$ denote the number of valid press-sequences (no two consecutive equal prices) whose prices sum to $n$, using prices from $\\{1,2,3,4,5\\}$. For each price $k$, let $s_n(k)$ count sequences summing to $n$ that end in price $k$; then $s_n(k)=1$ if $n=k$, and for $n>k$, $s_n(k) = a_{n-k} - s_{n-k}(k)$ (append $k$ to any valid sequence summing to $n-k$ that doesn't already end in $k$). Summing $s_n(k)$ over $k=1,\\dots,5$ gives $a_n = \\sum_k s_n(k)$. Computing step by step: $a_1=1, a_2=1, a_3=3, a_4=4, a_5=7, a_6=13, a_7=20, a_8=33, a_9=57, a_{10}=95$. Thus there are $95$ valid sequences, so the answer is $\\textbf{(C)}$.",
+      "id": "AMC 12|-|Combinatorics|late#1797409882588#gey9av"
+    },
+    {
+      "problem": "Seven people, $P_1,P_2,\\ldots,P_7$, sit in seats arranged in a circle. The seats are labeled, in cyclic order, with the seven days of the week: Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday (so the seat labeled Saturday is adjacent to the seat labeled Sunday). Each person independently and uniformly at random announces a day of the week as their birthday, so there are $7^7$ equally likely outcomes. Call a person \\emph{fortunate} if the day of the week they announce matches the label of their own seat. How many of the $7^7$ outcomes have the property that exactly $3$ people are fortunate and no two fortunate people sit in adjacent seats?",
+      "choices": {
+        "A": "6615",
+        "B": "9072",
+        "C": "5040",
+        "D": "7056",
+        "E": "10080"
+      },
+      "answer": "B",
+      "solution": "The number of ways to choose $3$ pairwise non-adjacent seats out of $7$ arranged in a circle is $\\frac{n}{k}\\binom{n-k-1}{k-1}=\\frac{7}{3}\\binom{3}{2}=7$. For each such choice, the $3$ chosen people must announce their own seat's day (1 way each), while each of the remaining $4$ people must announce a day different from their own seat's day, giving $6$ choices each. The total count is $7\\cdot 6^4 = 7\\cdot1296 = 9072$.",
+      "id": "AMC 12|-|Combinatorics|late#1797411907969#m6xqlz"
     }
   ],
   "AMC 12|-|Probability|early": [
@@ -4139,6 +5557,32 @@
       "answer": "D",
       "solution": "There are $6^4 = 1296$ total equally likely sequences of four rolls. A non-decreasing sequence of length $4$ using values from $\\{1,2,\\dots,6\\}$ corresponds exactly to a multiset of size $4$ chosen from $6$ types (once you know which values appear and how many times, the non-decreasing order is forced). The number of such multisets is $\\binom{6+4-1}{4} = \\binom{9}{4} = 126$. Thus the probability is $\\frac{126}{1296}$. Simplifying by dividing numerator and denominator by $18$ gives $\\frac{7}{72}$.",
       "id": "AMC 12|-|Probability|early#1788013387647#erx6s9"
+    },
+    {
+      "problem": "In a class election, five students—Ana, Ben, Carla, Dan, and Elena—are the only candidates for three different offices: President, Vice President, and Secretary. The three offices are filled by randomly assigning them, one at a time and without replacement, among the five candidates, so that two candidates end up with no office. What is the probability that both Ana and Ben are assigned to some office?",
+      "choices": {
+        "A": "$\\dfrac{3}{10}$",
+        "B": "$\\dfrac{1}{5}$",
+        "C": "$\\dfrac{1}{10}$",
+        "D": "$\\dfrac{1}{2}$",
+        "E": "$\\dfrac{2}{5}$"
+      },
+      "answer": "A",
+      "solution": "There are $5 \\times 4 \\times 3 = 60$ ways to assign the three distinct offices to three of the five students. For both Ana and Ben to receive offices, the third office-holder can be any of the remaining 3 students, giving 3 choices, and the 3 students (Ana, Ben, and the third) can be arranged among the 3 offices in $3! = 6$ ways. This gives $3 \\times 6 = 18$ favorable outcomes. The probability is $\\dfrac{18}{60} = \\dfrac{3}{10}$.",
+      "id": "AMC 12|-|Probability|early#1797411927560#9bi06t"
+    },
+    {
+      "problem": "A digital lock uses a 4-digit code, where each digit is chosen independently and uniformly at random from $0$ to $9$ (repetition allowed). What is the probability that no two consecutive digits in the code are equal?",
+      "choices": {
+        "A": "$\\frac{729}{1000}$",
+        "B": "$\\frac{6561}{10000}$",
+        "C": "$\\frac{1}{2}$",
+        "D": "$\\frac{81}{100}$",
+        "E": "$\\frac{9}{10}$"
+      },
+      "answer": "A",
+      "solution": "There are $10^4 = 10000$ equally likely codes in total. The first digit can be any of $10$ values. Each subsequent digit must differ from the digit immediately before it, giving $9$ choices for each of the remaining three positions. So the number of favorable codes is $10 \\cdot 9 \\cdot 9 \\cdot 9 = 7290$. The probability is $\\frac{7290}{10000} = \\frac{729}{1000}$.",
+      "id": "AMC 12|-|Probability|early#1797412065343#9bo0ba"
     }
   ],
   "AMC 12|-|Probability|mid": [
@@ -4232,6 +5676,45 @@
       "answer": "C",
       "solution": "Among $1,\\ldots,10$, the residues mod $3$ are: three numbers $\\equiv 0$ ($3,6,9$), four numbers $\\equiv 1$ ($1,4,7,10$), and three numbers $\\equiv 2$ ($2,5,8$). Using the generating function $F(x)=\\prod(1+x^{a_i})$ and the roots-of-unity filter with $\\omega=e^{2\\pi i/3}$, the number of subsets with sum $\\equiv 0 \\pmod 3$ is $N_0=\\frac{1}{3}[F(1)+F(\\omega)+F(\\omega^2)]$. Here $F(1)=2^{10}=1024$, and since $1+\\omega=-\\omega^2$, $1+\\omega^2=-\\omega$, one computes $F(\\omega)=2^3(1+\\omega)^4(1+\\omega^2)^3=-8\\omega^2$ and similarly $F(\\omega^2)=-8\\omega$. Thus $N_0=\\frac{1}{3}[1024-8(\\omega+\\omega^2)]=\\frac{1}{3}[1024+8]=344$. The probability is $\\frac{344}{1024}=\\frac{43}{128}$.",
       "id": "AMC 12|-|Probability|mid#1788013469518#d4j95a"
+    },
+    {
+      "problem": "A digital lock generates a 4-digit access code by independently and uniformly choosing each digit at random from $0$ to $9$ (digits may repeat). A code is called \\emph{secure} if, read from left to right, its digits form a non-decreasing sequence or a non-increasing sequence. What is the probability that a randomly generated code is secure?",
+      "choices": {
+        "A": "$\\dfrac{143}{2000}$",
+        "B": "$\\dfrac{143}{1000}$",
+        "C": "$\\dfrac{7}{50}$",
+        "D": "$\\dfrac{71}{500}$",
+        "E": "$\\dfrac{141}{1000}$"
+      },
+      "answer": "D",
+      "solution": "The number of non-decreasing 4-digit sequences from $10$ possible digits equals the number of multisets of size 4 from 10 types, $\\binom{13}{4}=715$; by symmetry there are also $715$ non-increasing sequences. The two sets overlap exactly in the $10$ constant sequences, so the number of secure codes is $715+715-10=1420$ out of $10^4=10000$ total codes. This gives probability $\\dfrac{1420}{10000}=\\dfrac{71}{500}$.",
+      "id": "AMC 12|-|Probability|mid#1797412610414#xijglf"
+    },
+    {
+      "problem": "A baseball coach writes out a batting order by arranging all $9$ players on the roster in a line, with each of the $9!$ possible orders equally likely. Of the $9$ players, exactly $3$ are pitchers, and the coach wants to know the probability that no two pitchers end up batting in consecutive positions in the lineup. What is this probability?",
+      "choices": {
+        "A": "$\\frac{2}{5}$",
+        "B": "$\\frac{5}{14}$",
+        "C": "$\\frac{1}{3}$",
+        "D": "$\\frac{5}{12}$",
+        "E": "$\\frac{7}{12}$"
+      },
+      "answer": "D",
+      "solution": "First arrange the $6$ non-pitchers in a line; this can be done in $6!$ ways, and it creates $7$ gaps (including the two ends) where the pitchers could go. To ensure no two pitchers are adjacent, place the $3$ pitchers into $3$ of these $7$ gaps, one per gap, which can be done in $7 \\cdot 6 \\cdot 5 = 210$ ways. Thus the number of favorable lineups is $6! \\cdot 210 = 720 \\cdot 210 = 151200$. The total number of lineups is $9! = 362880$, so the probability is $\\frac{151200}{362880} = \\frac{5}{12}$.",
+      "id": "AMC 12|-|Probability|mid#1797412636637#os7w8r"
+    },
+    {
+      "problem": "At a school cafeteria, $10$ students line up to enter the lunch line, with all $10!$ orderings equally likely. Among the $10$ students, $3$ are members of the Student Council. The cafeteria allows only the first $4$ students in line to receive an \"early lunch\" pass. What is the probability that at least $2$ of the $3$ Student Council members receive an early lunch pass?",
+      "choices": {
+        "A": "$\\frac{1}{3}$",
+        "B": "$\\frac{7}{24}$",
+        "C": "$\\frac{7}{15}$",
+        "D": "$\\frac{3}{10}$",
+        "E": "$\\frac{2}{5}$"
+      },
+      "answer": "A",
+      "solution": "Since every ordering of the $10$ students is equally likely, the set of positions occupied by the $3$ Student Council members is equally likely to be any of the $\\binom{10}{3}=120$ subsets of $\\{1,2,\\dots,10\\}$. We need the probability that at least $2$ of these $3$ positions lie among the first four spots $\\{1,2,3,4\\}$. Counting subsets with exactly $2$ positions in the front four: $\\binom{4}{2}\\binom{6}{1}=6\\cdot6=36$. Counting subsets with exactly $3$ positions in the front four: $\\binom{4}{3}\\binom{6}{0}=4$. The total favorable count is $36+4=40$, so the probability is $\\frac{40}{120}=\\frac{1}{3}$.",
+      "id": "AMC 12|-|Probability|mid#1797412684090#9qyay6"
     }
   ],
   "AMC 12|-|Probability|late": [
@@ -4338,6 +5821,32 @@
       "answer": "A",
       "solution": "Track the state of the flip sequence as the longest suffix matching a prefix of $HHT$ or $THH$: possible states are $H$, $T$, $HH$, $TH$ (plus absorption when a full pattern appears). From state $HH$: flipping $T$ gives $HHT$ (an $A$-win), flipping $H$ stays at $HH$; since these are the only options, state $HH$ leads to an $A$-win with probability $1$. From state $TH$: flipping $H$ gives $THH$ (a $B$-win), flipping $T$ moves to state $T$; from state $T$, flipping $H$ moves to $TH$ and flipping $T$ stays at $T$, which forces $p_T = p_{TH} = \\tfrac12 p_T$, giving $p_T = p_{TH} = 0$. From state $H$: flipping $H$ moves to $HH$ (win prob $1$) and flipping $T$ moves to $T$ (win prob $0$), so $p_H = \\tfrac12(1)+\\tfrac12(0)=\\tfrac12$. The first flip sends us to state $H$ or $T$ with equal probability, so the overall probability is $\\tfrac12 p_H + \\tfrac12 p_T = \\tfrac12\\cdot\\tfrac12 + \\tfrac12\\cdot 0 = \\tfrac14$.",
       "id": "AMC 12|-|Probability|late#1788013547028#e2awjf"
+    },
+    {
+      "problem": "A vending machine has $5$ buttons, one for each of $5$ different snacks: $A$, $B$, $C$, $D$, and $E$. The machine is malfunctioning: no matter which button is pressed, it dispenses a snack chosen independently and uniformly at random from the $5$ snacks. Five friends, each wanting a different one of the $5$ snacks, each press the button for their own desired snack exactly once. What is the probability that the five dispensed snacks are all different from one another (so each friend receives some snack) and, additionally, no friend receives the snack they originally wanted?",
+      "choices": {
+        "A": "$\\dfrac{1}{5}$",
+        "B": "$\\dfrac{44}{120}$",
+        "C": "$\\dfrac{44}{3125}$",
+        "D": "$\\dfrac{24}{3125}$",
+        "E": "$\\dfrac{120}{3125}$"
+      },
+      "answer": "C",
+      "solution": "Each of the $5$ presses independently yields one of $5$ snacks, so there are $5^5 = 3125$ equally likely outcomes. For the outcome to be favorable, the $5$ dispensed snacks must all be different, meaning they form a permutation of $\\{A,B,C,D,E\\}$ assigned to the $5$ friends, and moreover this permutation must have no fixed point (no friend gets their requested snack) — that is, it must be a derangement. The number of derangements of $5$ elements is $D_5 = 5!\\left(1-1+\\tfrac12-\\tfrac16+\\tfrac1{24}-\\tfrac1{120}\\right)=44$, which can also be checked via $D_5=4(D_4+D_3)=4(9+2)=44$. Thus the probability is $\\dfrac{44}{3125}$.",
+      "id": "AMC 12|-|Probability|late#1797412711941#o0to9i"
+    },
+    {
+      "problem": "The 13 letters of the word $COMBINATORICS$ are arranged in a random order, with each distinguishable arrangement of the multiset equally likely. (The letters $C$, $O$, and $I$ each appear twice; all other letters appear once.) What is the probability that no two identical letters end up adjacent to each other?",
+      "choices": {
+        "A": "$\\frac{55}{91}$",
+        "B": "$\\frac{1331}{2197}$",
+        "C": "$\\frac{167}{429}$",
+        "D": "$\\frac{7}{13}$",
+        "E": "$\\frac{262}{429}$"
+      },
+      "answer": "E",
+      "solution": "Treat the $13$ letters as distinguishable tokens in a uniformly random permutation, and let $A_C, A_O, A_I$ be the events that the two $C$'s, two $O$'s, two $I$'s (respectively) are adjacent. For any specific pair, $P(A_X)=\\frac{2}{13}$, since among $13!$ permutations, $2\\cdot12!$ have that pair adjacent. For two specific pairs adjacent simultaneously, treating each pair as a block gives $P(A_X\\cap A_Y)=\\frac{4\\cdot 11!}{13!}=\\frac{4}{13\\cdot 12}=\\frac{1}{39}$. For all three pairs adjacent, $P(A_C\\cap A_O\\cap A_I)=\\frac{8\\cdot 10!}{13!}=\\frac{8}{13\\cdot12\\cdot11}=\\frac{2}{429}$. By inclusion-exclusion, $P(A_C\\cup A_O\\cup A_I)=3\\cdot\\frac{2}{13}-3\\cdot\\frac{1}{39}+\\frac{2}{429}=\\frac{198-33+2}{429}=\\frac{167}{429}$. Thus the probability that no two identical letters are adjacent is $1-\\frac{167}{429}=\\frac{262}{429}$.",
+      "id": "AMC 12|-|Probability|late#1797412773891#garew0"
     }
   ],
   "AIME|-|Algebra|early": [
@@ -4388,6 +5897,18 @@
       "answer": 906,
       "solution": "By Vieta's formulas, $e_1 = p+q+r = 6$, $e_2 = pq+pr+qr = 3$, $e_3 = pqr = 1$. Using Newton's identities: $p_1 = e_1 = 6$. Then $p_2 = e_1 p_1 - 2e_2 = 6(6) - 2(3) = 30$. Next $p_3 = e_1 p_2 - e_2 p_1 + 3e_3 = 6(30) - 3(6) + 3(1) = 165$. Finally, for $k>3$, $p_k = e_1 p_{k-1} - e_2 p_{k-2} + e_3 p_{k-3}$, so $p_4 = 6(165) - 3(30) + 1(6) = 990 - 90 + 6 = 906$. Thus $p^4+q^4+r^4 = 906$.",
       "id": "AIME|-|Algebra|early#1788013602068#wd4699"
+    },
+    {
+      "problem": "Let $P(x)$ be the polynomial of degree at most $5$ such that $P(n) = \\dfrac{1}{n}$ for $n = 1, 2, 3, 4, 5, 6$. Then $P(8) = -\\dfrac{m}{n}$ for relatively prime positive integers $m,n$. Find $m+n$.",
+      "answer": 7,
+      "solution": "Define $Q(x) = xP(x) - 1$. Since $P(n)=\\frac{1}{n}$ for $n=1,\\dots,6$, we get $Q(n) = n\\cdot\\frac{1}{n}-1=0$ for each such $n$, and since $P$ has degree at most $5$, $Q$ has degree at most $6$, so $Q(x) = c(x-1)(x-2)(x-3)(x-4)(x-5)(x-6)$. Plugging in $x=0$: $Q(0) = 0\\cdot P(0)-1=-1$, and $(-1)(-2)(-3)(-4)(-5)(-6)=720$, so $c = -\\frac{1}{720}$. Plugging in $x=8$: $Q(8)=8P(8)-1 = c\\cdot(7)(6)(5)(4)(3)(2) = c\\cdot 5040 = -7$. Solving $8P(8)-1=-7$ gives $P(8) = -\\frac{6}{8} = -\\frac{3}{4}$. Thus $m=3$, $n=4$, and $m+n=7$.",
+      "id": "AIME|-|Algebra|early#1797412806577#9gktvu"
+    },
+    {
+      "problem": "Let $P(x)$ be a monic polynomial of degree $4$ such that $P(1) = 2$, $P(2) = 4$, $P(3) = 6$, and $P(4) = 8$. Find $P(7)$.",
+      "answer": 374,
+      "solution": "Define $Q(x) = P(x) - 2x$. Since $P$ is monic of degree $4$, $Q(x)$ is also monic of degree $4$. The conditions $P(1)=2, P(2)=4, P(3)=6, P(4)=8$ mean $Q(1)=Q(2)=Q(3)=Q(4)=0$, so $Q(x) = (x-1)(x-2)(x-3)(x-4)$. Then $P(x) = (x-1)(x-2)(x-3)(x-4) + 2x$. Evaluating at $x=7$: $Q(7) = 6\\cdot5\\cdot4\\cdot3 = 360$, so $P(7) = 360 + 14 = 374$.",
+      "id": "AIME|-|Algebra|early#1797412885757#48capv"
     }
   ],
   "AIME|-|Algebra|mid": [
@@ -4426,6 +5947,30 @@
       "answer": 524,
       "solution": "Write the four roots in arithmetic progression as $a-3d, a-d, a+d, a+3d$ with $d>0$. By Vieta's formulas the sum of the roots is $4a = 20$, so $a=5$. The two middle roots are $a-d$ and $a+d$, whose product is $a^2-d^2 = 25-d^2 = 24$, giving $d^2=1$, so $d=1$. Thus the roots are $2,4,6,8$. Then $k$ equals the sum of all pairwise products: $2\\cdot4+2\\cdot6+2\\cdot8+4\\cdot6+4\\cdot8+6\\cdot8 = 8+12+16+24+32+48 = 140$, and $m$ equals the product of all four roots: $2\\cdot4\\cdot6\\cdot8 = 384$ (one can check the sum of triple products is $400$, consistent with the given $-400x$ term). Therefore $k+m = 140+384 = 524$.",
       "id": "AIME|-|Algebra|mid#1788013715660#pn9y0p"
+    },
+    {
+      "problem": "A sequence of real numbers is defined by $a_1 = 4$ and $a_{n+1} = a_n^2 - 2$ for every positive integer $n$. Find the remainder when $a_7$ is divided by $1000$.",
+      "answer": 994,
+      "solution": "Since $a_{n+1}=a_n^2-2$ depends only on $a_n \\bmod 1000$ (because $x\\equiv y \\pmod{1000}$ implies $x^2\\equiv y^2\\pmod{1000}$), we can reduce after every step. Compute $a_2=4^2-2=14$, $a_3=14^2-2=194$, $a_4=194^2-2=37634\\equiv 634$, $a_5=634^2-2=401954\\equiv 954$, $a_6=954^2-2=910114\\equiv 114$. Then $a_7=114^2-2=12994\\equiv 994 \\pmod{1000}$. Thus the remainder when $a_7$ is divided by $1000$ is $994$.",
+      "id": "AIME|-|Algebra|mid#1797414343178#lg263h"
+    },
+    {
+      "problem": "Let $f(x) = x^3 + ax^2 + bx + c$ be a monic cubic polynomial with real coefficients such that $f(1) = 5$, $f(2) = 10$, and $f(3) = 15$. Find $f(8) - f(-2)$.",
+      "answer": 320,
+      "solution": "Define $g(x) = f(x) - 5x$. Since $f(1)=5$, $f(2)=10$, $f(3)=15$, we get $g(1)=g(2)=g(3)=0$. Because $f$ is monic cubic, $g$ is also monic cubic, so having roots $1,2,3$ forces $g(x) = (x-1)(x-2)(x-3)$ exactly. Thus $f(x) = (x-1)(x-2)(x-3) + 5x$. Compute $f(8) = (7)(6)(5) + 5(8) = 210 + 40 = 250$, and $f(-2) = (-3)(-4)(-5) + 5(-2) = -60 - 10 = -70$. Therefore $f(8) - f(-2) = 250 - (-70) = 320$.",
+      "id": "AIME|-|Algebra|mid#1797415401771#duunrh"
+    },
+    {
+      "problem": "The three roots of the cubic equation $x^3 - 35x^2 + kx - 1000 = 0$ are positive real numbers that form a geometric progression (in some order), where $k$ is a real number. Find the remainder when $p^4+q^4+r^4$ is divided by $1000$, where $p,q,r$ denote the three roots.",
+      "answer": 625,
+      "solution": "Write the roots in geometric progression as $a/t, a, at$ for some $t>0$. By Vieta's formulas the product of the roots is $1000$, so $(a/t)(a)(at)=a^3=1000$, giving $a=10$. The sum of the roots is $35$, so $10(1/t+1+t)=35$, i.e. $t+1/t=2.5$, which solves to $t=2$ or $t=1/2$ — either way the roots are $\\{5,10,20\\}$. Then $p^4+q^4+r^4 = 5^4+10^4+20^4 = 625+10000+160000=170625$. The remainder when $170625$ is divided by $1000$ is $625$.",
+      "id": "AIME|-|Algebra|mid#1797416514595#w5ctri"
+    },
+    {
+      "problem": "Let $P(x)$ be a monic polynomial of degree $6$ with integer coefficients such that $P(k) = 3k^2$ for each $k = 1, 2, 3, 4, 5, 6$. Find the remainder when $P(10)$ is divided by $1000$.",
+      "answer": 780,
+      "solution": "Define $Q(x) = P(x) - 3x^2$. Since $P(x)$ is monic of degree $6$, subtracting the degree-$2$ term $3x^2$ does not affect the leading term, so $Q(x)$ is also monic of degree $6$. By hypothesis $Q(k) = P(k) - 3k^2 = 0$ for $k = 1,2,\\dots,6$, so $Q(x)$ has six roots $1,\\dots,6$, forcing $Q(x) = (x-1)(x-2)(x-3)(x-4)(x-5)(x-6)$ exactly (a degree-6 monic polynomial is determined by its 6 roots). Then $P(10) = Q(10) + 3(10)^2 = (9)(8)(7)(6)(5)(4) + 300 = 60480 + 300 = 60780$. The remainder when $60780$ is divided by $1000$ is $\\boxed{780}$.",
+      "id": "AIME|-|Algebra|mid#1797416539562#dy06ko"
     }
   ],
   "AIME|-|Algebra|late": [
@@ -4470,6 +6015,18 @@
       "answer": 720,
       "solution": "Define $Q(x) = xP(x) - 1$. Since $P$ is monic of degree $6$, $Q(x)$ is monic of degree $7$, and $Q(k) = kP(k) - 1 = 0$ for $k=1,\\dots,6$, so $Q(x) = (x-1)(x-2)(x-3)(x-4)(x-5)(x-6)(x-r)$ for some constant $r$. Plugging in $x=0$: $Q(0) = -1$, while the right side equals $(-1)^6(720)(-r) = -720r$, so $r = \\dfrac{1}{720}$. Now evaluate at $x=7$: $Q(7) = 7P(7)-1 = 6!\\,(7-r) = 720\\left(7-\\tfrac{1}{720}\\right) = 5040-1 = 5039$. Thus $7P(7) = 5040$, giving $P(7) = 720$.",
       "id": "AIME|-|Algebra|late#1788013795360#201yzx"
+    },
+    {
+      "problem": "The rational function $f(x) = \\dfrac{1}{(1-x)^2(1-2x)}$ has a Taylor series expansion about $x=0$ given by $f(x) = \\sum_{n=0}^{\\infty} a_n x^n$. Find the remainder when $a_{20}$ is divided by $1000$.",
+      "answer": 281,
+      "solution": "Write $\\dfrac{1}{(1-x)^2(1-2x)} = \\dfrac{A}{1-x} + \\dfrac{B}{(1-x)^2} + \\dfrac{C}{1-2x}$. Clearing denominators gives $1 = A(1-x)(1-2x) + B(1-2x) + C(1-x)^2$. Setting $x=1$ gives $B=-1$; setting $x=1/2$ gives $C=4$; matching constant terms gives $A+B+C=1$, so $A=-2$. Since $\\dfrac{1}{1-x}=\\sum x^n$, $\\dfrac{1}{(1-x)^2}=\\sum (n+1)x^n$, and $\\dfrac{1}{1-2x}=\\sum 2^n x^n$, we get $a_n = A + B(n+1) + C\\cdot 2^n = -n-3+4\\cdot 2^n$. Thus $a_{20} = -23 + 4\\cdot 2^{20} = -23+4,194,304 = 4,194,281$, which leaves remainder $281$ when divided by $1000$.",
+      "id": "AIME|-|Algebra|late#1797416560564#ean6uh"
+    },
+    {
+      "problem": "Let $r_1, r_2, r_3$ be the three roots (real or complex) of the cubic $x^3 - x - 1 = 0$. For each nonnegative integer $n$, define $S_n = r_1^n + r_2^n + r_3^n$. Find the remainder when $S_{30}$ is divided by $1000$.",
+      "answer": 610,
+      "solution": "From $x^3-x-1=0$, the elementary symmetric functions are $e_1=0$, $e_2=-1$, $e_3=1$. Newton's identities give $S_0=3$, $S_1=e_1=0$, $S_2=e_1S_1-2e_2=2$, and for $n\\ge 3$, $S_n=e_1S_{n-1}-e_2S_{n-2}+e_3S_{n-3}=S_{n-2}+S_{n-3}$. Using this recurrence starting from $S_0=3,S_1=0,S_2=2$, compute successive terms: $3,0,2,3,2,5,5,7,10,12,17,22,29,39,51,68,90,119,158,209,277,367,486,644,853,1130,1497,1983,2627,3480,4610$ for $n=0$ through $30$. Thus $S_{30}=4610$, and the remainder upon division by $1000$ is $610$.",
+      "id": "AIME|-|Algebra|late#1797417674090#pwkeb3"
     }
   ],
   "AIME|-|Geometry|early": [
